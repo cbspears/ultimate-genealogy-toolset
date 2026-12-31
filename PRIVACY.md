@@ -6,7 +6,7 @@ Give every item an audience. Ask before recording, copying, transcribing with a 
 
 ## Three separate folders
 
-1. **The kit.** Only software, blank forms, original illustrations and invented teaching examples. Keep this clean enough to pass to a stranger.
+1. **The kit.** The author’s introduction, guides, software, blank forms, original illustrations and invented teaching examples belong here. Keep this clean enough to pass to a stranger.
 2. **Your archive.** The actual recordings, names, local paths, corrections, identity decisions, records of permission, restricted evidence, drafts and backups. Keep it outside any code checkout. Protect the device and agree on who can recover it.
 3. **A particular edition.** A new copy built from an explicit list of allowed people, links, passages, photos and labels. Check the audience again before it leaves your hands. The offline reader is an ordinary portable file. Anyone with a copy can inspect the whole file.
 

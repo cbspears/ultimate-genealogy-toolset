@@ -17,7 +17,7 @@ The first suite creates temporary fictional workspaces. It exercises fresh outpu
 
 ## Rehearse the human steps
 
-- **Start.** Extract the ZIP into a clean folder. Disconnect. Open `Open me.html` in a browser. Open a chapter, search for a word, read a design, follow a form link, open a printable sheet, copy a prompt and return. Use keyboard alone, then a narrow display.
+- **Start.** Extract the ZIP into a clean folder. Disconnect. Open `Open me.html` in a browser. Try the six diagrams and check that each opens its own design. Follow the three large resource links to the project account, AI brief and field guide. Open a chapter, search for a word, follow a form link, copy a prompt and return. Use keyboard alone, then a narrow display.
 - **Album log.** Enter an invented note and correction. Export and reopen. Check that the original words remain and the new note is attributed. Try a file from the wrong tool and keep the previous log intact.
 - **Page Catcher.** Keep the four practice views out of order, including the reverse. Save and check the sorted JPEGs, filenames, cue list and reading brief. Try fast turning, repeated sides, a small change on a steady page and a moving camera. Compare with a human count. Never conclude every page is present just because the scan stopped.
 - **Listening room.** Try the sample transcript, then a short approved local test recording. Seek to a cue, set the end, replay the selection, save and reopen the notes. Check the original clock. The practice cues have no real audio.

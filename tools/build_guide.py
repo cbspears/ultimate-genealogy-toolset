@@ -79,6 +79,8 @@ def read(name):
 
 
 def slug(text):
+    # Use the visible title of a linked heading, without the link destination.
+    text = re.sub(r"\[([^]]+)\]\([^)]+\)", r"\1", text)
     return re.sub(r"[^\w\s-]", "", text.lower()).strip().replace(" ", "-")
 
 
@@ -148,6 +150,7 @@ def article(filename, code, md):
 
 def gallery():
     thumbs = {}
+    relationships = []
     for asset in ("relationships", "stories"):
         for key, art in re.findall(
             r">(V\d\d)</text><g transform=[^>]*>(.*?)</g>", read(f"assets/{asset}.svg")
@@ -156,6 +159,8 @@ def gallery():
                 r"(?:<(?:path|circle|rect)\s[^<>]+/>|<text\s[^<>]+>\d+</text>)+", art
             ):
                 raise ValueError(f"Unexpected thumbnail markup in {key}")
+            if asset == "relationships":
+                relationships.append(key)
             thumbs[key] = f'<svg viewBox="0 0 294 144" aria-hidden="true">{art}</svg>'
     if len(thumbs) != 12:
         raise ValueError(f"Expected 12 sketches, got {len(thumbs)}")
@@ -164,18 +169,23 @@ def gallery():
         f"<option>{escape(group)}</option>"
         for group in dict.fromkeys(row["group"] for row in rows)
     )
+    labels = {row["id"]: escape(row["view"]) for row in rows}
+    diagrams = "\n".join(
+        f'<a href="#{key}">{thumbs[key]}<span>{labels[key]}</span></a>'
+        for key in relationships
+    )
     items = []
     for row in sorted(rows, key=lambda item: item["id"] not in thumbs):
         item = {k: escape(v) for k, v in row.items()}
         picture = thumbs.get(item["id"], "")
-        items.append(f"""<section class="idea" data-group="{item["group"]}">
+        items.append(f"""<section class="idea" id="{item["id"]}" data-group="{item["group"]}">
           <div class="idea-top"><span>{item["id"]}</span> {item["group"]}</div>
           {picture}<h2>{item["view"]}</h2>
           <p class="question">{item["question"]}</p>
           <p>{item["interaction"]}</p>
           <p class="caution"><b>Check</b> {item["caution"]}</p>
         </section>""")
-    return options, "\n".join(items)
+    return options, "\n".join(items), diagrams
 
 
 def build():
@@ -196,7 +206,7 @@ def build():
             chapters.append(
                 f'<a class="chapter" href="#read/{code}"><span class="index">{index + 1:02d}</span><span><strong>{escape(title)}</strong><small>{escape(CHAPTERS[index])}</small></span><span aria-hidden="true">→</span></a>'
             )
-    groups, ideas = gallery()
+    groups, ideas, diagrams = gallery()
     skeleton = read("tools/guide.template.html")
     script = skeleton.split("<script>", 1)[1].split("</script>", 1)[0]
     csp = base64.b64encode(hashlib.sha256(script.encode()).digest()).decode("ascii")
@@ -205,6 +215,7 @@ def build():
         "chapters": "\n".join(chapters),
         "documents": "\n".join(content),
         "ideas": ideas,
+        "diagrams": diagrams,
         "groups": groups,
         "raw_brief": escape(read("START-HERE.md")),
     }

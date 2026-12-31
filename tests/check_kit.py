@@ -108,6 +108,40 @@ class Kit(unittest.TestCase):
                 artids.append(k)
         self.assertEqual(len(set(artids)), 12)
 
+    def test_homepage(self):
+        readme = text("README.md")
+        handbook = text(OUTPUT.name)
+        intro, tips = readme.split("## Tips and tricks", 1)
+        self.assertIn("paraphrased", intro)
+        self.assertIn("breathe life into your ancestors", intro)
+        self.assertLess(intro.index("assets/relationships.svg"), intro.index("## ["))
+        resources = [
+            ("How I ran the project", "research/how-it-ran.md", "#read/method"),
+            ("Give this file to an AI", "START-HERE.md", "#read/brief"),
+            (
+                "Take the field guide with you",
+                "print/field-guide.pdf",
+                "print/field-guide.pdf",
+            ),
+        ]
+        self.assertEqual(
+            re.findall(r"^## \[([^]]+)\]\(([^)]+)\)$", intro, re.M),
+            [(label, source) for label, source, _ in resources],
+        )
+        for label, _, link in resources:
+            self.assertIn(
+                f'<h2 id="{slug(label)}"><a href="{link}">{label}</a></h2>',
+                handbook,
+            )
+        for target in ("album-log", "page-catcher", "listening-room"):
+            self.assertIn("field/" + target + ".html", tips.split("\n## ", 1)[0])
+        charts = re.findall(r">(V\d\d)</text>", text("assets/relationships.svg"))
+        self.assertEqual(len(charts), 6)
+        home = handbook.split('<section id="home"', 1)[1].split("</section>", 1)[0]
+        self.assertEqual(re.findall(r'<a href="#(V\d\d)">', home), charts)
+        for key in charts:
+            self.assertIn(f'<section class="idea" id="{key}"', handbook)
+
     def test_document_links(self):
         self.assertEqual(len(GUIDES), 11)
         self.assertEqual(len(set(FILES.values())), len(FILES))

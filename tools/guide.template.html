@@ -46,16 +46,36 @@ main{min-height:70vh;padding-block:clamp(30px,4vw,58px) 66px}
 .action{display:inline-flex;text-decoration:none;font-weight:650;color:var(--ink);border-radius:6px;justify-content:center;align-items:center;gap:10px;min-height:45px;font-size:.91rem;padding:9px 15px;background:var(--paper);border:1px solid #849782}
 .action.primary,.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .action.primary:hover,.primary:hover{background:#245c51;color:white}
-.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(25px,5vw,70px);align-items:center}
-.intro h1{font-size:clamp(3.4rem,6vw,5.25rem);letter-spacing:-.045em}
-.intro p.body{font:clamp(1.22rem,2.01vw,1.55rem)/1.4 var(--serif)}
-.illustration{margin-top:31px;display:block;position:relative;border-radius:12px;overflow:hidden;background:var(--deep)}
-.illustration img{display:block;width:100%;height:auto;aspect-ratio:4}
-.caption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0 10px;color:var(--sub);font-size:.86rem}
-.caption a{font-weight:650}
+.intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px clamp(30px,4vw,63px);font:clamp(1.18rem,1.69vw,1.36rem)/1.45 var(--serif)}
+.intro h1{grid-column:1/-1;font-size:clamp(2.45rem,5.05vw,4.3rem);letter-spacing:-.043em;margin-bottom:7px}
+.intro blockquote{margin:0;grid-row:2/4;grid-column:2;align-self:center;background:#f5edda;border-left:3px solid var(--clay);padding:20px clamp(18px,2vw,30px);font-size:1.09em;line-height:1.34;text-wrap:pretty}
+.intro blockquote p+p{font:500 .88rem/1.48 system-ui;color:var(--sub);margin-top:12px}
+#diagrams{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;background:var(--deep);padding:10px;border-radius:13px;margin-block:30px 25px}
+#diagrams a{display:flex;flex-direction:column;align-items:center;background:#fcf7e9;border-radius:6px;padding:6px 0 12px;text-decoration:none;color:var(--ink)}
+#diagrams a:is(:hover,:focus-visible){background:#fae5b9;text-decoration:underline}
+#diagrams a:focus-visible{outline-color:var(--gold);outline-offset:1px}
+#diagrams svg{display:block;width:100%;margin-bottom:4px}
+#diagrams span{font:1.08rem/1.25 var(--serif);text-align:center;padding:0 3px}
+#resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px 24px}
+#resources>p{grid-column:1/-1;font:1.3rem/1.35 var(--serif);color:var(--sub)}
+.resource{position:relative;padding-top:16px;border-top:2px solid var(--clay)}
+.resource h2{font-size:clamp(1.53rem,2.16vw,1.85rem);line-height:1.2;text-wrap:balance}
+.resource a{color:var(--ink);text-underline-offset:.14em;text-decoration-color:#8faf9f}
+.resource a::after{content:"";position:absolute;inset:0}
+.resource a:focus-visible{outline:none}
+.resource a:focus-visible::after{outline:3px solid var(--clay);outline-offset:5px}
+.resource a:is(:hover,:focus-visible){color:var(--clay);text-decoration-color:currentColor}
+.resource p{color:var(--sub);font-size:.94rem;line-height:1.55;margin-top:11px}
+#practical{border-top:1px solid var(--line);margin-top:35px;font:1.18rem/1.56 var(--serif);padding:0 10%}
+#practical h2{font-size:clamp(1.8rem,3vw,2.35rem);line-height:1.12;text-wrap:balance;margin-top:1.05em}
+#practical :is(p,ul){margin-top:1rem}
+#practical li+li{margin-top:.7rem}
+#practical li{padding-left:.2em}
+#practical ul{padding-left:1.1em}
+#practical img{display:block;width:100%;height:auto;border-radius:9px}
+#practical p:last-child{font: .9rem/1.6 system-ui;color:var(--sub);padding-top:15px;border-top:1px solid var(--line)}
+.idea:focus{outline:3px solid var(--clay);outline-offset:4px}
 .band{margin-top:38px}
-.band>.row{justify-content:space-between;gap:8px}
-.band>.row a{font-size:.92rem}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:22px}
 .tile,.idea,.box,.chapter{background:var(--paper);border:1px solid var(--line);border-radius:11px}
 .tile,.chapter,.result{color:var(--ink);text-decoration:none}
@@ -140,7 +160,9 @@ footer .actions{margin-top:0}
 .bar{gap:7px}.brand{font-size:1.25rem}.brand svg{width:26px;height:26px}
 nav a{font-size:.86rem;padding:9px 9px}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.intro h1{font-size:clamp(3rem,6vw,4rem)}
+#diagrams{grid-template-columns:repeat(3,minmax(0,1fr))}
+#diagrams svg{max-width:195px}
+#practical{padding-inline:4%}
 }
 @media(max-width:760px){
 :root{font-size:16px;scroll-padding-top:140px}
@@ -148,9 +170,13 @@ nav a{font-size:.86rem;padding:9px 9px}
 nav{justify-content:space-between;margin-top:4px;gap:0}
 nav a{font-size:.88rem;padding:8px}
 .intro{grid-template-columns:1fr;gap:13px}
-.intro h1{font-size:clamp(2.7rem,9vw,3.95rem)}
-.intro p.body{font-size:1.31rem}
-.illustration{margin-top:24px}
+.intro h1{font-size:clamp(2.2rem,7.6vw,3.4rem)}
+.intro blockquote{grid-area:auto;font-size:1.22rem;padding:16px 19px}
+#diagrams{margin-block:20px}
+#resources{grid-template-columns:1fr;gap:19px}
+.resource{padding-top:12px}
+.resource p{margin-top:7px;font-size:1rem}
+#practical{padding:0;margin-top:26px}
 .halves{grid-template-columns:1fr}
 #reader table,#reader tbody,#reader tr,#reader td{display:block;width:100%!important}
 #reader table{background:none}
@@ -169,7 +195,9 @@ nav a{font-size:.88rem;padding:8px}
 main{padding-top:28px}
 nav a{padding:7px 5px;font-size:.83rem}
 nav svg{display:none}
-.caption{flex-direction:column;font-size:.84rem;gap:3px}
+#diagrams{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:7px}
+#diagrams a{padding:2px 0 9px}
+#diagrams span{font-size:1.02rem}
 .band{margin-top:28px}
 .tile{padding:18px;gap:7px}
 .chapter{padding:14px;gap:8px;grid-template-columns:1.7rem minmax(0,1fr) auto}
@@ -182,9 +210,11 @@ nav svg{display:none}
 }
 @media(max-width:366px){
 nav a{font-size:.775rem;padding:7px 3px}
-.buttons{gap:8px}.intro .actions a{flex:1 1 100%}
+#diagrams span{font-size:.97rem}
 }
 @media print{
+#diagrams,.resource{break-inside:avoid}
+#practical{padding-inline:0}
 header,footer,.skip,.actions,.trail,.copybar,#docmore,#section-list,button,.findbar,.count{display:none!important}
 :root{font-size:11pt}
 main{padding:0}.shell{width:100%}.grid{grid-template-columns:repeat(2,1fr)}.idea,.tile,blockquote,figure,li,tr,.chapter{break-inside:avoid}
@@ -212,35 +242,10 @@ Family history field guide</a>
 <main class="shell" id="main" tabindex="-1">
 <noscript><p>Open the <a href="print/field-guide.pdf">print edition</a> or <a href="README.md">written guide</a>. The interactive library uses JavaScript.</p></noscript>
 <section id="home" data-page>
-<div class="intro">
-<div><p class="eyebrow">The ultimate genealogy toolset &amp; guide</p>
-<h1>Start with a story.</h1></div>
-<div>
-<p class="body">Nothing beats sitting down with someone in your family. Bring a photograph. Ask what happened just before it was taken.</p>
-<div class="actions"><a class="action primary" href="#read/visit">Plan a visit <span aria-hidden="true">→</span></a><a class="action" href="print/visit-card.pdf">Print the visit card</a></div>
-</div>
-</div>
-<figure>
-<a class="illustration" href="#read/story" aria-label="Read the invented story of a surprising bus fare"><img alt="An illustrated bus photograph, the handwritten year on its back, a pencil, a red button and a cassette" src="assets/album.svg" width="1240" height="310"></a>
-<figcaption class="caption"><span>One photograph, one voice and a date that needs a second look.</span><a href="#read/story">Read the fictional example <span aria-hidden="true">→</span></a></figcaption>
-</figure>
-<section class="band"><div class="row"><h2>What do you have?</h2><a href="#chapters">All 11 chapters</a></div>
-<div class="grid">
-<a class="tile" href="#read/pages"><span class="smallhead">A notebook or letters</span><h3>Film the pages</h3><p>Turn the pages slowly. Choose a clear frame for each side, draft a transcription and check the hard words.</p><span class="linkline">Try a practice book →</span></a>
-<a class="tile" href="#read/voices"><span class="smallhead">An interview</span><h3>Find the part you love</h3><p>Make a recording searchable. Save an excerpt with its original time so someone can hear the rest.</p><span class="linkline">Work with a voice →</span></a>
-<a class="tile" href="#read/evidence"><span class="smallhead">A tree or a disputed name</span><h3>Test one connection</h3><p>Look up the evidence the family relied on. Work out which record could settle a difference of opinion.</p><span class="linkline">Read a claim closely →</span></a>
-<a class="tile" href="field/album-log.html"><span class="smallhead">A box of photographs</span><h3>Ask who’s in the picture</h3><p>Keep the order from left to right, who told you each name and what someone remembered later.</p><span class="linkline">Open the album log →</span></a>
-<a class="tile" href="#read/brief"><span class="smallhead">An AI assistant</span><h3>Hand it one small job</h3><p>Copy a working agreement. Start with a fictional case and check the answer before trusting a family page.</p><span class="linkline">Get the one-file brief →</span></a>
-<a class="tile" href="#designs"><span class="smallhead">A family ready to read</span><h3>Choose a way to show it</h3><p>Look through 60 ideas, from a chart you can hang on the wall to a map that opens on a family story.</p><span class="linkline">Browse the gallery →</span></a>
-</div>
-</section>
-<section class="band box"><h2>Before you leave the room</h2>
-<p>Ask what you may save, who may see it and how to bring a copy back. Keep your own recordings, letters, photographs and notes in a separate private folder. If you’re starting alone, draw the kitchen you remember. Who sat where?</p>
-<div class="actions">
-<a class="action" href="print/field-guide.pdf">12-page field guide</a>
-<a class="action" href="#read/method">How I ran the project</a><a class="action" href="#read/privacy">Choosing an audience</a>
-<a class="action" href="#read/github">What 30 projects taught us</a>
-</div></section>
+<div class="intro" id="intro"></div>
+<div id="diagrams" role="group" aria-label="Explore six illustrated family charts">{{diagrams}}</div>
+<div id="resources"></div>
+<article id="practical"></article>
 </section>
 <section id="chapters" data-page hidden>
 <p class="eyebrow">The handbook</p><h1>Take it one question at a time.</h1>
@@ -313,6 +318,29 @@ const addLink=(parent,href,text,cls="")=>{
   const a=document.createElement("a");
   a.href=href;a.textContent=text;a.className=cls;parent.append(a);return a;
 };
+// The home page and the searchable overview share the README.
+function buildHome(){
+  const overview=el("doc-about").content.cloneNode(true);
+  for(const node of all("[id]",overview))node.removeAttribute("id");
+  let section=el("intro");
+  for(const block of [...overview.children]){
+    // Six separate chart links take the place of the static GitHub image.
+    if(block.querySelector('img[src="assets/relationships.svg"]')){
+      section=el("resources");
+      continue;
+    }
+    if(block.matches("h2")){
+      if(section!==el("practical")&&block.querySelector("a")){
+        section=document.createElement("section");
+        section.className="resource";
+        el("resources").append(section);
+      }else section=el("practical");
+    }
+    // Someone reading the extracted kit can skip the GitHub download step.
+    if(!block.querySelector('a[href="#home"]'))section.append(block);
+  }
+}
+buildHome();
 function filterIdeas(){
   const query=fold(el("pattern").value).split(" ").filter(Boolean);
   let count=0;
@@ -325,10 +353,11 @@ function filterIdeas(){
   el("shown").textContent=count?count+(count===1?" idea":" ideas")+" · Illustrated examples appear first.":"No ideas match yet. Try a shorter word or reset the filters.";
 }
 for(const id of ["pattern","groups","pictures"])el(id).addEventListener("input",filterIdeas);
-el("reset").onclick=()=>{
+function resetIdeas(){
   el("pattern").value="";el("groups").value="";el("pictures").checked=false;
-  filterIdeas();el("pattern").focus();
-};
+  filterIdeas();
+}
+el("reset").onclick=()=>{resetIdeas();el("pattern").focus()};
 filterIdeas();
 let index;
 function entries(){
@@ -447,7 +476,9 @@ function showDoc(code){
 function openPage(){
   const [part,key,section]=location.hash.slice(1).split("/");
   const isDoc=part==="read"&&Boolean(el("doc-"+key)?.dataset.file);
-  const page=isDoc?el("reader"):pages.find(p=>p.id===part&&p.id!=="reader")||el("home");
+  const idea=el(part)?.matches(".idea")?el(part):null;
+  if(idea?.hidden)resetIdeas();
+  const page=isDoc?el("reader"):idea?el("designs"):pages.find(p=>p.id===part&&p.id!=="reader")||el("home");
   for(const p of pages)p.hidden=p!==page;
   if(isDoc)showDoc(key);
   if(page.id==="find")search();
@@ -459,10 +490,11 @@ function openPage(){
   const head=page.querySelector("h1");
   document.title=page.id==="home"?"The Ultimate Genealogy Toolset & Guide":head.textContent+" · Family history";
   const dest=section&&isDoc?all("h2,h3,h4",reader).find(h=>h.id===section):null;
-  const focus=page.id==="find"?el("query"):dest||head;
+  const focus=page.id==="find"?el("query"):idea||dest||head;
   if(focus!==el("query"))focus.tabIndex=-1;
   focus.focus({preventScroll:true});
-  if(dest)dest.scrollIntoView({block:"start"});
+  if(idea)idea.scrollIntoView({block:"center"});
+  else if(dest)dest.scrollIntoView({block:"start"});
   else window.scrollTo(0,0);
 }
 document.querySelector(".skip").onclick=e=>{e.preventDefault();el("main").focus()};

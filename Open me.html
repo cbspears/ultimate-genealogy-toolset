@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-JM//PlXziJZq4YBuvuSAAZdUUQuIBo2gh3i+xlaZ/aQ='; style-src 'unsafe-inline'; img-src 'self' file: data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NTu/j8lDWtPgug2ybGa+1cxhwRXS97mhBN7FsTyouF0='; style-src 'unsafe-inline'; img-src 'self' file: data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <title>The Ultimate Genealogy Toolset &amp; Guide</title>
 <style>
 *{box-sizing:border-box}
@@ -46,16 +46,36 @@ main{min-height:70vh;padding-block:clamp(30px,4vw,58px) 66px}
 .action{display:inline-flex;text-decoration:none;font-weight:650;color:var(--ink);border-radius:6px;justify-content:center;align-items:center;gap:10px;min-height:45px;font-size:.91rem;padding:9px 15px;background:var(--paper);border:1px solid #849782}
 .action.primary,.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .action.primary:hover,.primary:hover{background:#245c51;color:white}
-.intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(25px,5vw,70px);align-items:center}
-.intro h1{font-size:clamp(3.4rem,6vw,5.25rem);letter-spacing:-.045em}
-.intro p.body{font:clamp(1.22rem,2.01vw,1.55rem)/1.4 var(--serif)}
-.illustration{margin-top:31px;display:block;position:relative;border-radius:12px;overflow:hidden;background:var(--deep)}
-.illustration img{display:block;width:100%;height:auto;aspect-ratio:4}
-.caption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0 10px;color:var(--sub);font-size:.86rem}
-.caption a{font-weight:650}
+.intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px clamp(30px,4vw,63px);font:clamp(1.18rem,1.69vw,1.36rem)/1.45 var(--serif)}
+.intro h1{grid-column:1/-1;font-size:clamp(2.45rem,5.05vw,4.3rem);letter-spacing:-.043em;margin-bottom:7px}
+.intro blockquote{margin:0;grid-row:2/4;grid-column:2;align-self:center;background:#f5edda;border-left:3px solid var(--clay);padding:20px clamp(18px,2vw,30px);font-size:1.09em;line-height:1.34;text-wrap:pretty}
+.intro blockquote p+p{font:500 .88rem/1.48 system-ui;color:var(--sub);margin-top:12px}
+#diagrams{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;background:var(--deep);padding:10px;border-radius:13px;margin-block:30px 25px}
+#diagrams a{display:flex;flex-direction:column;align-items:center;background:#fcf7e9;border-radius:6px;padding:6px 0 12px;text-decoration:none;color:var(--ink)}
+#diagrams a:is(:hover,:focus-visible){background:#fae5b9;text-decoration:underline}
+#diagrams a:focus-visible{outline-color:var(--gold);outline-offset:1px}
+#diagrams svg{display:block;width:100%;margin-bottom:4px}
+#diagrams span{font:1.08rem/1.25 var(--serif);text-align:center;padding:0 3px}
+#resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px 24px}
+#resources>p{grid-column:1/-1;font:1.3rem/1.35 var(--serif);color:var(--sub)}
+.resource{position:relative;padding-top:16px;border-top:2px solid var(--clay)}
+.resource h2{font-size:clamp(1.53rem,2.16vw,1.85rem);line-height:1.2;text-wrap:balance}
+.resource a{color:var(--ink);text-underline-offset:.14em;text-decoration-color:#8faf9f}
+.resource a::after{content:"";position:absolute;inset:0}
+.resource a:focus-visible{outline:none}
+.resource a:focus-visible::after{outline:3px solid var(--clay);outline-offset:5px}
+.resource a:is(:hover,:focus-visible){color:var(--clay);text-decoration-color:currentColor}
+.resource p{color:var(--sub);font-size:.94rem;line-height:1.55;margin-top:11px}
+#practical{border-top:1px solid var(--line);margin-top:35px;font:1.18rem/1.56 var(--serif);padding:0 10%}
+#practical h2{font-size:clamp(1.8rem,3vw,2.35rem);line-height:1.12;text-wrap:balance;margin-top:1.05em}
+#practical :is(p,ul){margin-top:1rem}
+#practical li+li{margin-top:.7rem}
+#practical li{padding-left:.2em}
+#practical ul{padding-left:1.1em}
+#practical img{display:block;width:100%;height:auto;border-radius:9px}
+#practical p:last-child{font: .9rem/1.6 system-ui;color:var(--sub);padding-top:15px;border-top:1px solid var(--line)}
+.idea:focus{outline:3px solid var(--clay);outline-offset:4px}
 .band{margin-top:38px}
-.band>.row{justify-content:space-between;gap:8px}
-.band>.row a{font-size:.92rem}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin-top:22px}
 .tile,.idea,.box,.chapter{background:var(--paper);border:1px solid var(--line);border-radius:11px}
 .tile,.chapter,.result{color:var(--ink);text-decoration:none}
@@ -140,7 +160,9 @@ footer .actions{margin-top:0}
 .bar{gap:7px}.brand{font-size:1.25rem}.brand svg{width:26px;height:26px}
 nav a{font-size:.86rem;padding:9px 9px}
 .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.intro h1{font-size:clamp(3rem,6vw,4rem)}
+#diagrams{grid-template-columns:repeat(3,minmax(0,1fr))}
+#diagrams svg{max-width:195px}
+#practical{padding-inline:4%}
 }
 @media(max-width:760px){
 :root{font-size:16px;scroll-padding-top:140px}
@@ -148,9 +170,13 @@ nav a{font-size:.86rem;padding:9px 9px}
 nav{justify-content:space-between;margin-top:4px;gap:0}
 nav a{font-size:.88rem;padding:8px}
 .intro{grid-template-columns:1fr;gap:13px}
-.intro h1{font-size:clamp(2.7rem,9vw,3.95rem)}
-.intro p.body{font-size:1.31rem}
-.illustration{margin-top:24px}
+.intro h1{font-size:clamp(2.2rem,7.6vw,3.4rem)}
+.intro blockquote{grid-area:auto;font-size:1.22rem;padding:16px 19px}
+#diagrams{margin-block:20px}
+#resources{grid-template-columns:1fr;gap:19px}
+.resource{padding-top:12px}
+.resource p{margin-top:7px;font-size:1rem}
+#practical{padding:0;margin-top:26px}
 .halves{grid-template-columns:1fr}
 #reader table,#reader tbody,#reader tr,#reader td{display:block;width:100%!important}
 #reader table{background:none}
@@ -169,7 +195,9 @@ nav a{font-size:.88rem;padding:8px}
 main{padding-top:28px}
 nav a{padding:7px 5px;font-size:.83rem}
 nav svg{display:none}
-.caption{flex-direction:column;font-size:.84rem;gap:3px}
+#diagrams{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:7px}
+#diagrams a{padding:2px 0 9px}
+#diagrams span{font-size:1.02rem}
 .band{margin-top:28px}
 .tile{padding:18px;gap:7px}
 .chapter{padding:14px;gap:8px;grid-template-columns:1.7rem minmax(0,1fr) auto}
@@ -182,9 +210,11 @@ nav svg{display:none}
 }
 @media(max-width:366px){
 nav a{font-size:.775rem;padding:7px 3px}
-.buttons{gap:8px}.intro .actions a{flex:1 1 100%}
+#diagrams span{font-size:.97rem}
 }
 @media print{
+#diagrams,.resource{break-inside:avoid}
+#practical{padding-inline:0}
 header,footer,.skip,.actions,.trail,.copybar,#docmore,#section-list,button,.findbar,.count{display:none!important}
 :root{font-size:11pt}
 main{padding:0}.shell{width:100%}.grid{grid-template-columns:repeat(2,1fr)}.idea,.tile,blockquote,figure,li,tr,.chapter{break-inside:avoid}
@@ -212,35 +242,15 @@ Family history field guide</a>
 <main class="shell" id="main" tabindex="-1">
 <noscript><p>Open the <a href="print/field-guide.pdf">print edition</a> or <a href="README.md">written guide</a>. The interactive library uses JavaScript.</p></noscript>
 <section id="home" data-page>
-<div class="intro">
-<div><p class="eyebrow">The ultimate genealogy toolset &amp; guide</p>
-<h1>Start with a story.</h1></div>
-<div>
-<p class="body">Nothing beats sitting down with someone in your family. Bring a photograph. Ask what happened just before it was taken.</p>
-<div class="actions"><a class="action primary" href="#read/visit">Plan a visit <span aria-hidden="true">→</span></a><a class="action" href="print/visit-card.pdf">Print the visit card</a></div>
-</div>
-</div>
-<figure>
-<a class="illustration" href="#read/story" aria-label="Read the invented story of a surprising bus fare"><img alt="An illustrated bus photograph, the handwritten year on its back, a pencil, a red button and a cassette" src="assets/album.svg" width="1240" height="310"></a>
-<figcaption class="caption"><span>One photograph, one voice and a date that needs a second look.</span><a href="#read/story">Read the fictional example <span aria-hidden="true">→</span></a></figcaption>
-</figure>
-<section class="band"><div class="row"><h2>What do you have?</h2><a href="#chapters">All 11 chapters</a></div>
-<div class="grid">
-<a class="tile" href="#read/pages"><span class="smallhead">A notebook or letters</span><h3>Film the pages</h3><p>Turn the pages slowly. Choose a clear frame for each side, draft a transcription and check the hard words.</p><span class="linkline">Try a practice book →</span></a>
-<a class="tile" href="#read/voices"><span class="smallhead">An interview</span><h3>Find the part you love</h3><p>Make a recording searchable. Save an excerpt with its original time so someone can hear the rest.</p><span class="linkline">Work with a voice →</span></a>
-<a class="tile" href="#read/evidence"><span class="smallhead">A tree or a disputed name</span><h3>Test one connection</h3><p>Look up the evidence the family relied on. Work out which record could settle a difference of opinion.</p><span class="linkline">Read a claim closely →</span></a>
-<a class="tile" href="field/album-log.html"><span class="smallhead">A box of photographs</span><h3>Ask who’s in the picture</h3><p>Keep the order from left to right, who told you each name and what someone remembered later.</p><span class="linkline">Open the album log →</span></a>
-<a class="tile" href="#read/brief"><span class="smallhead">An AI assistant</span><h3>Hand it one small job</h3><p>Copy a working agreement. Start with a fictional case and check the answer before trusting a family page.</p><span class="linkline">Get the one-file brief →</span></a>
-<a class="tile" href="#designs"><span class="smallhead">A family ready to read</span><h3>Choose a way to show it</h3><p>Look through 60 ideas, from a chart you can hang on the wall to a map that opens on a family story.</p><span class="linkline">Browse the gallery →</span></a>
-</div>
-</section>
-<section class="band box"><h2>Before you leave the room</h2>
-<p>Ask what you may save, who may see it and how to bring a copy back. Keep your own recordings, letters, photographs and notes in a separate private folder. If you’re starting alone, draw the kitchen you remember. Who sat where?</p>
-<div class="actions">
-<a class="action" href="print/field-guide.pdf">12-page field guide</a>
-<a class="action" href="#read/method">How I ran the project</a><a class="action" href="#read/privacy">Choosing an audience</a>
-<a class="action" href="#read/github">What 30 projects taught us</a>
-</div></section>
+<div class="intro" id="intro"></div>
+<div id="diagrams" role="group" aria-label="Explore six illustrated family charts"><a href="#V11"><svg viewBox="0 0 294 144" aria-hidden="true"><path d="M124 131a22 22 0 0 1 44 0z" fill="#19463e" stroke="none" stroke-width="1"/><path d="M110.018 128.869 A36 36 0 0 1 144.869 94.018" fill="none" stroke="#45857b" stroke-width="26"/><path d="M147.131 94.018 A36 36 0 0 1 181.982 128.869" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M80.033 127.927 A66 66 0 0 1 97.888 84.820" fill="none" stroke="#90b493" stroke-width="26"/><path d="M100.820 81.888 A66 66 0 0 1 143.927 64.033" fill="none" stroke="#45857b" stroke-width="26"/><path d="M148.073 64.033 A66 66 0 0 1 191.180 81.888" fill="none" stroke="#edbf68" stroke-width="26"/><path d="M194.112 84.820 A66 66 0 0 1 211.967 127.927" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M50.047 126.985 A96 96 0 0 1 56.197 96.066" fill="none" stroke="#90b493" stroke-width="26"/><path d="M58.505 90.495 A96 96 0 0 1 76.019 64.283" fill="none" stroke="#90b493" stroke-width="26"/><path d="M80.283 60.019 A96 96 0 0 1 106.495 42.505" fill="none" stroke="#45857b" stroke-width="26"/><path d="M112.066 40.197 A96 96 0 0 1 142.985 34.047" fill="none" stroke="#45857b" stroke-width="26"/><path d="M149.015 34.047 A96 96 0 0 1 179.934 40.197" fill="none" stroke="#e4dec8" stroke-width="26"/><path d="M185.505 42.505 A96 96 0 0 1 211.717 60.019" fill="none" stroke="#edbf68" stroke-width="26"/><path d="M215.981 64.283 A96 96 0 0 1 233.495 90.495" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M235.803 96.066 A96 96 0 0 1 241.953 126.985" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M32.056 126.419 A114 114 0 0 1 62.898 51.962" fill="none" stroke="#19463e" stroke-width="2"/><path d="M67.962 46.898 A114 114 0 0 1 142.419 16.056" fill="none" stroke="#19463e" stroke-width="2"/><path d="M149.581 16.056 A114 114 0 0 1 224.038 46.898" fill="none" stroke="#19463e" stroke-width="2"/><path d="M229.102 51.962 A114 114 0 0 1 259.944 126.419" fill="none" stroke="#19463e" stroke-width="2"/></svg><span>Ancestor fan</span></a>
+<a href="#V12"><svg viewBox="0 0 294 144" aria-hidden="true"><path d="M146 37 L146 50" fill="none" stroke="#19463e" stroke-width="2" /><path d="M39 50 L253 50" fill="none" stroke="#19463e" stroke-width="2" /><path d="M39 50 L39 66" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="39" cy="70" r="10" fill="#45857b"/><path d="M39 80 L39 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M19 98 L59 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M19 98 L19 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="19" cy="119" r="8" fill="#90b493"/><path d="M59 98 L59 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="59" cy="119" r="8" fill="#edbf68"/><path d="M146 50 L146 66" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="146" cy="70" r="10" fill="#c35a34"/><path d="M146 80 L146 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M126 98 L166 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M126 98 L126 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="126" cy="119" r="8" fill="#90b493"/><path d="M166 98 L166 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="166" cy="119" r="8" fill="#edbf68"/><path d="M253 50 L253 66" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="253" cy="70" r="10" fill="#45857b"/><path d="M253 80 L253 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M233 98 L273 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M233 98 L233 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="233" cy="119" r="8" fill="#90b493"/><path d="M273 98 L273 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="273" cy="119" r="8" fill="#edbf68"/><circle cx="146" cy="31" r="11" fill="#19463e"/></svg><span>Descendant tree</span></a>
+<a href="#V13"><svg viewBox="0 0 294 144" aria-hidden="true"><path d="M38 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="16" y="18" width="44" height="18" rx="4" fill="#90b493"/><path d="M103 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="81" y="18" width="44" height="18" rx="4" fill="#45857b"/><path d="M189 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="167" y="18" width="44" height="18" rx="4" fill="#edbf68"/><path d="M254 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="232" y="18" width="44" height="18" rx="4" fill="#90b493"/><path d="M50 119V99H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="28" y="110" width="44" height="18" rx="4" fill="#45857b"/><path d="M147 119V99H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="125" y="110" width="44" height="18" rx="4" fill="#edbf68"/><path d="M244 119V99H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="222" y="110" width="44" height="18" rx="4" fill="#90b493"/><rect x="107" y="57" width="78" height="32" rx="7" fill="#c35a34"/><path d="M125 73 L167 73" fill="none" stroke="#fcf7e9" stroke-width="4" /></svg><span>Hourglass</span></a>
+<a href="#V15"><svg viewBox="0 0 294 144" aria-hidden="true"><path d="M51 110 L107 70" fill="none" stroke="#19463e" stroke-width="3" /><path d="M107 70 L146 28" fill="none" stroke="#19463e" stroke-width="3" /><path d="M146 28 L182 70" fill="none" stroke="#19463e" stroke-width="3" /><path d="M182 70 L242 110" fill="none" stroke="#19463e" stroke-width="3" /><path d="M107 70 L150 110" fill="none" stroke="#e4dec8" stroke-width="3" /><path d="M107 70 L51 43" fill="none" stroke="#e4dec8" stroke-width="3" /><path d="M182 70 L246 38" fill="none" stroke="#e4dec8" stroke-width="3" /><circle cx="150" cy="110" r="8" fill="#e4dec8"/><circle cx="51" cy="43" r="8" fill="#e4dec8"/><circle cx="246" cy="38" r="8" fill="#e4dec8"/><circle cx="51" cy="110" r="14" fill="#fcf7e9"/><circle cx="51" cy="110" r="10" fill="#c35a34"/><circle cx="107" cy="70" r="14" fill="#fcf7e9"/><circle cx="107" cy="70" r="10" fill="#45857b"/><circle cx="146" cy="28" r="14" fill="#fcf7e9"/><circle cx="146" cy="28" r="10" fill="#45857b"/><circle cx="182" cy="70" r="14" fill="#fcf7e9"/><circle cx="182" cy="70" r="10" fill="#45857b"/><circle cx="242" cy="110" r="14" fill="#fcf7e9"/><circle cx="242" cy="110" r="10" fill="#c35a34"/></svg><span>Relationship path</span></a>
+<a href="#V16"><svg viewBox="0 0 294 144" aria-hidden="true"><rect x="33" y="21" width="228" height="110" rx="0" fill="#19463e"/><rect x="36" y="24" width="50" height="104" rx="0" fill="#45857b"/><rect x="89" y="24" width="58" height="50" rx="0" fill="#90b493"/><rect x="89" y="78" width="58" height="50" rx="0" fill="#edbf68"/><rect x="150" y="24" width="46" height="23" rx="0" fill="#45857b"/><rect x="150" y="51" width="46" height="23" rx="0" fill="#fcf7e9"/><rect x="150" y="78" width="46" height="23" rx="0" fill="#c35a34"/><rect x="150" y="105" width="46" height="23" rx="0" fill="#90b493"/><rect x="199" y="24.0" width="59" height="10" rx="0" fill="#45857b"/><rect x="199" y="37.5" width="59" height="10" rx="0" fill="#edbf68"/><rect x="199" y="51.0" width="59" height="10" rx="0" fill="#e4dec8"/><rect x="199" y="64.5" width="59" height="10" rx="0" fill="#90b493"/><rect x="199" y="78.0" width="59" height="10" rx="0" fill="#c35a34"/><rect x="199" y="91.5" width="59" height="10" rx="0" fill="#e4dec8"/><rect x="199" y="105.0" width="59" height="10" rx="0" fill="#45857b"/><rect x="199" y="118.5" width="59" height="10" rx="0" fill="#fcf7e9"/></svg><span>Kinship quilt</span></a>
+<a href="#V21"><svg viewBox="0 0 294 144" aria-hidden="true"><path d="M44 15 L44 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M95 15 L95 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M146 15 L146 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M197 15 L197 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M248 15 L248 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><rect x="31" y="27" width="114" height="12" rx="4" fill="#45857b"/><circle cx="31" cy="33" r="4" fill="#fcf7e9"/><rect x="78" y="53" width="148" height="12" rx="4" fill="#c35a34"/><circle cx="78" cy="59" r="4" fill="#fcf7e9"/><rect x="116" y="79" width="81" height="12" rx="4" fill="#374f74"/><circle cx="116" cy="85" r="4" fill="#fcf7e9"/><rect x="175" y="105" width="77" height="12" rx="4" fill="#90b493"/><circle cx="175" cy="111" r="4" fill="#fcf7e9"/><path d="M133 10 L133 133" fill="none" stroke="#19463e" stroke-width="2" /><path d="M127 11h12l-6 8z" fill="#19463e" stroke="none" stroke-width="1"/></svg><span>Life lines</span></a></div>
+<div id="resources"></div>
+<article id="practical"></article>
 </section>
 <section id="chapters" data-page hidden>
 <p class="eyebrow">The handbook</p><h1>Take it one question at a time.</h1>
@@ -284,420 +294,420 @@ Family history field guide</a>
 <button type="button" id="reset">Reset</button>
 </div>
 <p class="count" role="status" id="shown"></p>
-<div class="grid" id="ideas"><section class="idea" data-group="Stories and voices">
+<div class="grid" id="ideas"><section class="idea" id="V01" data-group="Stories and voices">
           <div class="idea-top"><span>V01</span> Stories and voices</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><circle cx="53" cy="44" r="23" fill="#19463e"/><path d="M48 34l16 10-16 10z" fill="#fcf7e9" stroke="none" stroke-width="1"/><rect x="86" y="42.0" width="3" height="4.0" rx="1" fill="#45857b"/><rect x="91" y="33.78745662130435" width="3" height="20.4250867573913" rx="1" fill="#45857b"/><rect x="96" y="29.977187283631366" width="3" height="28.045625432737264" rx="1" fill="#45857b"/><rect x="101" y="38.12000312664102" width="3" height="11.75999374671795" rx="1" fill="#45857b"/><rect x="106" y="31.357586366736555" width="3" height="25.28482726652689" rx="1" fill="#45857b"/><rect x="111" y="24.694152902943706" width="3" height="38.61169419411259" rx="1" fill="#45857b"/><rect x="116" y="33.29103221584859" width="3" height="21.417935568302816" rx="1" fill="#45857b"/><rect x="121" y="34.92545546768673" width="3" height="18.149089064626533" rx="1" fill="#45857b"/><rect x="126" y="26.950847304416197" width="3" height="34.09830539116761" rx="1" fill="#45857b"/><rect x="131" y="32.69615972377398" width="3" height="22.60768055245204" rx="1" fill="#45857b"/><rect x="136" y="40.17422985566799" width="3" height="7.651540288664029" rx="1" fill="#45857b"/><rect x="141" y="35.36297260014348" width="3" height="17.274054799713035" rx="1" fill="#45857b"/><rect x="146" y="38.67067307475309" width="3" height="10.65865385049382" rx="1" fill="#c35a34"/><rect x="151" y="41.982500038637596" width="3" height="4.034999922724802" rx="1" fill="#c35a34"/><rect x="156" y="39.3554737788488" width="3" height="9.2890524423024" rx="1" fill="#c35a34"/><rect x="161" y="35.28858871681534" width="3" height="17.422822566369323" rx="1" fill="#c35a34"/><rect x="166" y="38.54057618350367" width="3" height="10.918847632992666" rx="1" fill="#c35a34"/><rect x="171" y="34.59137807134586" width="3" height="18.81724385730828" rx="1" fill="#c35a34"/><rect x="176" y="26.922065844063418" width="3" height="34.155868311873164" rx="1" fill="#c35a34"/><rect x="181" y="32.497347116648385" width="3" height="23.005305766703223" rx="1" fill="#c35a34"/><rect x="186" y="36.02989326682562" width="3" height="15.940213466348766" rx="1" fill="#c35a34"/><rect x="191" y="25.170256848382287" width="3" height="37.659486303235425" rx="1" fill="#c35a34"/><rect x="196" y="29.239762299791877" width="3" height="29.52047540041624" rx="1" fill="#c35a34"/><rect x="201" y="40.65056331748107" width="3" height="6.69887336503786" rx="1" fill="#c35a34"/><rect x="206" y="30.671646927677422" width="3" height="26.65670614464516" rx="1" fill="#45857b"/><rect x="211" y="32.62271554007151" width="3" height="22.754568919856975" rx="1" fill="#45857b"/><rect x="216" y="40.76473058485407" width="3" height="6.470538830291863" rx="1" fill="#45857b"/><rect x="221" y="39.37703655261655" width="3" height="9.245926894766892" rx="1" fill="#45857b"/><rect x="226" y="41.94512285593838" width="3" height="4.109754288123238" rx="1" fill="#45857b"/><rect x="231" y="40.48782795614054" width="3" height="7.0243440877189105" rx="1" fill="#45857b"/><rect x="236" y="38.44488622302236" width="3" height="11.11022755395528" rx="1" fill="#45857b"/><rect x="241" y="31.77223407236103" width="3" height="24.455531855277943" rx="1" fill="#45857b"/><rect x="246" y="33.669599635669414" width="3" height="20.66080072866118" rx="1" fill="#45857b"/><rect x="251" y="38.04507688998719" width="3" height="11.909846220025617" rx="1" fill="#45857b"/><rect x="256" y="26.34603868257905" width="3" height="35.3079226348419" rx="1" fill="#45857b"/><rect x="261" y="27.76638692886943" width="3" height="32.46722614226114" rx="1" fill="#45857b"/><rect x="35" y="80" width="172" height="7" rx="2" fill="#90b493"/><rect x="35" y="96" width="217" height="7" rx="2" fill="#e4dec8"/><rect x="35" y="112" width="138" height="7" rx="2" fill="#90b493"/><rect x="110" y="96" width="42" height="7" rx="2" fill="#edbf68"/></svg><h2>Listening page</h2>
           <p class="question">Can I hear the rest?</p>
           <p>Pair a short excerpt with the exact time on a full recording.</p>
           <p class="caution"><b>Check</b> Clear both audiences before linking the long file.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V03" data-group="Stories and voices">
           <div class="idea-top"><span>V03</span> Stories and voices</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><rect x="40" y="16" width="213" height="118" rx="4" fill="#19463e"/><rect x="45" y="21" width="203" height="108" rx="1" fill="#fcf7e9"/><circle cx="78" cy="52" r="21" fill="#c35a34"/><circle cx="78" cy="46" r="7" fill="#fcf7e9"/><rect x="65" y="55" width="26" height="10" rx="5" fill="#fcf7e9"/><rect x="111" y="38" width="116" height="9" rx="4" fill="#45857b"/><rect x="111" y="57" width="70" height="5" rx="4" fill="#90b493"/><rect x="58" y="84" width="177" height="6" rx="2" fill="#90b493"/><rect x="58" y="97" width="177" height="6" rx="2" fill="#90b493"/><rect x="58" y="110" width="147" height="6" rx="2" fill="#edbf68"/></svg><h2>Person page</h2>
           <p class="question">Who is this to me?</p>
           <p>Start with a relationship path, era, place and one telling detail.</p>
           <p class="caution"><b>Check</b> Allow a profile without dates, a picture or a proved link.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V04" data-group="Stories and voices">
           <div class="idea-top"><span>V04</span> Stories and voices</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><rect x="33" y="15" width="228" height="117" rx="4" fill="#19463e"/><rect x="38" y="20" width="218" height="107" rx="4" fill="#90b493"/><path d="M38 84L80 41 155 99 184 66 256 100V127H38Z" fill="#45857b" stroke="none" stroke-width="1"/><rect x="55" y="88" width="42" height="32" rx="13" fill="#374f74"/><circle cx="76" cy="70" r="14" fill="#fcf7e9"/><circle cx="90" cy="57" r="10" fill="#19463e"/><text x="90" y="61" font-size="12" text-anchor="middle" fill="#fcf7e9" font-family="sans-serif">1</text><rect x="124" y="76" width="42" height="44" rx="13" fill="#edbf68"/><circle cx="145" cy="58" r="14" fill="#fcf7e9"/><circle cx="159" cy="45" r="10" fill="#19463e"/><text x="159" y="49" font-size="12" text-anchor="middle" fill="#fcf7e9" font-family="sans-serif">2</text><rect x="192" y="96" width="42" height="24" rx="13" fill="#c35a34"/><circle cx="213" cy="78" r="14" fill="#fcf7e9"/><circle cx="227" cy="65" r="10" fill="#19463e"/><text x="227" y="69" font-size="12" text-anchor="middle" fill="#fcf7e9" font-family="sans-serif">3</text></svg><h2>Annotated album</h2>
           <p class="question">Who is standing in the picture?</p>
           <p>Number positions manually and link to the teller and identification date.</p>
           <p class="caution"><b>Check</b> Keep disputed names, infants and partially hidden people distinct.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V11" data-group="People and relationships">
           <div class="idea-top"><span>V11</span> People and relationships</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><path d="M124 131a22 22 0 0 1 44 0z" fill="#19463e" stroke="none" stroke-width="1"/><path d="M110.018 128.869 A36 36 0 0 1 144.869 94.018" fill="none" stroke="#45857b" stroke-width="26"/><path d="M147.131 94.018 A36 36 0 0 1 181.982 128.869" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M80.033 127.927 A66 66 0 0 1 97.888 84.820" fill="none" stroke="#90b493" stroke-width="26"/><path d="M100.820 81.888 A66 66 0 0 1 143.927 64.033" fill="none" stroke="#45857b" stroke-width="26"/><path d="M148.073 64.033 A66 66 0 0 1 191.180 81.888" fill="none" stroke="#edbf68" stroke-width="26"/><path d="M194.112 84.820 A66 66 0 0 1 211.967 127.927" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M50.047 126.985 A96 96 0 0 1 56.197 96.066" fill="none" stroke="#90b493" stroke-width="26"/><path d="M58.505 90.495 A96 96 0 0 1 76.019 64.283" fill="none" stroke="#90b493" stroke-width="26"/><path d="M80.283 60.019 A96 96 0 0 1 106.495 42.505" fill="none" stroke="#45857b" stroke-width="26"/><path d="M112.066 40.197 A96 96 0 0 1 142.985 34.047" fill="none" stroke="#45857b" stroke-width="26"/><path d="M149.015 34.047 A96 96 0 0 1 179.934 40.197" fill="none" stroke="#e4dec8" stroke-width="26"/><path d="M185.505 42.505 A96 96 0 0 1 211.717 60.019" fill="none" stroke="#edbf68" stroke-width="26"/><path d="M215.981 64.283 A96 96 0 0 1 233.495 90.495" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M235.803 96.066 A96 96 0 0 1 241.953 126.985" fill="none" stroke="#c35a34" stroke-width="26"/><path d="M32.056 126.419 A114 114 0 0 1 62.898 51.962" fill="none" stroke="#19463e" stroke-width="2"/><path d="M67.962 46.898 A114 114 0 0 1 142.419 16.056" fill="none" stroke="#19463e" stroke-width="2"/><path d="M149.581 16.056 A114 114 0 0 1 224.038 46.898" fill="none" stroke="#19463e" stroke-width="2"/><path d="M229.102 51.962 A114 114 0 0 1 259.944 126.419" fill="none" stroke="#19463e" stroke-width="2"/></svg><h2>Ancestor fan</h2>
           <p class="question">How far back do the branches go?</p>
           <p>Put parents in the first ring and bracket family names outside.</p>
           <p class="caution"><b>Check</b> Label the focus. A shared center requires the same selected parent set.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V12" data-group="People and relationships">
           <div class="idea-top"><span>V12</span> People and relationships</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><path d="M146 37 L146 50" fill="none" stroke="#19463e" stroke-width="2" /><path d="M39 50 L253 50" fill="none" stroke="#19463e" stroke-width="2" /><path d="M39 50 L39 66" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="39" cy="70" r="10" fill="#45857b"/><path d="M39 80 L39 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M19 98 L59 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M19 98 L19 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="19" cy="119" r="8" fill="#90b493"/><path d="M59 98 L59 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="59" cy="119" r="8" fill="#edbf68"/><path d="M146 50 L146 66" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="146" cy="70" r="10" fill="#c35a34"/><path d="M146 80 L146 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M126 98 L166 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M126 98 L126 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="126" cy="119" r="8" fill="#90b493"/><path d="M166 98 L166 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="166" cy="119" r="8" fill="#edbf68"/><path d="M253 50 L253 66" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="253" cy="70" r="10" fill="#45857b"/><path d="M253 80 L253 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M233 98 L273 98" fill="none" stroke="#19463e" stroke-width="2" /><path d="M233 98 L233 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="233" cy="119" r="8" fill="#90b493"/><path d="M273 98 L273 116" fill="none" stroke="#19463e" stroke-width="2" /><circle cx="273" cy="119" r="8" fill="#edbf68"/><circle cx="146" cy="31" r="11" fill="#19463e"/></svg><h2>Descendant tree</h2>
           <p class="question">Where are the cousins?</p>
           <p>Start with a household and open one child’s branch at a time.</p>
           <p class="caution"><b>Check</b> Preserve single parents, adoption and multiple households.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V13" data-group="People and relationships">
           <div class="idea-top"><span>V13</span> People and relationships</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><path d="M38 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="16" y="18" width="44" height="18" rx="4" fill="#90b493"/><path d="M103 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="81" y="18" width="44" height="18" rx="4" fill="#45857b"/><path d="M189 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="167" y="18" width="44" height="18" rx="4" fill="#edbf68"/><path d="M254 27V47H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="232" y="18" width="44" height="18" rx="4" fill="#90b493"/><path d="M50 119V99H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="28" y="110" width="44" height="18" rx="4" fill="#45857b"/><path d="M147 119V99H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="125" y="110" width="44" height="18" rx="4" fill="#edbf68"/><path d="M244 119V99H146V72" fill="none" stroke="#19463e" stroke-width="1.8"/><rect x="222" y="110" width="44" height="18" rx="4" fill="#90b493"/><rect x="107" y="57" width="78" height="32" rx="7" fill="#c35a34"/><path d="M125 73 L167 73" fill="none" stroke="#fcf7e9" stroke-width="4" /></svg><h2>Hourglass</h2>
           <p class="question">Who came before and after one person?</p>
           <p>Focus a central row between ancestors and descendants.</p>
           <p class="caution"><b>Check</b> Offer a compact list on small screens.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V15" data-group="People and relationships">
           <div class="idea-top"><span>V15</span> People and relationships</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><path d="M51 110 L107 70" fill="none" stroke="#19463e" stroke-width="3" /><path d="M107 70 L146 28" fill="none" stroke="#19463e" stroke-width="3" /><path d="M146 28 L182 70" fill="none" stroke="#19463e" stroke-width="3" /><path d="M182 70 L242 110" fill="none" stroke="#19463e" stroke-width="3" /><path d="M107 70 L150 110" fill="none" stroke="#e4dec8" stroke-width="3" /><path d="M107 70 L51 43" fill="none" stroke="#e4dec8" stroke-width="3" /><path d="M182 70 L246 38" fill="none" stroke="#e4dec8" stroke-width="3" /><circle cx="150" cy="110" r="8" fill="#e4dec8"/><circle cx="51" cy="43" r="8" fill="#e4dec8"/><circle cx="246" cy="38" r="8" fill="#e4dec8"/><circle cx="51" cy="110" r="14" fill="#fcf7e9"/><circle cx="51" cy="110" r="10" fill="#c35a34"/><circle cx="107" cy="70" r="14" fill="#fcf7e9"/><circle cx="107" cy="70" r="10" fill="#45857b"/><circle cx="146" cy="28" r="14" fill="#fcf7e9"/><circle cx="146" cy="28" r="10" fill="#45857b"/><circle cx="182" cy="70" r="14" fill="#fcf7e9"/><circle cx="182" cy="70" r="10" fill="#45857b"/><circle cx="242" cy="110" r="14" fill="#fcf7e9"/><circle cx="242" cy="110" r="10" fill="#c35a34"/></svg><h2>Relationship path</h2>
           <p class="question">How do we connect?</p>
           <p>Give a step-by-step path between two selected people.</p>
           <p class="caution"><b>Check</b> State roles and confidence. Count no cousins over an unsupported link.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V16" data-group="People and relationships">
           <div class="idea-top"><span>V16</span> People and relationships</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><rect x="33" y="21" width="228" height="110" rx="0" fill="#19463e"/><rect x="36" y="24" width="50" height="104" rx="0" fill="#45857b"/><rect x="89" y="24" width="58" height="50" rx="0" fill="#90b493"/><rect x="89" y="78" width="58" height="50" rx="0" fill="#edbf68"/><rect x="150" y="24" width="46" height="23" rx="0" fill="#45857b"/><rect x="150" y="51" width="46" height="23" rx="0" fill="#fcf7e9"/><rect x="150" y="78" width="46" height="23" rx="0" fill="#c35a34"/><rect x="150" y="105" width="46" height="23" rx="0" fill="#90b493"/><rect x="199" y="24.0" width="59" height="10" rx="0" fill="#45857b"/><rect x="199" y="37.5" width="59" height="10" rx="0" fill="#edbf68"/><rect x="199" y="51.0" width="59" height="10" rx="0" fill="#e4dec8"/><rect x="199" y="64.5" width="59" height="10" rx="0" fill="#90b493"/><rect x="199" y="78.0" width="59" height="10" rx="0" fill="#c35a34"/><rect x="199" y="91.5" width="59" height="10" rx="0" fill="#e4dec8"/><rect x="199" y="105.0" width="59" height="10" rx="0" fill="#45857b"/><rect x="199" y="118.5" width="59" height="10" rx="0" fill="#fcf7e9"/></svg><h2>Kinship quilt</h2>
           <p class="question">Where are the gaps?</p>
           <p>Divide space by parent slots and open the evidence from each cell.</p>
           <p class="caution"><b>Check</b> Distinguish unknown, withheld and outside the selected line.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V21" data-group="Time and context">
           <div class="idea-top"><span>V21</span> Time and context</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><path d="M44 15 L44 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M95 15 L95 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M146 15 L146 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M197 15 L197 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><path d="M248 15 L248 132" fill="none" stroke="#e4dec8" stroke-width="1.5" /><rect x="31" y="27" width="114" height="12" rx="4" fill="#45857b"/><circle cx="31" cy="33" r="4" fill="#fcf7e9"/><rect x="78" y="53" width="148" height="12" rx="4" fill="#c35a34"/><circle cx="78" cy="59" r="4" fill="#fcf7e9"/><rect x="116" y="79" width="81" height="12" rx="4" fill="#374f74"/><circle cx="116" cy="85" r="4" fill="#fcf7e9"/><rect x="175" y="105" width="77" height="12" rx="4" fill="#90b493"/><circle cx="175" cy="111" r="4" fill="#fcf7e9"/><path d="M133 10 L133 133" fill="none" stroke="#19463e" stroke-width="2" /><path d="M127 11h12l-6 8z" fill="#19463e" stroke="none" stroke-width="1"/></svg><h2>Life lines</h2>
           <p class="question">Whose lives overlapped?</p>
           <p>Align lifespans on one axis with a movable year cursor.</p>
           <p class="caution"><b>Check</b> Overlap establishes opportunity only.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V31" data-group="Places and journeys">
           <div class="idea-top"><span>V31</span> Places and journeys</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><rect x="27" y="17" width="240" height="116" rx="4" fill="#dbdfc5"/><path d="M27 96Q78 101 94 63T137 56T180 56Q225 57 231 17H267V133H27Z" fill="#accfc3" stroke="none" stroke-width="1"/><path d="M27 42Q77 63 95 38T169 46T200 17M53 113L102 109 115 76 189 73 222 39" fill="none" stroke="#fcf7e9" stroke-width="6"/><path d="M60 98 Q79 25 136 44T227 90" fill="none" stroke="#19463e" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="60" cy="98" r="10" fill="#fcf7e9"/><circle cx="60" cy="98" r="6" fill="#c35a34"/><circle cx="136" cy="44" r="10" fill="#fcf7e9"/><circle cx="136" cy="44" r="6" fill="#c35a34"/><circle cx="227" cy="90" r="10" fill="#fcf7e9"/><circle cx="227" cy="90" r="6" fill="#c35a34"/></svg><h2>Family atlas</h2>
           <p class="question">Where did these lives intersect?</p>
           <p>Cluster places. Filter by person and period. Offer pan, zoom, reset and a list.</p>
           <p class="caution"><b>Check</b> Show precision. Don’t map a private home.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V41" data-group="Evidence and discovery">
           <div class="idea-top"><span>V41</span> Evidence and discovery</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><rect x="29" y="15" width="113" height="119" rx="4" fill="#ebdcbb"/><rect x="150" y="15" width="113" height="119" rx="4" fill="#e4dec8"/><path d="M40 33q7-9 12 0 t12 -2t15 0t10 1t15 -1t10 1t15 0" fill="none" stroke="#19463e" stroke-width="1.5"/><rect x="161" y="30" width="86" height="6" rx="2" fill="#45857b"/><path d="M40 49q7-9 12 0 t12 -2t15 0t10 1t15 -1t10 1t15 0" fill="none" stroke="#19463e" stroke-width="1.5"/><rect x="161" y="46" width="73" height="6" rx="2" fill="#45857b"/><rect x="31" y="57" width="105" height="16" rx="0" fill="#edbf68"/><rect x="153" y="57" width="106" height="16" rx="0" fill="#edbf68"/><path d="M40 65q7-9 12 0 t12 -2t15 0t10 1t15 -1t10 1t15 0" fill="none" stroke="#19463e" stroke-width="1.5"/><rect x="161" y="62" width="60" height="6" rx="2" fill="#45857b"/><path d="M40 81q7-9 12 0 t12 -2t15 0t10 1t15 -1t10 1t15 0" fill="none" stroke="#19463e" stroke-width="1.5"/><rect x="161" y="78" width="86" height="6" rx="2" fill="#45857b"/><path d="M40 97q7-9 12 0 t12 -2t15 0t10 1t15 -1t10 1t15 0" fill="none" stroke="#19463e" stroke-width="1.5"/><rect x="161" y="94" width="73" height="6" rx="2" fill="#45857b"/><path d="M40 113q7-9 12 0 t12 -2t15 0t10 1t15 -1t10 1t15 0" fill="none" stroke="#19463e" stroke-width="1.5"/><rect x="161" y="110" width="60" height="6" rx="2" fill="#45857b"/></svg><h2>Close reading</h2>
           <p class="question">Can I follow the handwriting?</p>
           <p>Synchronize a page, line pointers, literal text and translation.</p>
           <p class="caution"><b>Check</b> Retain the entire unmodified image.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V44" data-group="Evidence and discovery">
           <div class="idea-top"><span>V44</span> Evidence and discovery</div>
           <svg viewBox="0 0 294 144" aria-hidden="true"><rect x="32" y="18" width="230" height="114" rx="4" fill="#19463e"/><rect x="35" y="39" width="224" height="90" rx="0" fill="#fcf7e9"/><rect x="44" y="50" width="68" height="6" rx="2" fill="#90b493"/><circle cx="141" cy="53" r="6" fill="#45857b"/><circle cx="173" cy="53" r="6" fill="#90b493"/><circle cx="205" cy="53" r="6" fill="#90b493"/><rect x="44" y="71" width="52" height="6" rx="2" fill="#90b493"/><circle cx="141" cy="74" r="6" fill="#45857b"/><circle cx="173" cy="74" r="6" fill="#90b493"/><rect x="44" y="92" width="68" height="6" rx="2" fill="#90b493"/><circle cx="173" cy="95" r="6" fill="#c35a34"/><circle cx="237" cy="95" r="6" fill="#45857b"/><rect x="44" y="113" width="52" height="6" rx="2" fill="#90b493"/><circle cx="141" cy="116" r="6" fill="#90b493"/><circle cx="205" cy="116" r="6" fill="#90b493"/><circle cx="237" cy="116" r="6" fill="#45857b"/></svg><h2>Claim matrix</h2>
           <p class="question">Why do you believe this?</p>
           <p>List claims against supporting, competing and dependent sources.</p>
           <p class="caution"><b>Check</b> Multiple copies can share one informant.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V02" data-group="Stories and voices">
           <div class="idea-top"><span>V02</span> Stories and voices</div>
           <h2>Family introduction</h2>
           <p class="question">Why are we doing this?</p>
           <p>Lead with one voice, one paragraph and a question a relative can answer.</p>
           <p class="caution"><b>Check</b> Say what AI helped with and which words a human heard.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V05" data-group="Stories and voices">
           <div class="idea-top"><span>V05</span> Stories and voices</div>
           <h2>Photograph front and back</h2>
           <p class="question">Who supplied the date?</p>
           <p>Flip between views while retaining the whole spread and captions.</p>
           <p class="caution"><b>Check</b> Separate an inscription from a later identification.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V06" data-group="Stories and voices">
           <div class="idea-top"><span>V06</span> Stories and voices</div>
           <h2>Letter and envelope</h2>
           <p class="question">Where was it going?</p>
           <p>Pair letter, postmark, transcription, writer and recipient.</p>
           <p class="caution"><b>Check</b> A postmark need not be the day of writing.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V07" data-group="Stories and voices">
           <div class="idea-top"><span>V07</span> Stories and voices</div>
           <h2>Memoir reader</h2>
           <p class="question">What was happening before this paragraph?</p>
           <p>Anchor a passage inside the entire authorized work and offer a literal reading.</p>
           <p class="caution"><b>Check</b> Never quietly modernize the original.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V08" data-group="Stories and voices">
           <div class="idea-top"><span>V08</span> Stories and voices</div>
           <h2>Voice index</h2>
           <p class="question">When did she mention the old neighborhood?</p>
           <p>Search alternate names and jump to matching chapter times.</p>
           <p class="caution"><b>Check</b> Verify an automated transcript before quoting.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V09" data-group="Stories and voices">
           <div class="idea-top"><span>V09</span> Stories and voices</div>
           <h2>Story and sources</h2>
           <p class="question">Where did you find that detail?</p>
           <p>Open each marked sentence beside the statement that supports it.</p>
           <p class="caution"><b>Check</b> Show uncertainty in the sentence too.</p>
         </section>
-<section class="idea" data-group="Stories and voices">
+<section class="idea" id="V10" data-group="Stories and voices">
           <div class="idea-top"><span>V10</span> Stories and voices</div>
           <h2>Question beside a story</h2>
           <p class="question">Could I be the person who knows?</p>
           <p>Give a short unresolved question and invite a targeted contribution.</p>
           <p class="caution"><b>Check</b> Let the contributor choose credit and audience.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V14" data-group="People and relationships">
           <div class="idea-top"><span>V14</span> People and relationships</div>
           <h2>Sideways tree</h2>
           <p class="question">Which people are siblings?</p>
           <p>Expand generations left to right with partners on separate connectors.</p>
           <p class="caution"><b>Check</b> A spouse need not be a parent.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V17" data-group="People and relationships">
           <div class="idea-top"><span>V17</span> People and relationships</div>
           <h2>H-tree and numbered list</h2>
           <p class="question">Can I locate a numbered ancestor?</p>
           <p>Pair a folded pedigree with a numbered text index.</p>
           <p class="caution"><b>Check</b> An ancestor position is different from a person ID.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V18" data-group="People and relationships">
           <div class="idea-top"><span>V18</span> People and relationships</div>
           <h2>Whole-family wall</h2>
           <p class="question">Can I find myself in a large group?</p>
           <p>Search and highlight one branch with print tiles and overlap marks.</p>
           <p class="caution"><b>Check</b> Count repeated people separately from chart positions.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V19" data-group="People and relationships">
           <div class="idea-top"><span>V19</span> People and relationships</div>
           <h2>Network explorer</h2>
           <p class="question">Which families cross paths?</p>
           <p>Use labeled edges and a selected path. Offer optional depth or rotation.</p>
           <p class="caution"><b>Check</b> A spatial layout can imply misleading closeness. Provide a flat view.</p>
         </section>
-<section class="idea" data-group="People and relationships">
+<section class="idea" id="V20" data-group="People and relationships">
           <div class="idea-top"><span>V20</span> People and relationships</div>
           <h2>Portrait directory</h2>
           <p class="question">Who might I recognize?</p>
           <p>Use aliases, roles, portraits and spelling-aware search.</p>
           <p class="caution"><b>Check</b> Provide a real name label even without a picture.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V22" data-group="Time and context">
           <div class="idea-top"><span>V22</span> Time and context</div>
           <h2>Household snapshots</h2>
           <p class="question">Who shared the home in each count?</p>
           <p>Show a row per census with roles as written.</p>
           <p class="caution"><b>Check</b> Never infer a genetic link from a shared roof.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V23" data-group="Time and context">
           <div class="idea-top"><span>V23</span> Time and context</div>
           <h2>Work and school</h2>
           <p class="question">Were they in the same class or shop?</p>
           <p>Plot dated attendance and job periods against institutions.</p>
           <p class="caution"><b>Check</b> Recognize a directory’s publication lag.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V24" data-group="Time and context">
           <div class="idea-top"><span>V24</span> Time and context</div>
           <h2>World, town and household</h2>
           <p class="question">What did a particular year mean here?</p>
           <p>Stack public events, local events and personal records.</p>
           <p class="caution"><b>Check</b> Keep the three kinds of evidence distinct.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V25" data-group="Time and context">
           <div class="idea-top"><span>V25</span> Time and context</div>
           <h2>One year in clippings</h2>
           <p class="question">What were the headlines that week?</p>
           <p>Line up articles and follow-ups by issue and edition.</p>
           <p class="caution"><b>Check</b> Mark reprinted stories as related.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V26" data-group="Time and context">
           <div class="idea-top"><span>V26</span> Time and context</div>
           <h2>A day in a life</h2>
           <p class="question">What happened on a particular day?</p>
           <p>Sequence only timed or explicitly ordered details.</p>
           <p class="caution"><b>Check</b> Leave unrecorded hours blank.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V27" data-group="Time and context">
           <div class="idea-top"><span>V27</span> Time and context</div>
           <h2>Two accounts in parallel</h2>
           <p class="question">Did the family tell it differently later?</p>
           <p>Align the event date with the dates of telling and correction.</p>
           <p class="caution"><b>Check</b> Do not force a single timeline through competing claims.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V28" data-group="Time and context">
           <div class="idea-top"><span>V28</span> Time and context</div>
           <h2>Surname over time</h2>
           <p class="question">When did a spelling change?</p>
           <p>Place each original form along a timeline with source links.</p>
           <p class="caution"><b>Check</b> A clerk’s spelling may belong to the clerk.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V29" data-group="Time and context">
           <div class="idea-top"><span>V29</span> Time and context</div>
           <h2>Ancestor age comparison</h2>
           <p class="question">What had they done by my age?</p>
           <p>Align exact or approximate age intervals.</p>
           <p class="caution"><b>Check</b> Do not turn rounded ages into birthdays.</p>
         </section>
-<section class="idea" data-group="Time and context">
+<section class="idea" id="V30" data-group="Time and context">
           <div class="idea-top"><span>V30</span> Time and context</div>
           <h2>Research editions</h2>
           <p class="question">What has changed since the last visit?</p>
           <p>Show additions, corrections and retracted links by edition.</p>
           <p class="caution"><b>Check</b> A correction can remove an earlier chart path.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V32" data-group="Places and journeys">
           <div class="idea-top"><span>V32</span> Places and journeys</div>
           <h2>Place in a sentence</h2>
           <p class="question">Where is the village mentioned here?</p>
           <p>Open the historical place and its map, preserving the reading position.</p>
           <p class="caution"><b>Check</b> Resolve repeated names by jurisdiction and year.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V33" data-group="Places and journeys">
           <div class="idea-top"><span>V33</span> Places and journeys</div>
           <h2>Journey in stages</h2>
           <p class="question">When did the household move?</p>
           <p>Connect dated sightings in sequence, with gaps between them.</p>
           <p class="caution"><b>Check</b> An inferred route must look different from a recorded journey.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V34" data-group="Places and journeys">
           <div class="idea-top"><span>V34</span> Places and journeys</div>
           <h2>Boundary map</h2>
           <p class="question">Which office kept the book?</p>
           <p>Compare the historical boundary with today’s and link both catalogs.</p>
           <p class="caution"><b>Check</b> Attach a boundary date and source.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V35" data-group="Places and journeys">
           <div class="idea-top"><span>V35</span> Places and journeys</div>
           <h2>Then and now</h2>
           <p class="question">What was on this corner?</p>
           <p>Show dated public views or maps side by side.</p>
           <p class="caution"><b>Check</b> Check alignment and rights before layering.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V36" data-group="Places and journeys">
           <div class="idea-top"><span>V36</span> Places and journeys</div>
           <h2>Land diagram</h2>
           <p class="question">Are these two descriptions of one parcel?</p>
           <p>Draw calls, landmarks, bearings and the closing error.</p>
           <p class="caution"><b>Check</b> Label a sketch. It is not a survey.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V37" data-group="Places and journeys">
           <div class="idea-top"><span>V37</span> Places and journeys</div>
           <h2>Parcel succession</h2>
           <p class="question">How did the property change hands?</p>
           <p>Follow transactions and partial shares by book and page.</p>
           <p class="caution"><b>Check</b> Separate title, tax payment, occupation and inheritance.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V38" data-group="Places and journeys">
           <div class="idea-top"><span>V38</span> Places and journeys</div>
           <h2>Passenger manifest</h2>
           <p class="question">Is this person ours?</p>
           <p>Pair a complete row and continuation with later household candidates.</p>
           <p class="caution"><b>Check</b> Prove the passenger’s identity and descent separately.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V39" data-group="Places and journeys">
           <div class="idea-top"><span>V39</span> Places and journeys</div>
           <h2>Cemetery walk</h2>
           <p class="question">What can I check in person?</p>
           <p>Group permitted stops by public section with monument directions.</p>
           <p class="caution"><b>Check</b> One stone can appear in several photographs.</p>
         </section>
-<section class="idea" data-group="Places and journeys">
+<section class="idea" id="V40" data-group="Places and journeys">
           <div class="idea-top"><span>V40</span> Places and journeys</div>
           <h2>Trip booklet</h2>
           <p class="question">Where should we go for one afternoon?</p>
           <p>Give a printable short route, historic names and a few open questions.</p>
           <p class="caution"><b>Check</b> Keep private directions and access permissions out of shared copies.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V42" data-group="Evidence and discovery">
           <div class="idea-top"><span>V42</span> Evidence and discovery</div>
           <h2>Two images of one mark</h2>
           <p class="question">What is that last digit?</p>
           <p>Compare angles, exposure or neighboring words at equal scale.</p>
           <p class="caution"><b>Check</b> Restoration can introduce strokes. Keep the source visible.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V43" data-group="Evidence and discovery">
           <div class="idea-top"><span>V43</span> Evidence and discovery</div>
           <h2>Two name candidates</h2>
           <p class="question">Do these records concern the same person?</p>
           <p>Split household, occupation, dates and witnesses into columns.</p>
           <p class="caution"><b>Check</b> Require a decision note before merging.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V45" data-group="Evidence and discovery">
           <div class="idea-top"><span>V45</span> Evidence and discovery</div>
           <h2>Provisional links</h2>
           <p class="question">What breaks if this parent is wrong?</p>
           <p>Toggle the contested link and show which paths depend on it.</p>
           <p class="caution"><b>Check</b> Do not hide a gap with a shortened chain.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V46" data-group="Evidence and discovery">
           <div class="idea-top"><span>V46</span> Evidence and discovery</div>
           <h2>Source cards</h2>
           <p class="question">How can I get to that exact line?</p>
           <p>Show collection, original locator, digital view, status and return link.</p>
           <p class="caution"><b>Check</b> A catalog record cannot stand in for an inspected image.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V47" data-group="Evidence and discovery">
           <div class="idea-top"><span>V47</span> Evidence and discovery</div>
           <h2>Archive shelf</h2>
           <p class="question">Where is the complete volume?</p>
           <p>Link excerpts to page numbers in authorized books, films and issues.</p>
           <p class="caution"><b>Check</b> Keep restricted originals outside reader builds.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V48" data-group="Evidence and discovery">
           <div class="idea-top"><span>V48</span> Evidence and discovery</div>
           <h2>Office and service record</h2>
           <p class="question">What did they do in that role?</p>
           <p>Connect a record of appointment to dated acts and minutes.</p>
           <p class="caution"><b>Check</b> An honorific is not evidence of a legal appointment.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V49" data-group="Evidence and discovery">
           <div class="idea-top"><span>V49</span> Evidence and discovery</div>
           <h2>Coverage report</h2>
           <p class="question">Which items are still unread?</p>
           <p>Compare files to the register, claims and visible pages in both directions.</p>
           <p class="caution"><b>Check</b> Separate reviewed exclusions from omissions.</p>
         </section>
-<section class="idea" data-group="Evidence and discovery">
+<section class="idea" id="V50" data-group="Evidence and discovery">
           <div class="idea-top"><span>V50</span> Evidence and discovery</div>
           <h2>Open questions board</h2>
           <p class="question">What can a new lead change?</p>
           <p>Show answers, progress, leads and unanswered questions beside the next test.</p>
           <p class="caution"><b>Check</b> Do not report a blocked search as negative evidence.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V51" data-group="Reading and collaboration">
           <div class="idea-top"><span>V51</span> Reading and collaboration</div>
           <h2>Guided start</h2>
           <p class="question">Where should I begin?</p>
           <p>Ask about time, interests and a branch. Offer a route without a known branch.</p>
           <p class="caution"><b>Check</b> Keep questions optional and provide an immediate destination.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V52" data-group="Reading and collaboration">
           <div class="idea-top"><span>V52</span> Reading and collaboration</div>
           <h2>Preview carousel</h2>
           <p class="question">What can I do here?</p>
           <p>Show three different entry points with visible controls and a list.</p>
           <p class="caution"><b>Check</b> Let visitors pause and honor reduced motion.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V53" data-group="Reading and collaboration">
           <div class="idea-top"><span>V53</span> Reading and collaboration</div>
           <h2>Names in context</h2>
           <p class="question">Which person is speaking?</p>
           <p>Offer a short relationship and era on hover, keyboard focus or tap.</p>
           <p class="caution"><b>Check</b> Leave ambiguous names as text or show candidates.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V54" data-group="Reading and collaboration">
           <div class="idea-top"><span>V54</span> Reading and collaboration</div>
           <h2>Family today</h2>
           <p class="question">Can I find myself outside the pedigree?</p>
           <p>Give consented living relatives and chosen family a directory.</p>
           <p class="caution"><b>Check</b> Do not treat absence from a chart as absence from the family.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V55" data-group="Reading and collaboration">
           <div class="idea-top"><span>V55</span> Reading and collaboration</div>
           <h2>Contribution form</h2>
           <p class="question">Can I add a correction here?</p>
           <p>Keep the page in view and attach its item ID, time and version.</p>
           <p class="caution"><b>Check</b> Moderate submissions and get separate credit and use permission.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V56" data-group="Reading and collaboration">
           <div class="idea-top"><span>V56</span> Reading and collaboration</div>
           <h2>Saved reading</h2>
           <p class="question">Can I come back to this exact moment?</p>
           <p>Bookmark page, paragraph or cue and remember filters privately.</p>
           <p class="caution"><b>Check</b> Shared devices can reveal what someone read.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V57" data-group="Reading and collaboration">
           <div class="idea-top"><span>V57</span> Reading and collaboration</div>
           <h2>Linked notebook</h2>
           <p class="question">What else mentions this place?</p>
           <p>Use backlinks between events, people, places and documents.</p>
           <p class="caution"><b>Check</b> Co-occurrence does not create a relationship.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V58" data-group="Reading and collaboration">
           <div class="idea-top"><span>V58</span> Reading and collaboration</div>
           <h2>Research desk</h2>
           <p class="question">Who is looking at what?</p>
           <p>Display one scoped job, assignee, last receipt and next step per row.</p>
           <p class="caution"><b>Check</b> A request alone does not show someone is working.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V59" data-group="Reading and collaboration">
           <div class="idea-top"><span>V59</span> Reading and collaboration</div>
           <h2>Portable exchange</h2>
           <p class="question">Will a move lose anything?</p>
           <p>Compare tables, roles, alternatives and media before and after an export.</p>
           <p class="caution"><b>Check</b> Check the drawing as well as counts and files.</p>
         </section>
-<section class="idea" data-group="Reading and collaboration">
+<section class="idea" id="V60" data-group="Reading and collaboration">
           <div class="idea-top"><span>V60</span> Reading and collaboration</div>
           <h2>Take-home shelf</h2>
           <p class="question">What can I keep without an account?</p>
@@ -1747,73 +1757,45 @@ Write         Job folder only, no changes to master data
 <p>If this sounds like too much to maintain, host a family reading night. Sit down with one page and ask someone to bring the next one.</p>
 </template>
 <template id="doc-about" data-file="README.md" data-title="The Ultimate Genealogy Toolset &amp; Guide"><h1 id="the-ultimate-genealogy-toolset--guide">The Ultimate Genealogy Toolset &amp; Guide</h1>
-<p><strong>The best genealogy trick I know is to go visit someone in your family.</strong> Bring a photograph you’ve never quite understood. Put it between you and ask, “What was happening just outside this picture?”</p>
-<p><img src="assets/album.svg" alt="An illustrated photograph of a bus in an orchard, its handwritten caption, a pencil and a cassette on a table" /></p>
-<p>A census might tell you your grandmother drove a bus. Her daughter can tell you which seat she always tried to get. Ask her why. With her permission, get the answer in her own voice.</p>
-<p>I’d start there even if I already had a beautiful family tree. You can look up a record next month. You may get one afternoon with the person who knows why everyone in the photograph is laughing.</p>
-<p><strong>Bring home something the internet doesn’t have.</strong> Ask about letters, family photographs, a diary, a half-finished autobiography, the recipe that still has somebody’s handwriting on it. If there’s a thick notebook, take a slow phone video as you turn the pages. Pause on each side. You can pull out clear stills, have an AI draft a transcription, then read the hard words together. <a href="#read/pages">Here’s how to do it</a>.</p>
-<p><a href="#read/method">How I ran the project</a> · <a href="#read/brief">Give this file to an AI</a> · <a href="print/field-guide.pdf">Take the field guide with you</a></p>
-<h2 id="what-do-you-have-in-front-of-you">What do you have in front of you?</h2>
-<table>
-<thead>
-<tr>
-<th>I have…</th>
-<th>Start here</th>
-<th>Come away with</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Ten minutes with a relative</td>
-<td><a href="print/visit-card.pdf">Print the visit card</a> · <a href="#read/visit">Questions that work</a></td>
-<td>One story you can play back to them</td>
-</tr>
-<tr>
-<td>A box of photographs</td>
-<td><a href="field/album-log.html">Open the album log</a> · <a href="#read/field">How to save it</a></td>
-<td>Captions, names, corrections and who remembers what</td>
-</tr>
-<tr>
-<td>A video of handwritten pages</td>
-<td><a href="field/page-catcher.html">Page Catcher</a> · <a href="#read/pages">Walkthrough</a></td>
-<td>Selected stills, their times and a transcription request</td>
-</tr>
-<tr>
-<td>A long recording</td>
-<td><a href="field/listening-room.html">Listening room</a> · <a href="#read/voices">Voices and chapters</a></td>
-<td>A short excerpt with a path back to the full conversation</td>
-</tr>
-<tr>
-<td>An AI assistant</td>
-<td><a href="#read/brief">Give it this one file</a></td>
-<td>A first page with sources and one useful question</td>
-</tr>
-<tr>
-<td>A tree or a disputed name</td>
-<td><a href="#read/evidence">Check one relationship</a> · <a href="#read/search">Find records</a></td>
-<td>A documented link or a precise gap</td>
-</tr>
-<tr>
-<td>A family eager to see it</td>
-<td><a href="#read/stories">Write the story</a> · <a href="#read/design">Explore designs</a></td>
-<td>A page that makes sense to someone who missed the last reunion</td>
-</tr>
-</tbody>
-</table>
-<p><strong>The browser tools need no installation.</strong> On GitHub, choose <strong>Code → Download ZIP</strong>, extract it, then open <strong><a href="#home">Open me.html</a></strong> in a browser. GitHub’s file preview shows code for HTML tools. They work offline after download. Keep your own family files in a different private folder. The <a href="print/field-guide.pdf">printable field guide</a> works away from a screen.</p>
+<p><strong>The best genealogy trick I know is to visit someone in your family and talk to them.</strong> Have them share stories, photographs, old memoirs or letters. There is likely far more interesting material for you hidden away in dusty attics than in searchable public databases.</p>
+<blockquote>
+<p>I was never that interested in all the names, but if you could tell a story, then that’s interesting.</p>
+<p>— My late grandfather Bob, paraphrased from an interview about our family’s history</p>
+</blockquote>
+<p>In my opinion, the goal of genealogy should be to <strong>breathe life into your ancestors</strong>.</p>
+<p><a href="#read/design"><img src="assets/relationships.svg" alt="Six ways to picture a family. An ancestor fan, a descendant tree, an hourglass, a relationship path, a kinship quilt and life lines. Open the illustrated guide." /></a></p>
+<p>That said, here are the resources.</p>
+<h2 id="how-i-ran-the-project"><a href="#read/method">How I ran the project</a></h2>
+<p>Here’s how I went from interviews and family papers to a tree and a website my relatives could explore.</p>
+<h2 id="give-this-file-to-an-ai"><a href="#read/brief">Give this file to an AI</a></h2>
+<p>Start with one photograph, letter or memory. The file walks your assistant through writing a page you can take back to your family.</p>
+<h2 id="take-the-field-guide-with-you"><a href="print/field-guide.pdf">Take the field guide with you</a></h2>
+<p>Save the 12-page PDF on your phone or print it. Turn to page 2 for interview questions, page 3 for filming a book and page 4 for recording a voice.</p>
+<h2 id="tips-and-tricks-to-make-the-most-out-of-your-family-members-time--resources">Tips and tricks to make the most out of your family member’s time &amp; resources</h2>
+<p><strong>Ask the questions only they can answer.</strong> Bring a photograph you’ve never quite understood. “What was happening just outside this picture?” is a good place to start. Leave time for the first story to lead to a second. <a href="print/visit-card.pdf">Take the one-page visit card</a>.</p>
+<p><strong>Let them decide who gets to hear it.</strong> “Can I record this?” and “Can I send it to the cousins?” are <a href="#read/privacy">two different questions</a>. Ask separately about copying papers, making transcripts and using an AI service.</p>
+<p><strong>Make a ten-second test recording.</strong> Play it back together. Can you hear both voices? If they point at a photograph and say, “That’s my brother,” ask which brother. Say where he is in the picture, too. When you listen back, “the one leaning on the car” will save you a lot of guessing. <a href="#read/visit">More questions to try</a>.</p>
+<p><strong>Photograph the back, too.</strong> The front may show you a wedding. The back may tell you what everyone called the bride. Keep the two sides together and use the <a href="field/album-log.html">album log</a> to note who identified each person and what they were unsure of.</p>
+<p><strong>Take a video of a memoir or notebook.</strong> Set your phone above the book in even light and film as you slowly turn the pages. Try three pages first. Pause the video and zoom in. Can you read the smallest handwriting near the fold? Give each side about three seconds, keeping your fingers clear and the binding loose. Include covers and loose inserts. At home, <a href="#read/pages">choose a clear still of each page</a> with <a href="field/page-catcher.html">Page Catcher</a>.</p>
+<p><strong>Leave the transcription for home.</strong> Save the originals and make a backup. If you have permission, give an AI one page or a minute of audio to try. “Keep the original wording. Mark words you can’t make out with [unclear]. Give me a page number or timestamp for each passage.” Check the result, especially names and dates, before giving it the rest. <a href="#read/voices/an-optional-local-transcription-route">Try transcribing on your own computer</a>.</p>
+<p><strong>Bring something back.</strong> Mark a favorite moment in the <a href="#read/voices">full conversation</a> using the <a href="field/listening-room.html">listening room</a>. Play it for them or send a copy of the photograph with the names filled in. Ask, “Did I get this right?” Keep their corrections alongside the original account.</p>
+<p><strong>To use the tools offline</strong>, choose <strong>Code → Download ZIP</strong> on GitHub. Extract the folder and open <a href="#home">Open me.html</a> in a browser.</p>
+<p><a href="#read/field">The three tools</a> work on your device. Save your notes before closing the tab and keep family files in a separate private folder.</p>
 <h2 id="try-the-whole-method-on-one-photograph">Try the whole method on one photograph</h2>
+<p><img src="assets/album.svg" alt="An illustration of a bus in an orchard, a handwritten caption, a pencil, a red button and a cassette" /></p>
 <p>In the <a href="#read/story">fictional example</a>, June paid her mother a bus fare with a red button. She got to use the same one every Saturday because her mother gave it back.</p>
 <p>Now for the puzzle. Someone wrote <strong>1952</strong> on the back of a print. June thinks she first rode along in <strong>1953</strong>. Before you decide somebody got it wrong, ask what each date refers to.</p>
 <p><a href="examples/reader.html">Read June’s page</a> · <a href="#read/case">See how it was checked</a> · <a href="#read/tests">Try the same evidence on an agent</a></p>
 <h2 id="when-the-box-becomes-an-archive">When the box becomes an archive</h2>
 <ul>
+<li><a href="#read/evidence">Check one relationship</a>, <a href="#read/search">look for records</a> and <a href="#read/stories">write a story</a> that a cousin can follow. <a href="#read/design">Explore the illustrations</a> to pick a chart, a map or a listening page.</li>
 <li><a href="#read/commands">Run the local tools</a> to copy and verify originals, check citations, find overlooked files and make an offline family reader. Python 3.10 or later. Optional local tools use FFmpeg for stills and <a href="#read/commands/draft-a-reading-of-printed-pages">Tesseract to draft printed pages</a>.</li>
 <li><a href="#read/agents">Divide the research</a> across assistants without letting them overwrite each other. Use the <a href="#read/prompts">prompts</a>, <a href="#read/skill">portable skill</a>, <a href="#read/forms">forms</a> and <a href="#read/tables">blank tables</a>.</li>
 <li><a href="#read/directory">Choose software and sources</a>. Compare <a href="#read/github">30 GitHub projects</a>, <a href="#read/sources">free and paid records</a>, <a href="research/designs.csv">visualizations</a> and <a href="#read/software">tools by task</a>.</li>
 <li><a href="#read/archive">Preserve the originals</a> and <a href="#read/site">build a private family site</a> that can take corrections. Give relatives a way to say “that was my aunt” from the very page they’re reading.</li>
 </ul>
 <p>You can start with your own memory if there’s nobody you can ask. Draw the kitchen you remember. Mark where everyone sat. Say out loud who’s missing. You’re part of this history too.</p>
-<p>All stories and family records in this kit are fictional. <a href="#read/privacy">Privacy and contributions</a> · <a href="#read/checks">Checks and limits</a></p>
+<p>The family and records in the teaching examples are fictional. <a href="#read/privacy">Privacy and contributions</a> · <a href="#read/checks">Checks and limits</a></p>
 </template>
 <template id="doc-brief" data-file="START-HERE.md" data-title="Make a story from one family item"><h1 id="make-a-story-from-one-family-item">Make a story from one family item</h1>
 <p><strong>For the person getting started.</strong> You can give this file alone to an AI that accepts text. Read it first. Keep personal files outside the software folder. A cloud chat receives what you put into it. If the people involved haven’t agreed to that, start with the practice case below or use a permitted local tool.</p>
@@ -1919,7 +1901,7 @@ relationship_id,from_id,role,to_id,source_id,locator,confidence,sharing,reason
 <p>Give every item an audience. Ask before recording, copying, transcribing with a service, quoting, sharing with relatives or publishing. A person can agree to one use and decline another. Make “I’d rather keep that between us” an easy answer. Honor a change of mind. The <a href="https://oralhistory.org/best-practices/" rel="noopener noreferrer" referrerpolicy="no-referrer">Oral History Association’s practice guide</a> is a good place to plan a conversation about future use.</p>
 <h2 id="three-separate-folders">Three separate folders</h2>
 <ol>
-<li><strong>The kit.</strong> Only software, blank forms, original illustrations and invented teaching examples. Keep this clean enough to pass to a stranger.</li>
+<li><strong>The kit.</strong> The author’s introduction, guides, software, blank forms, original illustrations and invented teaching examples belong here. Keep this clean enough to pass to a stranger.</li>
 <li><strong>Your archive.</strong> The actual recordings, names, local paths, corrections, identity decisions, records of permission, restricted evidence, drafts and backups. Keep it outside any code checkout. Protect the device and agree on who can recover it.</li>
 <li><strong>A particular edition.</strong> A new copy built from an explicit list of allowed people, links, passages, photos and labels. Check the audience again before it leaves your hands. The offline reader is an ordinary portable file. Anyone with a copy can inspect the whole file.</li>
 </ol>
@@ -1952,7 +1934,7 @@ python3 tests/check_kit.py
 <p>The first suite creates temporary fictional workspaces. It exercises fresh output names, byte verification, duplicate copies, conflicting IDs, missing entries, private dependencies, parent cycles, changed stories, escaped text, protected paths, job reservations and validation of a page export. The second checks the distributable files, local links, guide sections, headers, example reader, pinned project list and design catalog. These checks do not fetch external links, establish historical truth or decide who may read a story.</p>
 <h2 id="rehearse-the-human-steps">Rehearse the human steps</h2>
 <ul>
-<li><strong>Start.</strong> Extract the ZIP into a clean folder. Disconnect. Open <code>Open me.html</code> in a browser. Open a chapter, search for a word, read a design, follow a form link, open a printable sheet, copy a prompt and return. Use keyboard alone, then a narrow display.</li>
+<li><strong>Start.</strong> Extract the ZIP into a clean folder. Disconnect. Open <code>Open me.html</code> in a browser. Try the six diagrams and check that each opens its own design. Follow the three large resource links to the project account, AI brief and field guide. Open a chapter, search for a word, follow a form link, copy a prompt and return. Use keyboard alone, then a narrow display.</li>
 <li><strong>Album log.</strong> Enter an invented note and correction. Export and reopen. Check that the original words remain and the new note is attributed. Try a file from the wrong tool and keep the previous log intact.</li>
 <li><strong>Page Catcher.</strong> Keep the four practice views out of order, including the reverse. Save and check the sorted JPEGs, filenames, cue list and reading brief. Try fast turning, repeated sides, a small change on a steady page and a moving camera. Compare with a human count. Never conclude every page is present just because the scan stopped.</li>
 <li><strong>Listening room.</strong> Try the sample transcript, then a short approved local test recording. Seek to a cue, set the end, replay the selection, save and reopen the notes. Check the original clock. The practice cues have no real audio.</li>
@@ -2353,7 +2335,7 @@ C0001,P0001,The family print carries the year 1952.,1952,,S0001,&quot;Reverse, l
 <p><strong>For building</strong>, show someone <a href="examples/reader.html">June’s story</a>. Ask what they expected to happen when they chose a name. Try the simplest view that answers that question before investing in a large application.</p>
 <h2 id="scope-of-the-review">Scope of the review</h2>
 <p>The project comparison records the documentation read on 31 December 2026. It includes guides, agent skills, evaluation cases and related projects that show a particular way of organizing work. The tools and sources directories are additional routes to consider. They are selective, with no star ranking or implied recommendation to subscribe. Access policies, software and links change.</p>
-<p>These pages contain original summaries and references to public documentation. No private family collection, real family example, paid database export or third-party code is included. A reference to a service does not imply that a subscription was purchased, that a specific collection is complete or that a tool was installed.</p>
+<p>These pages contain original summaries and references to public documentation. The teaching examples are fictional. No private family collection, paid database export or third-party code is included. A reference to a service does not imply that a subscription was purchased, that a specific collection is complete or that a tool was installed.</p>
 </template>
 <template id="doc-method" data-file="research/how-it-ran.md" data-title="How I ran a family history project with AI"><h1 id="how-i-ran-a-family-history-project-with-ai">How I ran a family history project with AI</h1>
 <p><a href="#home">Start</a> · <a href="#read/brief">One file for an assistant</a> · <a href="#read/sources">Source directory</a> · <a href="#read/software">Software options</a></p>
@@ -3206,6 +3188,29 @@ const addLink=(parent,href,text,cls="")=>{
   const a=document.createElement("a");
   a.href=href;a.textContent=text;a.className=cls;parent.append(a);return a;
 };
+// The home page and the searchable overview share the README.
+function buildHome(){
+  const overview=el("doc-about").content.cloneNode(true);
+  for(const node of all("[id]",overview))node.removeAttribute("id");
+  let section=el("intro");
+  for(const block of [...overview.children]){
+    // Six separate chart links take the place of the static GitHub image.
+    if(block.querySelector('img[src="assets/relationships.svg"]')){
+      section=el("resources");
+      continue;
+    }
+    if(block.matches("h2")){
+      if(section!==el("practical")&&block.querySelector("a")){
+        section=document.createElement("section");
+        section.className="resource";
+        el("resources").append(section);
+      }else section=el("practical");
+    }
+    // Someone reading the extracted kit can skip the GitHub download step.
+    if(!block.querySelector('a[href="#home"]'))section.append(block);
+  }
+}
+buildHome();
 function filterIdeas(){
   const query=fold(el("pattern").value).split(" ").filter(Boolean);
   let count=0;
@@ -3218,10 +3223,11 @@ function filterIdeas(){
   el("shown").textContent=count?count+(count===1?" idea":" ideas")+" · Illustrated examples appear first.":"No ideas match yet. Try a shorter word or reset the filters.";
 }
 for(const id of ["pattern","groups","pictures"])el(id).addEventListener("input",filterIdeas);
-el("reset").onclick=()=>{
+function resetIdeas(){
   el("pattern").value="";el("groups").value="";el("pictures").checked=false;
-  filterIdeas();el("pattern").focus();
-};
+  filterIdeas();
+}
+el("reset").onclick=()=>{resetIdeas();el("pattern").focus()};
 filterIdeas();
 let index;
 function entries(){
@@ -3340,7 +3346,9 @@ function showDoc(code){
 function openPage(){
   const [part,key,section]=location.hash.slice(1).split("/");
   const isDoc=part==="read"&&Boolean(el("doc-"+key)?.dataset.file);
-  const page=isDoc?el("reader"):pages.find(p=>p.id===part&&p.id!=="reader")||el("home");
+  const idea=el(part)?.matches(".idea")?el(part):null;
+  if(idea?.hidden)resetIdeas();
+  const page=isDoc?el("reader"):idea?el("designs"):pages.find(p=>p.id===part&&p.id!=="reader")||el("home");
   for(const p of pages)p.hidden=p!==page;
   if(isDoc)showDoc(key);
   if(page.id==="find")search();
@@ -3352,10 +3360,11 @@ function openPage(){
   const head=page.querySelector("h1");
   document.title=page.id==="home"?"The Ultimate Genealogy Toolset & Guide":head.textContent+" · Family history";
   const dest=section&&isDoc?all("h2,h3,h4",reader).find(h=>h.id===section):null;
-  const focus=page.id==="find"?el("query"):dest||head;
+  const focus=page.id==="find"?el("query"):idea||dest||head;
   if(focus!==el("query"))focus.tabIndex=-1;
   focus.focus({preventScroll:true});
-  if(dest)dest.scrollIntoView({block:"start"});
+  if(idea)idea.scrollIntoView({block:"center"});
+  else if(dest)dest.scrollIntoView({block:"start"});
   else window.scrollTo(0,0);
 }
 document.querySelector(".skip").onclick=e=>{e.preventDefault();el("main").focus()};

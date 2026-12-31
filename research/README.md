@@ -25,4 +25,4 @@ Choose by the problem on your desk.
 
 The project comparison records the documentation read on 31 December 2026. It includes guides, agent skills, evaluation cases and related projects that show a particular way of organizing work. The tools and sources directories are additional routes to consider. They are selective, with no star ranking or implied recommendation to subscribe. Access policies, software and links change.
 
-These pages contain original summaries and references to public documentation. No private family collection, real family example, paid database export or third-party code is included. A reference to a service does not imply that a subscription was purchased, that a specific collection is complete or that a tool was installed.
+These pages contain original summaries and references to public documentation. The teaching examples are fictional. No private family collection, paid database export or third-party code is included. A reference to a service does not imply that a subscription was purchased, that a specific collection is complete or that a tool was installed.
