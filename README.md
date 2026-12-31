@@ -2,11 +2,14 @@
 
 **The best genealogy trick I know is to visit someone in your family and talk to them.** Have them share stories, photographs, old memoirs or letters. There is likely far more interesting material for you hidden away in dusty attics than in searchable public databases.
 
-> I was never that interested in all the names, but if you could tell a story, then that’s interesting.
+
+> _I was never that interested in all the names, but if you could tell a story, then that’s interesting._
 >
 > — My late grandfather Bob, paraphrased from an interview about our family’s history
 
+
 In my opinion, the goal of genealogy should be to **breathe life into your ancestors**.
+
 
 [![Six ways to picture a family. An ancestor fan, a descendant tree, an hourglass, a relationship path, a kinship quilt and life lines. Open the illustrated guide.](assets/relationships.svg)](guides/07-design.md)
 
