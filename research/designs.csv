@@ -1,0 +1,61 @@
+id,group,view,question,interaction,caution
+V01,Stories and voices,Listening page,Can I hear the rest?,Pair a short excerpt with the exact time on a full recording.,Clear both audiences before linking the long file.
+V02,Stories and voices,Family introduction,Why are we doing this?,"Lead with one voice, one paragraph and a question a relative can answer.",Say what AI helped with and which words a human heard.
+V03,Stories and voices,Person page,Who is this to me?,"Start with a relationship path, era, place and one telling detail.","Allow a profile without dates, a picture or a proved link."
+V04,Stories and voices,Annotated album,Who is standing in the picture?,Number positions manually and link to the teller and identification date.,"Keep disputed names, infants and partially hidden people distinct."
+V05,Stories and voices,Photograph front and back,Who supplied the date?,Flip between views while retaining the whole spread and captions.,Separate an inscription from a later identification.
+V06,Stories and voices,Letter and envelope,Where was it going?,"Pair letter, postmark, transcription, writer and recipient.",A postmark need not be the day of writing.
+V07,Stories and voices,Memoir reader,What was happening before this paragraph?,Anchor a passage inside the entire authorized work and offer a literal reading.,Never quietly modernize the original.
+V08,Stories and voices,Voice index,When did she mention the old neighborhood?,Search alternate names and jump to matching chapter times.,Verify an automated transcript before quoting.
+V09,Stories and voices,Story and sources,Where did you find that detail?,Open each marked sentence beside the statement that supports it.,Show uncertainty in the sentence too.
+V10,Stories and voices,Question beside a story,Could I be the person who knows?,Give a short unresolved question and invite a targeted contribution.,Let the contributor choose credit and audience.
+V11,People and relationships,Ancestor fan,How far back do the branches go?,Put parents in the first ring and bracket family names outside.,Label the focus. A shared center requires the same selected parent set.
+V12,People and relationships,Descendant tree,Where are the cousins?,Start with a household and open one child’s branch at a time.,"Preserve single parents, adoption and multiple households."
+V13,People and relationships,Hourglass,Who came before and after one person?,Focus a central row between ancestors and descendants.,Offer a compact list on small screens.
+V14,People and relationships,Sideways tree,Which people are siblings?,Expand generations left to right with partners on separate connectors.,A spouse need not be a parent.
+V15,People and relationships,Relationship path,How do we connect?,Give a step-by-step path between two selected people.,State roles and confidence. Count no cousins over an unsupported link.
+V16,People and relationships,Kinship quilt,Where are the gaps?,Divide space by parent slots and open the evidence from each cell.,"Distinguish unknown, withheld and outside the selected line."
+V17,People and relationships,H-tree and numbered list,Can I locate a numbered ancestor?,Pair a folded pedigree with a numbered text index.,An ancestor position is different from a person ID.
+V18,People and relationships,Whole-family wall,Can I find myself in a large group?,Search and highlight one branch with print tiles and overlap marks.,Count repeated people separately from chart positions.
+V19,People and relationships,Network explorer,Which families cross paths?,Use labeled edges and a selected path. Offer optional depth or rotation.,A spatial layout can imply misleading closeness. Provide a flat view.
+V20,People and relationships,Portrait directory,Who might I recognize?,"Use aliases, roles, portraits and spelling-aware search.",Provide a real name label even without a picture.
+V21,Time and context,Life lines,Whose lives overlapped?,Align lifespans on one axis with a movable year cursor.,Overlap establishes opportunity only.
+V22,Time and context,Household snapshots,Who shared the home in each count?,Show a row per census with roles as written.,Never infer a genetic link from a shared roof.
+V23,Time and context,Work and school,Were they in the same class or shop?,Plot dated attendance and job periods against institutions.,Recognize a directory’s publication lag.
+V24,Time and context,"World, town and household",What did a particular year mean here?,"Stack public events, local events and personal records.",Keep the three kinds of evidence distinct.
+V25,Time and context,One year in clippings,What were the headlines that week?,Line up articles and follow-ups by issue and edition.,Mark reprinted stories as related.
+V26,Time and context,A day in a life,What happened on a particular day?,Sequence only timed or explicitly ordered details.,Leave unrecorded hours blank.
+V27,Time and context,Two accounts in parallel,Did the family tell it differently later?,Align the event date with the dates of telling and correction.,Do not force a single timeline through competing claims.
+V28,Time and context,Surname over time,When did a spelling change?,Place each original form along a timeline with source links.,A clerk’s spelling may belong to the clerk.
+V29,Time and context,Ancestor age comparison,What had they done by my age?,Align exact or approximate age intervals.,Do not turn rounded ages into birthdays.
+V30,Time and context,Research editions,What has changed since the last visit?,"Show additions, corrections and retracted links by edition.",A correction can remove an earlier chart path.
+V31,Places and journeys,Family atlas,Where did these lives intersect?,"Cluster places. Filter by person and period. Offer pan, zoom, reset and a list.",Show precision. Don’t map a private home.
+V32,Places and journeys,Place in a sentence,Where is the village mentioned here?,"Open the historical place and its map, preserving the reading position.",Resolve repeated names by jurisdiction and year.
+V33,Places and journeys,Journey in stages,When did the household move?,"Connect dated sightings in sequence, with gaps between them.",An inferred route must look different from a recorded journey.
+V34,Places and journeys,Boundary map,Which office kept the book?,Compare the historical boundary with today’s and link both catalogs.,Attach a boundary date and source.
+V35,Places and journeys,Then and now,What was on this corner?,Show dated public views or maps side by side.,Check alignment and rights before layering.
+V36,Places and journeys,Land diagram,Are these two descriptions of one parcel?,"Draw calls, landmarks, bearings and the closing error.",Label a sketch. It is not a survey.
+V37,Places and journeys,Parcel succession,How did the property change hands?,Follow transactions and partial shares by book and page.,"Separate title, tax payment, occupation and inheritance."
+V38,Places and journeys,Passenger manifest,Is this person ours?,Pair a complete row and continuation with later household candidates.,Prove the passenger’s identity and descent separately.
+V39,Places and journeys,Cemetery walk,What can I check in person?,Group permitted stops by public section with monument directions.,One stone can appear in several photographs.
+V40,Places and journeys,Trip booklet,Where should we go for one afternoon?,"Give a printable short route, historic names and a few open questions.",Keep private directions and access permissions out of shared copies.
+V41,Evidence and discovery,Close reading,Can I follow the handwriting?,"Synchronize a page, line pointers, literal text and translation.",Retain the entire unmodified image.
+V42,Evidence and discovery,Two images of one mark,What is that last digit?,"Compare angles, exposure or neighboring words at equal scale.",Restoration can introduce strokes. Keep the source visible.
+V43,Evidence and discovery,Two name candidates,Do these records concern the same person?,"Split household, occupation, dates and witnesses into columns.",Require a decision note before merging.
+V44,Evidence and discovery,Claim matrix,Why do you believe this?,"List claims against supporting, competing and dependent sources.",Multiple copies can share one informant.
+V45,Evidence and discovery,Provisional links,What breaks if this parent is wrong?,Toggle the contested link and show which paths depend on it.,Do not hide a gap with a shortened chain.
+V46,Evidence and discovery,Source cards,How can I get to that exact line?,"Show collection, original locator, digital view, status and return link.",A catalog record cannot stand in for an inspected image.
+V47,Evidence and discovery,Archive shelf,Where is the complete volume?,"Link excerpts to page numbers in authorized books, films and issues.",Keep restricted originals outside reader builds.
+V48,Evidence and discovery,Office and service record,What did they do in that role?,Connect a record of appointment to dated acts and minutes.,An honorific is not evidence of a legal appointment.
+V49,Evidence and discovery,Coverage report,Which items are still unread?,"Compare files to the register, claims and visible pages in both directions.",Separate reviewed exclusions from omissions.
+V50,Evidence and discovery,Open questions board,What can a new lead change?,"Show answers, progress, leads and unanswered questions beside the next test.",Do not report a blocked search as negative evidence.
+V51,Reading and collaboration,Guided start,Where should I begin?,"Ask about time, interests and a branch. Offer a route without a known branch.",Keep questions optional and provide an immediate destination.
+V52,Reading and collaboration,Preview carousel,What can I do here?,Show three different entry points with visible controls and a list.,Let visitors pause and honor reduced motion.
+V53,Reading and collaboration,Names in context,Which person is speaking?,"Offer a short relationship and era on hover, keyboard focus or tap.",Leave ambiguous names as text or show candidates.
+V54,Reading and collaboration,Family today,Can I find myself outside the pedigree?,Give consented living relatives and chosen family a directory.,Do not treat absence from a chart as absence from the family.
+V55,Reading and collaboration,Contribution form,Can I add a correction here?,"Keep the page in view and attach its item ID, time and version.",Moderate submissions and get separate credit and use permission.
+V56,Reading and collaboration,Saved reading,Can I come back to this exact moment?,"Bookmark page, paragraph or cue and remember filters privately.",Shared devices can reveal what someone read.
+V57,Reading and collaboration,Linked notebook,What else mentions this place?,"Use backlinks between events, people, places and documents.",Co-occurrence does not create a relationship.
+V58,Reading and collaboration,Research desk,Who is looking at what?,"Display one scoped job, assignee, last receipt and next step per row.",A request alone does not show someone is working.
+V59,Reading and collaboration,Portable exchange,Will a move lose anything?,"Compare tables, roles, alternatives and media before and after an export.",Check the drawing as well as counts and files.
+V60,Reading and collaboration,Take-home shelf,What can I keep without an account?,"Offer a card, short book, offline reader and approved archival exports.",Test a clean download with networking off.

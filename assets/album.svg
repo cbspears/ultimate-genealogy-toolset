@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 310" width="1240" height="310" role="img" aria-labelledby="title desc">
+<title id="title">At the album table</title>
+<desc id="desc">An imagined bus in a country orchard. The writing on the back and the recollection on tape give us two different clues.</desc>
+<defs>
+<clipPath id="edge"><rect width="1240" height="310" rx="12"/></clipPath>
+<clipPath id="photo"><rect width="460" height="169"/></clipPath>
+<pattern id="grain" width="31" height="19" patternUnits="userSpaceOnUse"><path d="M2 5h1m5 6h.8M28 0h.5M18 16h.8M14 2h.7" stroke="#f8eac5" stroke-width="1" opacity=".24"/></pattern>
+<pattern id="rule" width="10" height="36" patternUnits="userSpaceOnUse"><path d="M0 35.5H10" stroke="#749784" stroke-width="1" opacity=".35"/></pattern>
+<g id="reel"><circle r="30" fill="#f9e4b2" stroke="#1f3932" stroke-width="3"/><circle r="22" fill="#1e3734"/><path d="M-18 0h36M0 -18v36M-13 -13l26 26m-26 0l26 -26" stroke="#fff6d5" stroke-width="5"/><circle r="13" fill="#152c29"/></g>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1240" height="310" fill="#153d36"/><rect width="1240" height="310" fill="url(#grain)"/>
+<g transform="translate(-19 110) rotate(-15)"><rect width="427" height="232" fill="#927350"/><rect x="4" y="6" width="422" height="226" fill="#d49d61"/><path d="M0 0L193 130H213L428 0" stroke="#a67447" fill="#dfac70" stroke-width="2"/></g>
+<g transform="translate(54 50) rotate(-4)">
+<rect x="4" y="9" width="484" height="235" fill="#0e2523" opacity=".46"/>
+<rect width="484" height="235" fill="#fff5da"/>
+<g transform="translate(12 11)" clip-path="url(#photo)"><rect width="460" height="169" fill="#c2dcd1"/>
+<path d="M0 24q56-21 107 0m9 6q41-16 71 0" fill="#fdf4d8"/>
+<path d="M211 18q7-4 13 1q6-7 13-5m-40 16q5-5 12-2q3-6 11-6" fill="none" stroke="#38544a" stroke-width="2"/>
+<g transform="translate(0 42)"><defs><g id="tree"><path d="M0 0V-35M-7-27L0-19L10-30" stroke="#343e37" stroke-width="2.5"/><circle cy="-34" r="15" fill="#597669"/><circle cx="-7" cy="-26" r="12" fill="#48655a"/><circle cx="8" cy="-29" r="10" fill="#799181"/><path d="M-7-38h2m7 5h2m-10 8h2" stroke="#f1cb85" stroke-width="3" stroke-linecap="round"/></g>
+<g id="wheel"><circle r="11" fill="#233b36"/><circle r="6" fill="#d2c9ad"/><circle r="3" fill="#57736b"/></g></defs>
+<circle cx="328" cy="48" r="37" fill="#efae55"/>
+<path fill="#b3cab0" d="M0 82Q80 39 139 55T245 59T364 61T460 40V122H0"/>
+<path fill="#839e83" d="M0 96Q80 52 166 72T322 74T460 68V122H0"/>
+<path fill="#577969" d="M0 102Q124 59 270 90T460 84V120H0"/>
+<use href="#tree" x="50" y="91"/><use href="#tree" x="91" y="85"/><use href="#tree" x="13" y="103"/><use href="#tree" x="405" y="99"/><use href="#tree" x="445" y="94"/>
+<path d="M0 105L460 98V127H0" fill="#e3d7b7"/><path d="M0 116L460 110" stroke="#fff4d6" stroke-width="2" stroke-dasharray="25 12"/>
+<g transform="translate(144 43) rotate(-1)"><path d="M0 56V12Q1 0 15 0H129Q144 1 148 12L155 34L174 39L177 57H0" fill="#c96136" stroke="#303f36" stroke-width="2"/>
+<path d="M3 33V12Q4 5 15 5H130Q138 5 142 12L149 33Z" fill="#fff4d6"/>
+<path d="M8 11h16v18H8zm20 0h16v18H28zm20 0h16v18H48zm20 0h16v18H68zm20 0h16v18H88zm20 0h13v41h-13zM126 11h12l6 18h-18" fill="#284742"/>
+<path d="M3 41H105M123 41H170" stroke="#f5c06a" stroke-width="3"/><use href="#wheel" x="29" y="56"/><use href="#wheel" x="145" y="56"/>
+<path d="M-3 55H13M161 55H181" stroke="#263b39" stroke-width="5"/><circle cx="173" cy="46" r="3.6" fill="#fff8d4"/></g></g>
+<rect width="460" height="169" fill="url(#grain)"/></g>
+<text x="242" y="214" text-anchor="middle" font-size="16" letter-spacing="3" font-family="sans-serif" fill="#795635">01  /  THE PHOTOGRAPH</text></g>
+<g transform="translate(576 23) rotate(5)">
+<rect x="6" y="7" width="306" height="201" fill="#071e1c" opacity=".5"/><rect width="306" height="201" rx="2" fill="#f9e9be"/><rect x="13" y="48" width="280" height="128" fill="url(#rule)"/>
+<path d="M37 12V187" stroke="#c66a43" opacity=".5"/>
+<text x="50" y="36" font-family="sans-serif" font-size="15" letter-spacing="2" fill="#984320">02  /  ON THE BACK</text>
+<g font-family="Georgia,serif" font-size="33" fill="#1a413f" transform="rotate(-3 60 122)">
+<text x="51" y="109">Saturday route,</text><text x="51" y="149">1952.</text>
+<path d="M49 154q36-1 73-2" fill="none" stroke="#215a55" stroke-width="1.5"/></g>
+<path d="M134 -8l-5 11 6 9-3 7 60-4 4-6-4-11 3-6Z" fill="#cad3b5" opacity=".83"/></g>
+<g transform="translate(917 271) rotate(-22)">
+<circle r="28" fill="#0d2d29"/><circle cx="-1" cy="-4" r="27" fill="#da5935" stroke="#ae3d1e" stroke-width="2"/>
+<circle cx="-1" cy="-4" r="20" fill="#be492e" stroke="#fb906e" stroke-width="2"/>
+<g fill="#133a31"><circle cx="-7" cy="-10" r="3.5"/><circle cx="5" cy="-10" r="3.5"/><circle cx="-7" cy="2" r="3.5"/><circle cx="5" cy="2" r="3.5"/></g></g>
+<g transform="translate(543 274) rotate(-5)">
+<path d="M0 0l41-11h286l12 9-11 12H41Z" fill="#ffe3ad"/>
+<path d="M42-11h261v21H42l-8-6 7-4-8-5Z" fill="#e49642"/><path d="M38-7h266" stroke="#f6cc72" stroke-width="6"/><path d="M42 7h268" stroke="#b05427" stroke-width="6"/><path d="M302-11h37q8 0 8 8v5q0 8-8 8h-37z" fill="#ce6340"/><path d="M303-11h14v21h-14Z" fill="#f3e7bf"/><path d="M0 0l13-4 2 6Z" fill="#161c1b"/></g>
+<g transform="translate(906 72) rotate(-7)">
+<rect x="3" y="7" width="315" height="206" rx="13" fill="#071d1b" opacity=".7"/><rect width="315" height="206" rx="12" fill="#cf613a"/><rect x="15" y="13" width="285" height="147" rx="9" fill="#faf0cf"/>
+<path d="M16 55h283v83H16z" fill="#efb659"/>
+<text x="158" y="42" text-anchor="middle" font-size="16" letter-spacing="2" font-family="sans-serif" fill="#753317">03  /  HER VOICE</text>
+<rect x="45" y="66" width="225" height="63" rx="30" fill="#233f39"/>
+<path d="M117 82h82v29h-82z" fill="#83a597"/><path d="M128 104V88m12 16V92m12 12V88m12 16V92m12 12V88m12 16V92" stroke="#214840" stroke-width="2"/>
+<use href="#reel" x="81" y="97"/><use href="#reel" x="234" y="97"/>
+<path d="M53 206l9-32h191l9 32" fill="#ae4628" stroke="#8e3e20"/><g fill="#223d36"><circle cx="80" cy="191" r="6"/><circle cx="235" cy="191" r="6"/><circle cx="109" cy="187" r="4"/><circle cx="206" cy="187" r="4"/></g></g>
+</g></svg>

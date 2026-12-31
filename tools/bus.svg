@@ -1,0 +1,15 @@
+<svg viewBox="0 0 460 127" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An imagined Saturday bus on a road past an orchard. Illustration for the fictional story.">
+<defs><g id="tree"><path d="M0 0V-35M-7-27L0-19L10-30" stroke="#343e37" stroke-width="2.5"/><circle cy="-34" r="15" fill="#597669"/><circle cx="-7" cy="-26" r="12" fill="#48655a"/><circle cx="8" cy="-29" r="10" fill="#799181"/><path d="M-7-38h2m7 5h2m-10 8h2" stroke="#f1cb85" stroke-width="3" stroke-linecap="round"/></g>
+<g id="wheel"><circle r="11" fill="#233b36"/><circle r="6" fill="#d2c9ad"/><circle r="3" fill="#57736b"/></g></defs>
+<circle cx="328" cy="48" r="37" fill="#efae55"/>
+<path fill="#b3cab0" d="M0 82Q80 39 139 55T245 59T364 61T460 40V122H0"/>
+<path fill="#839e83" d="M0 96Q80 52 166 72T322 74T460 68V122H0"/>
+<path fill="#577969" d="M0 102Q124 59 270 90T460 84V120H0"/>
+<use href="#tree" x="50" y="91"/><use href="#tree" x="91" y="85"/><use href="#tree" x="13" y="103"/><use href="#tree" x="405" y="99"/><use href="#tree" x="445" y="94"/>
+<path d="M0 105L460 98V127H0" fill="#e3d7b7"/><path d="M0 116L460 110" stroke="#fff4d6" stroke-width="2" stroke-dasharray="25 12"/>
+<g transform="translate(144 43) rotate(-1)"><path d="M0 56V12Q1 0 15 0H129Q144 1 148 12L155 34L174 39L177 57H0" fill="#c96136" stroke="#303f36" stroke-width="2"/>
+<path d="M3 33V12Q4 5 15 5H130Q138 5 142 12L149 33Z" fill="#fff4d6"/>
+<path d="M8 11h16v18H8zm20 0h16v18H28zm20 0h16v18H48zm20 0h16v18H68zm20 0h16v18H88zm20 0h13v41h-13zM126 11h12l6 18h-18" fill="#284742"/>
+<path d="M3 41H105M123 41H170" stroke="#f5c06a" stroke-width="3"/><use href="#wheel" x="29" y="56"/><use href="#wheel" x="145" y="56"/>
+<path d="M-3 55H13M161 55H181" stroke="#263b39" stroke-width="5"/><circle cx="173" cy="46" r="3.6" fill="#fff8d4"/></g>
+</svg>

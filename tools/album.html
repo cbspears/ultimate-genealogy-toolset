@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-{{script_hash}}'; base-uri 'none'; form-action 'none'">
+<title>{{title}} · Family album</title>
+<style>
+*{box-sizing:border-box}html{background:#f8f5eb;scroll-padding-top:25px;color:#173d38;font:17px/1.52 system-ui,sans-serif}
+body{margin:0}a{color:#165849;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#93391c}button,input{font:inherit}
+a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b05426;outline-offset:4px}header{background:#153e37;color:#fdf8e7;padding:20px 5vw 0}
+.band,.wrap{max-width:1080px;margin:auto}.band{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:14px;letter-spacing:.02em}.band svg{max-width:46%;margin-top:-6px;width:366px}.band div{padding:0 0 19px}.band b{display:block;font:500 clamp(23px,3vw,33px)/1.25 Georgia,serif;margin-bottom:5px}.band small{color:#ffdc99;font-size:13px}
+.wrap{width:90%}nav{border-bottom:1px solid #a8bcae;margin-bottom:28px;padding:14px 0;display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
+nav label{font-size:14px;font-weight:600}input{background:#fffdf7;border:1px solid #94a498;border-radius:6px;padding:8px 10px;display:block;max-width:100%;margin:3px 0}
+nav ul{display:flex;flex-wrap:wrap;gap:8px;max-height:150px;overflow:auto;padding:6px 8px 6px 1px;flex:1;min-width:min(100%,250px)}nav a{background:#edeade;padding:9px 12px 9px 8px;border-radius:24px;display:block;font-size:14px;font-weight:600;text-decoration:none}a span{display:inline-grid;place-items:center;width:1.7em;height:1.7em;background:#d3e4d5;border-radius:50%;margin-right:7px;font-family:Georgia,serif}
+nav a[aria-current=true]{background:#17554b;color:white}a[aria-current=true] span{color:#153e37}
+ul{list-style:none;padding:0;margin:0}article{display:grid;grid-template-columns:minmax(0,1fr) minmax(227px,30%);gap:7%;margin:20px auto 52px;overflow-wrap:anywhere}
+[hidden]{display:none!important}h1,h2{font:normal 28px/1.12 Georgia,serif;margin:0 0 16px}h1{font-size:clamp(41px,7vw,72px);letter-spacing:-.045em;margin:6px 0 30px;outline:none}
+.kicker{font-weight:650;letter-spacing:.09em;font-size:12px;text-transform:uppercase;color:#88501d}
+.narrative{font:21px/1.55 Georgia,serif;color:#263d39}.narrative h2{color:#954322}.narrative p{white-space:pre-line;margin:0 0 18px}
+.refs,.tag,.role,.cite{font:500 14px/1.5 system-ui,sans-serif}.refs{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:13px 0 35px}.ref{display:inline-block;background:#e2ede3;border-radius:4px;padding:5px 7px}
+.connections{border-top:2px solid #18423b;padding-top:21px}.connections h2{font-size:26px}.ties>li,.fact{padding:18px 0;border-top:1px solid #b9c7b8}.role,.cite{display:block;color:#485f59}.role{margin-bottom:12px}.reading{font-size:15px;margin-top:14px;color:#1a443a}.reading summary{cursor:pointer;color:#165849;text-decoration:underline;text-underline-offset:3px;font-weight:600}.reading p.source{margin:11px 0;font-size:16px;white-space:pre-wrap;padding:13px;border-left:3px solid #a45028;background:#fffdf5}.reading mark{background:#ffdf91;color:#253c30}.reading .why{color:#425c53}.ties a{display:block;margin:0 0 3px;font:500 20px Georgia,serif}.tag{display:inline-block;border-radius:5px;color:#74431f;background:#f5e7d1;padding:3px 8px;margin-bottom:7px;font-size:13px}.fact p{margin:8px 0 12px}.fact:target{background:#f9edcb;outline:4px solid #d19a47;outline-offset:4px}
+footer{padding:14px 0 40px;border-top:1px solid #a8bcae;font-size:14px;color:#465c56;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1em}#empty{font-size:15px}
+@media(max-width:690px){article{display:flex;flex-direction:column;gap:32px}.band{gap:3px;flex-wrap:wrap}.band svg{max-width:100%;width:270px;margin-left:auto}.band div{padding-bottom:6px}.band small{font-size:12px}nav ul{max-height:120px}nav label,input{width:100%}.narrative{font-size:19px}nav{margin-bottom:16px}.ties>li{padding:13px 0}h1{margin-bottom:20px}.connections{order:0}.main{display:contents}section{order:1}.main h1{margin:0}.kicker{margin-bottom:-13px}.fact .kicker{margin-bottom:0}.refs{margin-bottom:0}}
+@media print{nav{display:none}article{break-before:page;display:block}article:first-child{break-before:auto}article[hidden]{display:block!important}header{color:#111}.band small{color:#111}.connections{margin-top:20px}.fact{break-inside:avoid}}
+</style></head><body id="top">
+<header><div class="band"><div><b>{{title}}</b><small>{{notice}}</small></div>{{cover}}</div></header>
+<div class="wrap"><nav aria-label="People"><label>Find a name<input id="query" type="search" autocomplete="off" placeholder="Search this edition"></label><ul id="people">{{menu}}</ul>
+<span id="empty" role="status" hidden>No match. Try part of a name.</span></nav>
+<main>{{articles}}</main>
+<footer><span>Only the selections cleared for this copy appear here.</span><a href="#top">Back to names ↑</a></footer></div>
+<script>
+const list = Array.from(document.querySelectorAll('#people li'));
+const field = document.querySelector('#query');
+const normal = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+function filter(){
+ let hits=0;
+ for(const li of list){
+  const match = normal(li.querySelector('a').lastChild.textContent).includes(normal(field.value));
+  li.hidden=!match;
+  if(match) hits++;
+ }
+ document.querySelector('#empty').hidden=hits>0;
+}
+field.addEventListener('input',filter);
+field.addEventListener('keydown',ev=>{
+ if(ev.key==='Enter')list.find(li=>!li.hidden)?.querySelector('a').click();
+});
+function show(){
+ const key=location.hash.slice(1);
+ const el=document.getElementById(key);
+ const person=el?.closest('article') || document.getElementById('{{first}}');
+ if(key!=='top'||!document.querySelector('article:not([hidden])')){
+  for(const item of document.querySelectorAll('article'))item.hidden=item!==person;
+  for(const li of list){
+   const a=li.querySelector('a');
+   a.setAttribute('aria-current',String(a.hash==='#'+person.id));
+  }
+ }
+ if(key==='top')window.scrollTo(0,0);
+ else if(el?.classList.contains('fact')){el.focus();el.scrollIntoView({block:'center'});}
+ else if(el===person){field.value='';filter();person.querySelector('h1').focus({preventScroll:true});window.scrollTo(0,0);}
+}
+window.addEventListener('hashchange',show);
+show();
+</script></body></html>

@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Quz/BlfPo9MF05cbSPHh8txT6S++0BBfExNaoM/wlOo='; style-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
+<title>Listening room · Family history</title>
+<style>*{box-sizing:border-box} :root{color-scheme:light;--ink:#123d36;--quiet:#395e56;--orange:#93441d;--rule:#b9c5b6;--paper:#fffdf6;--base:#f7f4ea;--green:#e2ecdd;font:16px/1.5 system-ui,sans-serif;background:var(--base);color:var(--ink)}
+body,h1,h2,p{margin:0}html{scroll-padding-top:85px}[hidden]{display:none!important}
+button,input,textarea,select{font:inherit;color:inherit;border:1px solid #809b8a;background:var(--paper);border-radius:6px;max-width:100%;padding:9px 12px;min-height:44px}button{font-size:14px;font-weight:650}
+button,summary,select{cursor:pointer}button:disabled{opacity:.45;cursor:auto}
+button:hover:not(:disabled){border-color:#b76818;box-shadow:0 0 0 1px #f4bb6d}
+:focus-visible{outline:3px solid #bb6611;outline-offset:4px}
+.wrap{width:92%;max-width:1180px;margin:auto}
+header{background:var(--ink);color:#f7f4df;position:sticky;top:0;z-index:3}
+.bar,.brand,.actions,.seekrow{display:flex;align-items:center;gap:12px}
+.bar{justify-content:space-between}header .bar{padding:14px 0}
+.brand{font:22px Georgia,serif}.brand svg{color:#edcb84}
+.primary,button[aria-pressed="true"]{background:var(--ink);color:white;border-color:var(--ink)}
+.gold{background:#f3ca7f;color:#0b382e;border:0}
+.intro,.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(305px,1fr);gap:24px;align-items:start}
+.intro{padding:34px 0 23px;align-items:end}
+.eyebrow{color:var(--orange);font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}
+h1,h2{font:normal clamp(38px,5vw,62px)/1.06 Georgia,serif;letter-spacing:-.035em}
+h1{margin:11px 0}.intro p{max-width:57ch;font-size:17px}.intro .tip{font-size:14px;padding:3px 0 3px 18px;border-left:2px solid #c78c43;color:var(--quiet);max-width:37ch}.tip b{display:block}
+h2{font-size:clamp(24px,3vw,32px)}
+.actions{flex-wrap:wrap;gap:8px 12px}#info,.fine,footer,#size{font-size:14px;color:var(--quiet)}
+#info{margin-left:4px}#alert{min-height:20px;overflow-wrap:anywhere}#alert:not(:empty){background:var(--green);border-radius:7px;padding:11px 14px;font-size:15px;margin:16px 0}#alert.warn:not(:empty){background:#f8e2c5;color:#682907}
+.panel{background:var(--paper);padding:clamp(14px,2.2vw,26px);border:1px solid var(--rule);border-radius:12px;min-width:0}
+.viewer{background:#153b34;color:var(--base);text-align:center;border-radius:8px;overflow:hidden}
+#placeholder{padding:36px 16px 44px}#placeholder p{max-width:38ch;font-size:15px;margin:13px auto 0;color:#d9e4d4}
+canvas,video{display:block;max-height:61vh;object-fit:contain;width:100%;background:#17342e}
+.seekrow{margin:12px 0}input[type=range]{min-width:0;flex:1;accent-color:var(--ink);padding:4px 1px;min-height:32px;cursor:pointer}output{font:14px ui-monospace,monospace}
+#mark{margin-left:auto}details{border-top:1px solid #cbd1c5;margin-top:20px;padding-top:16px;font-size:15px}summary{font-weight:650}details p{margin:12px 0}
+#suggestions{max-height:196px;overflow:auto;margin:10px -4px 0;padding:4px}
+label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}label input,textarea,select{display:block;width:100%;font-size:16px;font-weight:400;margin-top:4px;min-width:0}
+#pages{overflow:auto;max-height:78vh;padding:6px 8px 0 5px;margin:8px -6px 0}.entry{border-top:1px solid var(--rule);padding:17px 2px;display:grid;gap:11px 14px;grid-template-columns:minmax(81px,30%) 1fr}
+.entry label{margin:0;min-width:0}.entry .full{grid-column:1/-1}.thumb{display:block;min-width:0;width:100%;padding:0 0 6px;overflow:hidden;border:1px solid var(--rule);background:#e2ebde}.thumb img{width:100%;object-fit:contain;display:block;height:85px;background:#e4e1d3;margin-bottom:6px}
+.entry strong{font-size:14px;letter-spacing:.04em}.entry .remove{font-size:13px;color:#863707;border:0;text-decoration:underline;text-underline-offset:3px}
+textarea{resize:vertical}.list .fine{max-width:44ch}footer{margin:25px 0 45px}
+.sensitive{display:flex;gap:9px;align-items:center;margin-bottom:13px}.sensitive input{min-height:0;display:inline;height:19px;width:19px;margin:0;accent-color:#173e38}
+@media(max-width:840px){.intro,.layout{grid-template-columns:100%;gap:20px}.intro .tip{max-width:57ch}.intro{padding-top:26px}#pages{max-height:none}}
+@media(max-width:495px){.brand{font-size:18px;gap:8px}.brand svg{width:25px}header .bar{padding:9px 0;gap:4px}.actions{gap:8px}.intro p{font-size:16px}button{padding:9px 10px}#mark{margin-left:0;flex:auto}.entry{gap:10px}.panel{padding:14px}h1{font-size:38px}#info{width:100%;margin:4px 0}}
+@media(max-width:350px){.brand svg{display:none}.entry .bar{flex-wrap:wrap;gap:0}.entry{grid-template-columns:80px 1fr}}
+#notice{min-height:20px;overflow-wrap:anywhere}
+#notice:not(:empty){padding:11px 15px;margin:16px 0;background:var(--green);border-radius:7px}
+#notice.warn:not(:empty){color:#682907;background:#ffe3ca}
+audio{width:100%;margin:20px 0 8px;display:block}
+.bar{flex-wrap:wrap;gap:6px}
+.speed{display:flex;align-items:center;gap:7px;margin:0}
+.speed select{margin:0;padding:7px;width:auto}
+hr{border:none;border-bottom:1px solid var(--rule);margin:24px 0}
+#lines{max-height:55vh;overflow:auto;scrollbar-gutter:stable;padding:4px 0;margin-top:10px}
+#lines .cue{padding:7px 5px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;border-top:1px solid #bcc8bb}
+#lines .cue.on{background:#f5e3b5}
+.cue button:first-child{font:18px/1.42 Georgia,serif;text-align:left;background:transparent;border:0;padding:7px;overflow-wrap:anywhere}
+.cue button span,#clock{font:13px ui-monospace,monospace;color:#864018;display:block;margin-bottom:5px}
+#kept section{margin-top:14px;padding-top:15px;border-top:1px solid var(--rule);overflow-wrap:anywhere}
+#kept p{white-space:pre-wrap;font-size:15px;margin:6px 0}
+.times{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+.times label{min-width:0;margin:0}.times button{width:100%;padding:5px 0;margin-top:4px}
+.times input{font-size:15px;padding:8px 5px}
+form .actions{margin-top:15px}
+@media(max-width:420px){.intro{gap:12px}.cue button:first-child{font-size:17px}#lines{max-height:42vh}.speed{font-size:13px}}
+</style></head>
+<body>
+<header><div class="wrap bar"><div class="brand"><svg aria-hidden="true" viewBox="0 0 34 34" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" width="32" height="32" fill="none"><path d="M2 14v6m5-10v14m5-19v24m5-21v18m5-14v10m5-14v18m5-11v5"/></svg>Listening room</div><button class="gold" id="save" disabled>Save notes</button></div></header>
+<main class="wrap">
+<noscript>Use a separate audio player and write down original start and end times if JavaScript is unavailable.</noscript>
+<div class="intro"><div><div class="eyebrow">Field tools &nbsp; / &nbsp; The original clock</div><h1>Find that moment again</h1>
+<p>Load a conversation, then mark the part you’d like to hear twice. A transcript can take you to a sentence. Let the speaker have the final word.</p></div>
+<p class="tip"><b>Local listening only</b>This file sends nothing. It cannot record or transcribe. Keep each source separate. Save your notes before closing. Check your device’s download location.</p></div>
+<div class="actions">
+<button id="pick" class="primary">Open audio</button><input id="sound" type="file" hidden accept="audio/*,.mp3,.wav,.m4a,.ogg,.webm">
+<button id="load">Open saved notes</button><input id="notes" type="file" hidden accept="application/json,.json">
+<button id="sample">Try a transcript</button><button id="reset">New session</button>
+</div>
+<div id="notice" role="status" aria-live="polite"></div>
+<div class="layout">
+<section class="panel">
+<div class="bar"><h2>Recording</h2><span id="clock">No audio loaded</span></div>
+<audio id="player" preload="metadata" controls></audio>
+<div class="actions"><button id="rewind" disabled>Back 5 s</button><button id="skip" disabled>Ahead 5 s</button>
+<label class="speed">Speed <select id="speed"><option value="0.7">0.7×</option><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label></div>
+<hr>
+<div class="bar"><h2>Transcript</h2><button id="read">Load SRT or VTT</button><input hidden type="file" id="sub" accept=".srt,.vtt,text/vtt"></div>
+<label>Find a word<input autocomplete="off" id="search" type="search" placeholder="Try a place, a name or part of a phrase"></label>
+<p id="status" class="fine">Optional. You can mark passages by ear without a transcript.</p>
+<div id="lines" role="region" tabindex="0" aria-label="Transcript cues"></div>
+<details><summary>What can I save?</summary><p>Save notes for one recording as a private JSON file. It includes your input and the original times, never the recording or the full imported transcript. Open those separately after a restart. Use the same audio file and check the times again. Double-check the speaker, the right to quote and the words on either side.</p><p>A click on a cue seeks to it. The separate Use button copies the draft and times into the form. Save earlier work before replacing it. This tool displays timed UTF-8 text. It does not interpret styling, speaker labels or overlapping voices.</p></details>
+</section>
+<section class="panel list" aria-labelledby="mark-heading">
+<div class="bar"><h2 id="mark-heading">Mark a passage</h2><span class="fine" id="count">0 notes</span></div>
+<form id="sheet" spellcheck="false" autocomplete="off">
+<label>Recording code<input required id="code" maxlength="70" placeholder="Tape 1, side B"></label>
+<div class="times"><label>Start<input id="a" value="00:00.000" required maxlength="16"><button id="aNow" disabled type="button">Start here</button></label><label>End<input id="b" placeholder="01:23.500" required maxlength="16"><button type="button" id="bNow" disabled>End here</button></label></div>
+<div class="actions"><button id="hear" disabled type="button">Play this range</button><span class="fine">mm:ss or hh:mm:ss</span></div>
+<label>Speaker or code<input id="who" maxlength="100" placeholder="Unidentified voice"></label>
+<label>Words or listening note<textarea id="body" rows="3" maxlength="6000" required placeholder="Keep uncertainty and interruptions."></textarea></label>
+<label>How did you check this?<select id="kind"><option>Draft, needs a listen</option><option>Summary only</option><option>Checked against audio</option><option>Unclear, listen again</option></select></label>
+<label>Permission or follow-up<input id="rights" maxlength="500" placeholder="Private until reviewed"></label>
+<div class="actions"><button id="add" type="submit" class="primary">Keep passage</button><button type="button" id="clear">Clear entry</button></div></form>
+<div id="kept" role="group" aria-label="Saved selections"></div>
+</section></div>
+<footer>A time mark points back to the full file. Playback stops approximately at the chosen end and may include surrounding audio. Keep your source and the earlier notes.</footer>
+</main><script>"use strict";
+const $=id=>document.getElementById(id), player=$("player");
+const sessionID=()=>Array.from(crypto.getRandomValues(new Uint8Array(10)),x=>x.toString(16).padStart(2,'0')).join("");
+let rows=[], cues=[], changed=false, drafting=false, url="", session=sessionID(), practice=false;
+let endTimer=0, stopAt=null, lastActive=null, version=0, recordedDuration=null;
+const msg=(s,w=false)=>{
+  $("notice").textContent=s;$("notice").className=w?"warn":"";
+  if(w)$("notice").scrollIntoView({block:"nearest"});
+};
+function node(tag,text,cls){
+ const e=document.createElement(tag);
+ if(text)e.textContent=text;
+ if(cls)e.className=cls;
+ return e;
+}
+function button(label,action){const b=node("button",label);b.type="button";b.onclick=action;return b;}
+const pad=(i,n=2)=>String(i).padStart(n,"0");
+function fmt(s){
+ const t=Math.round(s*1000);
+ return (t>=3600000?pad(Math.floor(t/3600000))+":":"")+pad(Math.floor(t/60000)%60)+":"+pad(Math.floor(t/1000)%60)+"."+pad(t%1000,3);
+}
+function time(s) {
+ const m=s.trim().match(/^(?:(\d{1,3}):)?([0-5]?\d):([0-5]\d)(?:[.,](\d{1,3}))?$/);
+ if(!m)throw Error("Use 02:35, 02:35.200 or 01:02:35.200. Minutes and seconds go up to 59.");
+ return (+m[1]||0)*3600 + (+m[2])*60 + (+m[3])+Number("0."+(m[4]||"0"));
+}
+function parseSubs(text) {
+ const lines=text.replace(/^\uFEFF/,"").replace(/\r\n?/g,"\n").split(/\n[ \t]*\n+/);
+ const out=[];let missed=0;
+ for(const block of lines){
+  const unit=block.trim().split("\n");
+  if(/^(WEBVTT|NOTE|STYLE|REGION)(\s|$)/.test(unit[0]))continue;
+  const i=unit.findIndex(s=>s.includes("-->"));
+  if(i<0){if(block.trim())missed++;continue;}
+  const where=unit[i].match(/^\s*([\d:.,]+)\s+-->\s+([\d:.,]+)/);
+  const body=unit.slice(i+1).join("\n").trim();
+  if(!where||!body||body.includes("-->")){missed++;continue;}
+  try{
+   const a=time(where[1]),b=time(where[2]);
+   if(b<=a)throw Error("Invalid interval");
+   out.push({a,b,body});
+  }catch{missed++;}
+ }
+ if(!out.length)throw Error("No usable timed cues. Use a UTF-8 SRT or WebVTT file, with blank lines between cues.");
+ if(out.length>30000)throw Error("Split the transcript into smaller working copies without changing the times.");
+ return {out,missed};
+}
+function soundReady(){return !!url && Number.isFinite(player.duration)&&player.duration>0&&player.readyState>=1&&!player.error;}
+function refresh(){
+ $("save").disabled=!rows.length;$("code").readOnly=!!rows.length;
+ $("count").textContent=rows.length+(rows.length===1?" note":" notes");
+ $("clock").textContent=soundReady()?fmt(player.currentTime)+" / "+fmt(player.duration):"No audio loaded";
+ for(const id of ["skip","rewind","hear","aNow","bNow"])$(id).disabled=!soundReady();
+}
+function stopClip(){
+ if(endTimer)clearInterval(endTimer);
+ endTimer=0;stopAt=null;
+}
+function checkEnd(){
+ if(stopAt!==null&&player.currentTime>=stopAt){player.pause();stopClip();}
+}
+function play(a,b=null){
+ if(!soundReady())return msg("No recording loaded. The practice transcript is invented and has no audio.",true);
+ if(a>=player.duration||b!==null&&b>player.duration+.04)return msg("This time is outside the recording. Verify the file and clock.",true);
+ stopClip();player.pause();player.currentTime=a;
+ if(b!==null){stopAt=b;endTimer=setInterval(checkEnd,35);}
+ player.play().catch(()=>{stopClip();msg("Your browser couldn’t start the player. Use the audio controls.",true);});
+}
+player.addEventListener("timeupdate",()=>{
+ checkEnd();refresh();
+ const now=player.currentTime;
+ const row=visible.find(x=>x.start<=now&&now<x.end)?.el;
+ if(lastActive!==row){lastActive?.classList.remove("on");row?.classList.add("on");lastActive=row;}
+});
+player.addEventListener("ended",stopClip);
+player.addEventListener("loadedmetadata",()=>{
+ if(!url)return;
+ if(!soundReady())return msg("This file needs a known duration. Try a local listening copy.",true);
+ if(recordedDuration!==null&&Math.abs(player.duration-recordedDuration)>.15){
+  detach();msg("The length differs from the file used to make these notes. Check the original.",true);return;
+ }
+ recordedDuration=player.duration;
+ player.playbackRate=Number($("speed").value);
+ refresh();msg("Confirm that this is the correct recording. Mark a passage or load a timed transcript.");
+});
+player.addEventListener("error",()=>{if(url){detach();msg("That file couldn’t be played here. Try MP3 or WAV in a current browser.",true);}});
+function detach(){
+ stopClip();player.pause();
+ if(url)URL.revokeObjectURL(url);
+ url="";player.removeAttribute("src");player.load();refresh();
+}
+$("pick").onclick=()=>{
+ if(practice)return msg("Use New session before loading real audio. This practice case stays separate.",true);
+ $("sound").click();
+};
+$("sound").onchange=()=>{
+ const f=$("sound").files[0];$("sound").value="";
+ if(!f)return;
+ if(url&&rows.length&&!confirm("Use this file with the same selections? A different recording needs a new session."))return;
+ if(!rows.length&&!drafting)recordedDuration=null;
+ detach();url=URL.createObjectURL(f);player.src=url;player.load();
+};
+$("speed").onchange=()=>{player.playbackRate=Number($("speed").value);};
+$("rewind").onclick=()=>{stopClip();player.currentTime=Math.max(0,player.currentTime-5);};
+$("skip").onclick=()=>{stopClip();player.currentTime=Math.min(player.duration,player.currentTime+5);};
+for(const k of ["a","b"])$(k+"Now").onclick=()=>{$(k).value=fmt(player.currentTime);drafting=true;};
+function range(){
+ const a=time($("a").value),b=time($("b").value);
+ if(a>=b)throw Error("The end needs to come after the start.");
+ if(recordedDuration!==null&&b>recordedDuration+.04)throw Error("This passage ends after the recording. Check its time.");
+ return [a,b];
+}
+$("hear").onclick=()=>{try{play(...range());}catch(e){msg(e.message,true);}};
+let visible=[],omitted=0;
+function draw(){
+ const lines=$("lines");lines.replaceChildren();
+ visible=[];
+ const word=$("search").value.toLowerCase().trim();
+ const found=cues.filter(c=>c.body.toLowerCase().includes(word));
+ const display=()=>{if(cues.length)$("status").textContent=visible.length+" of "+found.length+" matching cues shown. "+(omitted?omitted+" unreadable blocks skipped. ":"")+"Select a sentence to listen. Use copies it into the form.";};
+ let more;
+ function batch(){
+   if(more)more.remove();
+   const part=document.createDocumentFragment();
+   for(const cue of found.slice(visible.length,visible.length+150)){
+     const line=node("div","","cue"), open=button("",()=>play(cue.a));
+     open.append(node("span",fmt(cue.a)+" – "+fmt(cue.b)),document.createTextNode(cue.body));
+     const use=button("Use",()=>{
+       if(drafting&&!confirm("Replace the unfinished entry with this cue?"))return;
+       if(cue.body.length>6000)return msg("This block is too long. Enter a shorter passage and check the times.",true);
+       $("a").value=fmt(cue.a);$("b").value=fmt(cue.b);$("body").value=cue.body;
+       $("kind").selectedIndex=0;drafting=true;$("who").focus();
+     });
+     use.setAttribute("aria-label","Use cue at "+fmt(cue.a));
+     line.append(open,use);part.append(line);
+     visible.push({start:cue.a,end:cue.b,el:line});
+   }
+   lines.append(part);
+   if(visible.length<found.length){more=button("Show more",batch);lines.append(more);}
+   display();
+ }
+ if(cues.length)batch();
+ else $("status").textContent="Optional. You can mark passages by ear without a transcript.";
+}
+$("search").oninput=draw;
+$("read").onclick=()=>practice?msg("Use New session before loading a real transcript.",true):$("sub").click();
+$("sub").onchange=async()=>{
+ const f=$("sub").files[0];$("sub").value="";
+ if(!f)return;
+ const current=session;
+ try{
+  if(f.size>8*1024*1024)throw Error("Choose a timed transcript smaller than 8 MiB.");
+  const {out,missed}=parseSubs(await f.text());
+  if(current!==session)return;
+  cues=out;omitted=missed;$("search").value="";draw();
+  msg("Loaded "+cues.length+" cues. Verify names, speakers and times while listening."+(missed?" Skipped "+missed+" unrecognized blocks.":""),!!missed);
+ }catch(e){msg(e.message,true);}
+};
+
+function renderNotes(){
+ $("kept").replaceChildren();
+ for(const r of rows.slice().sort((x,y)=>x.start-y.start)){
+   const card=node("section");
+   card.append(node("strong",r.id+" · "+(r.speaker||"Unidentified voice")),
+    node("p",r.body),node("p",r.kind+" · "+(r.permission||"Private"),"fine"),
+    button(fmt(r.start)+" – "+fmt(r.end),()=>play(r.start,r.end)));
+   $("kept").append(card);
+ }
+ refresh();
+}
+function clearDraft(){
+ $("a").value="00:00.000";$("b").value="";$("body").value="";$("kind").selectedIndex=0;
+ $("who").value="";$("rights").value="";drafting=false;
+}
+$("clear").onclick=()=>{if(!drafting||confirm("Discard this unfinished entry?"))clearDraft();};
+$("sheet").oninput=ev=>{if(ev.target!==$("code"))drafting=true;};
+$("sheet").onsubmit=ev=>{
+ ev.preventDefault();
+ try{
+  const [a,b]=range(), code=$("code").value.trim(),body=$("body").value.trim();
+  if(!code||!body)throw Error("Enter a recording code and a short note.");
+  if($("kind").selectedIndex===2&&!soundReady())throw Error("Open the recording and check the passage first, or mark this as a draft.");
+  if(rows.length>=500)throw Error("Save these 500 notes and start a new batch.");
+  $("code").value=code;
+  rows.push({id:"CUE"+pad(rows.length+1,3),start:a,end:b,speaker:$("who").value.trim(),body,kind:$("kind").value,permission:$("rights").value.trim()||"Private"});
+  clearDraft();changed=true;renderNotes();
+  msg("Passage kept on this page. Save notes to download a copy. Add a new note for any correction.");
+ }catch(e){msg(e.message,true);}
+};
+const clean=()=>!(changed||drafting)||confirm("Discard unsaved work? Keep each session in a separate saved file.");
+function resetAll(){
+ detach();session=sessionID();cues=[];rows=[];version=0;omitted=0;practice=false;recordedDuration=null;
+ $("search").value="";$("code").value="";$("speed").value="1";clearDraft();changed=false;draw();renderNotes();msg("");
+}
+$("reset").onclick=()=>{if(clean())resetAll();};
+$("sample").onclick=()=>{
+ if(!clean())return;
+ resetAll();practice=true;$("code").value="Practice only";
+ cues=[
+ {a:11,b:16,body:"I held the photograph. The seat behind my mother always felt like mine."},
+ {a:21,b:29,body:"Mara drove the Saturday bus through Bell Orchard. I think I first rode along in 1953."},
+ {a:33,b:39,body:"She used to put out her hand for the fare. I’d give her a button."},
+ {a:46,b:51,body:"It was the same red button every week. She always gave it back."},
+ {a:70,b:74,body:"Dad went by Len. We all called him that."}];
+ draw();msg("Fictional transcript only. Use a cue to start a note. Choose New session before working with real audio.");
+};
+$("save").onclick=()=>{
+ if(drafting)return msg("Keep the current passage or clear it before saving.",true);
+ if(!rows.length)return;
+ const recorded=new Date().toISOString();
+ const pack={format:"listening-notes-v1",session,version:version+1,fictional:practice,createdUTC:recorded,recording:$("code").value,duration:recordedDuration,privacy:"private",entries:rows};
+ const blob=new Blob([JSON.stringify(pack,null,2)+"\n"],{type:"application/json"});
+ const a=node("a");a.href=URL.createObjectURL(blob);
+ a.download=(practice?"PRACTICE-":"")+"voice-"+session.slice(0,8)+"-v"+(version+1)+"-"+recorded.replace(/\D/g,"")+".json";
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),90000);
+ changed=false;version++;msg("Check the downloaded notes before closing. Keep the audio and transcript separately.");
+};
+$("load").onclick=()=>$("notes").click();
+function validate(d){
+ const valid=(s,max)=>typeof s==="string"&&s.length<=max;
+ const bad=()=>{throw Error("This does not appear to be a valid Listening room export. Current work is unchanged.");};
+ if(!d||d.format!=="listening-notes-v1"||d.privacy!=="private"||!Number.isSafeInteger(d.version)||d.version<1||
+   !valid(d.session,20)||!/^[0-9a-f]{20}$/.test(d.session)||typeof d.fictional!=="boolean"||
+   !valid(d.recording,70)||!d.recording.trim()||/[\r\n]/.test(d.recording)||
+   !(d.duration===null||(Number.isFinite(d.duration)&&d.duration>0))||
+   !Array.isArray(d.entries)||d.entries.length<1||d.entries.length>500)bad();
+ const kinds=Array.from($("kind").options,x=>x.value);
+ return d.entries.map((e,i)=>{
+  if(!e||e.id!=="CUE"+pad(i+1,3)||!Number.isFinite(e.start)||!Number.isFinite(e.end)||e.start<0||e.end<=e.start||e.end>=3600000||
+   d.duration!==null&&e.end>d.duration+.04||!valid(e.speaker,100)||!valid(e.body,6000)||!e.body.trim()||
+   !kinds.includes(e.kind)||!valid(e.permission,500))bad();
+  const {id,start,end,speaker,body,kind,permission}=e;
+  return {id,start,end,speaker,body,kind,permission};
+ });
+}
+$("notes").onchange=async()=>{
+ const f=$("notes").files[0];$("notes").value="";if(!f)return;
+ try{
+  if(f.size>25*1024*1024)throw Error("Choose a JSON export under 25 MiB.");
+  const pack=JSON.parse(await f.text());
+  const items=validate(pack);
+  if(!clean())return;
+  resetAll();session=pack.session;version=pack.version;recordedDuration=pack.duration;practice=pack.fictional;
+  rows=items;$("code").value=pack.recording;renderNotes();
+  msg(practice?"Fictional notes loaded. Use New session for real work.":"Check the code and reopen the matching audio. Duration alone cannot identify it.");
+ }catch(e){msg(e instanceof SyntaxError?"Invalid JSON. The current session is unchanged.":e.message,true);}
+};
+window.addEventListener("beforeunload",ev=>{if(drafting||changed){ev.preventDefault();ev.returnValue="";}});
+refresh();
+</script></body></html>
