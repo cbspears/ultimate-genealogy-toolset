@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 236" role="img" aria-label="The farmhouse at Fox Bend. Fictional illustration.">
+<defs>
+ <clipPath id="fb-crop"><rect width="592" height="236" rx="3"/></clipPath>
+ <linearGradient id="fb-sky" x2="0" y2="1"><stop stop-color="#94beb8"/><stop offset="1" stop-color="#e9dfb5"/></linearGradient>
+ <linearGradient id="fb-water" x2="0" y2="1"><stop stop-color="#80b1aa"/><stop offset="1" stop-color="#377b7b"/></linearGradient>
+ <pattern id="fb-paper" width="21" height="29" patternUnits="userSpaceOnUse"><path d="M2 6h1M16 13h1M9 24h1M4 19v1M10 9v1" stroke="#fff9da" stroke-width="1.2" opacity=".26"/><path d="M3 12v.8M13 4h1M19 23h1" stroke="#1d5449" stroke-width="1" opacity=".25"/></pattern>
+ <pattern id="fb-siding" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 .5H5" stroke="#a98f66" stroke-width=".62"/></pattern>
+ <g id="fb-maple"><path fill="currentColor" d="M-22 -24C-39 -29 -29 -57 -19 -57C-24 -73 3 -87 12 -69C27 -73 36 -52 29 -45C43 -23 13 -13 1 -22C-7 -14 -22 -15 -22 -24Z"/><path fill="#fff1b3" opacity=".22" d="M-29 -34C-34 -46 -26 -57 -19 -57C-22 -73 3 -85 11 -69C-6 -71 -5 -49 -14 -48L-10 -40Q-21 -42 -29 -34Z"/><path d="M-2 0L-1 -35 -13 -49 0 -39 4 -62 3 -30 17 -45 3 -25 4 0Z" fill="#413930"/></g>
+ <g id="fb-pine"><path d="M-2 0V-20H2V0Z" fill="#473b2f"/><path d="M0 -75L-15 -44 -7 -46 -23 -23 -12 -26 -28 -5H27L12 -26 21 -23 7 -46 14 -44Z" fill="currentColor"/></g>
+ <g id="fb-window"><rect width="14" height="21" x="-1" y="-1" fill="#ffefc8"/><rect width="12" height="19" fill="#214747"/><path d="M6 0V19M0 9H12" stroke="#e4cd9d" stroke-width="1.2"/><path d="M-2 20H14" stroke="#716550" stroke-width="2"/></g>
+ <g id="fb-valley">
+ <rect width="592" height="236" fill="url(#fb-sky)"/>
+ <circle cx="433" cy="55" r="36" fill="#ffe2a0"/>
+ <path d="M0 42H97Q110 28 137 40L191 42H231Q212 46 193 46H0ZM316 30H381Q395 22 417 28H457L498 32H316Z" fill="#fbf1d8" opacity=".79"/>
+ <path d="M0 88L62 75 96 77 172 52 198 60 220 57 289 79 353 73 400 86 465 68 480 72 520 61 599 84V160H0Z" fill="#82a498"/>
+ <path d="M-4 77Q63 68 147 97L228 84 295 98 392 83Q414 85 442 95L505 81 599 97V163H-4Z" fill="#567f73"/>
+ <path d="M-10 104Q35 93 109 113L163 98 234 116 294 108Q329 101 360 117Q465 133 599 87V174H0Z" fill="#345f52"/>
+ <path d="M-5 126Q101 106 184 126T365 124T600 118V245H0Z" fill="#c19d57"/>
+ <path d="M-2 121Q82 102 157 119T285 126L92 143H0Z" fill="#dab368"/>
+ <path d="M362 128Q462 141 592 109V140Q479 130 442 137Z" fill="#9b904e"/>
+ <path d="M104 35q5 -4 10 2q3 -6 10 -4M127 23q5 -4 10 2q3 -6 10 -4M152 33q4 -3 9 1q3 -5 8 -3" stroke="#294b44" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+ </g>
+</defs>
+<g clip-path="url(#fb-crop)"><use href="#fb-valley"/><use href="#fb-maple" color="#536e42" transform="translate(37 138) scale(1.1)"/><use href="#fb-maple" color="#8e8239" transform="translate(69 134) scale(0.65)"/><use href="#fb-maple" color="#a75935" transform="translate(105 130) scale(0.8)"/><use href="#fb-pine" color="#294c37" transform="translate(141 143) scale(0.81)"/><use href="#fb-pine" color="#496342" transform="translate(151 148) scale(0.62)"/><use href="#fb-maple" color="#817d40" transform="translate(205 144) scale(0.78)"/><use href="#fb-maple" color="#ca783c" transform="translate(407 139) scale(0.47)"/><use href="#fb-maple" color="#b9933e" transform="translate(440 140) scale(0.58)"/><use href="#fb-pine" color="#476542" transform="translate(460 137) scale(0.74)"/><use href="#fb-maple" color="#585e39" transform="translate(514 125) scale(0.68)"/><use href="#fb-pine" color="#294b3f" transform="translate(556 134) scale(0.79)"/><use href="#fb-pine" color="#3b573e" transform="translate(579 134) scale(0.97)"/><path d="M0 142Q103 134 154 154Q231 156 299 144Q434 124 592 162V245H0Z" fill="#a9a056"/>
+<path d="M0 174Q154 207 284 178T599 178V245H0Z" fill="#d7b769"/>
+<path d="M389 237C381 199 235 205 287 178C193 201 319 202 336 239Z" fill="#f8deb1"/>
+<path d="M162 176L246 148 425 171 344 188H224Z" fill="#7d804c"/>
+<g>
+<path d="M319 86V57H334V92Z" fill="#995439"/><path d="M316 54H337V60H316Z" fill="#73391e"/>
+<path d="M290 78L347 76 378 118H315Z" fill="#974524"/>
+<path d="M274 109L315 109V180H220V109Z" fill="#f2daae"/>
+<path d="M219 110H315V180H219Z" fill="url(#fb-siding)"/>
+<path d="M315 180V109L343 79 373 111V177Z" fill="#d4b989"/>
+<path d="M343 78L375 115M343 78L311 115" fill="none" stroke="#fff1c7" stroke-width="4"/>
+<path d="M211 112L239 71H347L314 112Z" fill="#bb5835"/>
+<path d="M208 113H314L345 71" stroke="#fff0c3" stroke-width="3" fill="none"/>
+<path d="M252 102L269 82 286 102V110H252Z" fill="#f4dfbd"/>
+<path d="M248 103L269 80 290 103" fill="none" stroke="#823e28" stroke-width="4"/>
+<path d="M264 110V97H274V110" fill="#224848"/>
+<use href="#fb-window" x="231" y="120"/><use href="#fb-window" x="262" y="120"/><use href="#fb-window" x="292" y="120"/>
+<use href="#fb-window" x="336" y="103"/>
+<path d="M315 137H390V176L315 180Z" fill="#ecd3a4"/>
+<path d="M315 137H390V176L315 180Z" fill="url(#fb-siding)"/>
+<path d="M309 140L335 124H386L398 140Z" fill="#89432c"/><path d="M309 140H399" stroke="#fff3cb" stroke-width="3"/>
+<use href="#fb-window" x="331" y="148"/><use href="#fb-window" x="363" y="148"/>
+<rect x="218" y="148" width="97" height="28" fill="#907955"/>
+<path d="M260 150H277V178H260Z" fill="#3d5546"/>
+<use href="#fb-window" x="229" y="151"/><use href="#fb-window" x="294" y="151"/>
+<path d="M215 146V179M248 147V179M287 147V179M317 147V179M213 177H319M213 164H248M287 164H319" stroke="#f9e9bf" stroke-width="4"/>
+<path d="M204 148L220 134H314L325 148Z" fill="#9b4c30"/><path d="M204 148H326" stroke="#ffefc4" stroke-width="3"/>
+<path d="M212 181H318M253 185H284" stroke="#534e38" stroke-width="3"/>
+</g><use href="#fb-maple" color="#b7572f" transform="translate(171 181) scale(1.48)"/><use href="#fb-maple" color="#ce7d33" transform="translate(431 180) scale(1.05)"/><use href="#fb-pine" color="#52673b" transform="translate(477 172) scale(1.5)"/><path d="M-3 186L237 197M354 195L600 177M-3 193L237 202M354 201L600 184" stroke="#795c35" stroke-width="2.8"/><path d="M8 180.36v20" stroke="#544730" stroke-width="3.6"/><path d="M37 181.66v20" stroke="#544730" stroke-width="3.6"/><path d="M66 182.97v20" stroke="#544730" stroke-width="3.6"/><path d="M95 184.28v20" stroke="#544730" stroke-width="3.6"/><path d="M124 185.58v20" stroke="#544730" stroke-width="3.6"/><path d="M153 186.88v20" stroke="#544730" stroke-width="3.6"/><path d="M182 188.19v20" stroke="#544730" stroke-width="3.6"/><path d="M211 189.50v20" stroke="#544730" stroke-width="3.6"/><path d="M240 190.80v20" stroke="#544730" stroke-width="3.6"/><path d="M359 188.71v20" stroke="#544730" stroke-width="3.6"/><path d="M389 186.52v20" stroke="#544730" stroke-width="3.6"/><path d="M419 184.33v20" stroke="#544730" stroke-width="3.6"/><path d="M449 182.14v20" stroke="#544730" stroke-width="3.6"/><path d="M479 179.95v20" stroke="#544730" stroke-width="3.6"/><path d="M509 177.76v20" stroke="#544730" stroke-width="3.6"/><path d="M539 175.57v20" stroke="#544730" stroke-width="3.6"/><path d="M569 173.38v20" stroke="#544730" stroke-width="3.6"/><use href="#fb-pine" color="#284f3f" transform="translate(1 219) scale(1.47)"/><use href="#fb-pine" color="#3c5941" transform="translate(31 214) scale(1.1)"/><use href="#fb-pine" color="#405c41" transform="translate(560 203) scale(1.17)"/><use href="#fb-pine" color="#274c3b" transform="translate(586 196) scale(1.4)"/><path d="M0 182Q75 194 125 226L237 239H0ZM593 171Q566 187 518 209L424 237H596Z" fill="#21483b"/>
+<path d="M37 236L16 209 41 223 31 196 50 224 60 202 66 226 97 215 77 235ZM532 236L505 212 535 225 528 198 550 223 562 185 562 224 589 209 579 236Z" fill="#ac9543"/>
+<rect width="592" height="236" fill="url(#fb-paper)"/></g>
+</svg>

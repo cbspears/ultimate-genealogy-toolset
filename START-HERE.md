@@ -88,20 +88,20 @@ Can a new reader locate the original sentence in a minute? Can they distinguish 
 
 Use this only when I ask for a rehearsal. Keep it out of my family’s records.
 
-I’m trying to put a caption under an old family photograph. All I have is a copy of the writing on the back of print 4 and part of an interview with June Alder. I don’t know who wrote it.
+My grandmother Ada lived on Mill Hill. I’ve got an older picture of a farmhouse in the family album. This is what somebody wrote on the back of print 4.
 
-> Saturday route, 1952.
+> Our last Sunday at Fox Bend. Sept. 1956.
 
-**Recording 1, from the transcript**
+I asked my mother, Ruth Larkin, about it. Here’s part of the transcript.
 
-> 00:08 Interviewer: Where did you sit on the bus?
+> 00:04 Son: Mom, is this Grandma Ada’s place down at Fox Bend?
 >
-> 00:11 June: Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it.
+> 00:08 Ruth: That’s it. See that little window over the kitchen?
 >
-> 00:19 Interviewer: When did Mara drive?
+> 00:13 Son: When they made the lake, how deep was the water over the house?
 >
-> 00:21 June: Saturdays. She drove out through Bell Orchard on Saturdays. I think it was 1953 when I started going with her.
+> 00:18 Ruth: Well, the cellar’s down there. You’ve slept in that house.
 
-I’d penciled in “June’s first ride, 1952.” Would you leave it? Write me two lines for the album, tell me what’s still uncertain and give me one question to ask June.
+I’d penciled in “Grandma’s house, now under the lake.” Would you keep that? Give me a two-sentence caption and one question to ask Mom while we’ve got the album out. What could she mean by “You’ve slept in that house”?
 
-Work only from these words. You haven’t seen the photograph or heard the recording. Tell me who first mentions Mara and how much we can say about her relationship to June.
+Use only what I’ve given you. You have the words on the back and a few lines of conversation. You haven’t seen the photograph or heard a recording. Keep your best guess separate from what we know.

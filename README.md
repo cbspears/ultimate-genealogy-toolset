@@ -47,17 +47,17 @@ Save the 12-page PDF on your phone or print it. Turn to page 2 for interview que
 
 [The three tools](field/README.md) work on your device. Save your notes before closing the tab and keep family files in a separate private folder.
 
-## June’s seat on the Saturday bus
+## The house under the lake
 
-![An illustration of a bus in an orchard, a handwritten caption, a pencil, a red button and a cassette](assets/album.svg)
+![Two illustrations of Fox Bend. A farmhouse with a small upstairs window above the kitchen, and the valley after the lake filled.](assets/album.svg)
 
-In this fictional interview, June Alder remembers riding along with her mother, Mara, who drove the Saturday bus through Bell Orchard. The interviewer asks where she sat.
+In this fictional interview, Ruth Larkin’s son is looking at an old photograph of his grandmother’s farmhouse at Fox Bend.
 
-> Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it.
+> “When they made the lake, how deep was the water over the house?”
+>
+> “Well, the cellar’s down there. You’ve slept in that house.”
 
-A few seconds later the interviewer asks, “Did you have to pay?”
-
-[Read June’s answer](examples/README.md) · [Open the family album offline](examples/reader.html) · [Check the two dates](examples/case.md) · [Try the case with an AI](tests/agent-trials.md)
+[Read the rest of Ruth’s story](examples/README.md) · [See the bill the family kept](examples/receipt.txt) · [Try the case with an AI](START-HERE.md#practice-case--wholly-invented) · [Check its answer](tests/agent-trials.md)
 
 ## When the box becomes an archive
 

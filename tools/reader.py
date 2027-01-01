@@ -134,8 +134,10 @@ def build(root, tables, filename, *, practice=None):
         if fictional
         else "Private review · Keep this file in the family"
     )
-    cover = (KIT / "tools/bus.svg").read_text(encoding="utf-8") if fictional else ""
-    title = "The Saturday route" if fictional else "The family album"
+    cover = (
+        (KIT / "tools/fox-bend.svg").read_text(encoding="utf-8") if fictional else ""
+    )
+    title = "The house under the lake" if fictional else "The family album"
     assets = (KIT / "tools/album.html").read_text(encoding="utf-8")
     script = (
         assets.split("<script>")[1]

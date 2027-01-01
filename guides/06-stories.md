@@ -1,34 +1,32 @@
 # Tell someone about a person
 
-[Home](../README.md) · [The example story](../examples/case.md) · [Next, choose a view](07-design.md)
+[Home](../README.md) · [The example story](../examples/README.md) · [Next, choose a view](07-design.md)
 
 Imagine your reader opens a link in the middle of the book. They have never heard of the person in the first sentence. They don’t know which grandmother you mean, which country you’re in, or whether this happened yesterday or a hundred years ago. Give them a way in.
 
-## Leave in the question about the buttons
+## The question that belongs in the story
 
-Suppose your notes say “Mara Alder, bus driver.” You could spend the afternoon looking up the bus company. First, take another minute with [her daughter June’s fictional interview](../examples/conversation.txt).
+You could write “The Larkins moved from Fox Bend to Mill Hill.” Anybody reading that would picture the family packing. In [Ruth’s interview](../examples/conversation.txt) it takes her son a moment to catch on that the house went too.
 
-Here are three ways I’d use it.
+Here’s how I’d tell this fictional story in three different places.
 
-**Under the photograph in an album**
+**Under the photograph**
 
-> The back of the print reads “Saturday route, 1952.” June thought she started riding along with her mother in 1953.
+> Fox Bend, September 1956, according to the note on the back. Ruth says the little window over the kitchen was hers.
 
 **In a note to a cousin**
 
-> Do you remember hearing about the bus Mara drove on Saturdays? I just read June’s interview. She used to sit right behind Mara and pick the stuffing out of a split in the seat.
+> Do you have a picture of Grandma’s place on Mill Hill, taken from the kitchen side? Mom says the bedroom I slept in was her room back at Fox Bend. I’m trying to match up the windows.
 
-**On June’s page**
+**On Ruth’s page**
 
-> “Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it.”
+> “Did you see them move it?”
 >
-> “Where’d you get all those buttons?”
->
-> “Oh, it was the same red button every week. She’d give it back to me when I got off.”
+> “Dad came and got me out of school. We caught up with them at the feed mill. There was our house, crossways in the road.”
 
-I’d keep the interviewer’s question. For a few seconds I was picturing June going through a whole jar of buttons, too.
+I’d leave “crossways” alone. I’d also keep the question. It tells us somebody thought to ask whether Ruth was actually there.
 
-[Read the full story](../examples/README.md) and try cutting that question. Read the exchange aloud both ways. If you quote somebody, check the exact words and who said them. The note to the cousin is a sample of how you might retell the story in your own words.
+[Read the story](../examples/README.md), then [look at the bill](../examples/receipt.txt). The receipt can give you the mover’s name and the price. The part about getting out of school belongs to Ruth.
 
 ## A good paragraph has somewhere to stand
 
@@ -36,7 +34,7 @@ I’d keep the interviewer’s question. For a few seconds I was picturing June 
 - **Set the time and place.** Use as much precision as the material supports. “Around the time the mill closed” can be a dated family recollection. Don’t turn a child’s guess into a calendar day.
 - **Give one action some room.** Quote a distinctive line, describe a tool somebody made or follow the sequence of the work. A list of life dates can sit below it.
 - **Let the reader inspect the evidence.** Link to the sentence, handwritten entry or original time. Let them zoom out to the whole letter. State whether they are seeing an original, copy, transcription, translation or edited excerpt.
-- **End with a real question.** Try “What did you do with the button after you got off?” Give June a chance to answer before asking if she kept it in a coat pocket.
+- **End with a real question.** The receipt says “Porch excluded.” I’d ask Ruth, “What happened to the porch?”
 
 ## How to add context fairly
 
@@ -48,7 +46,7 @@ Use three separate notebooks, or three columns on the same page.
 | Town | Address book, timetable, pay scale, weather report, local paper | What happened nearby, with a date and source |
 | Wider world | Legislation, maps, prices, a major event | What might have shaped someone’s options |
 
-A timetable can tell you which buses ran on Saturdays. It cannot put a particular driver behind the wheel. To write that a law changed a person’s plans, look for a letter, petition, order or other evidence of that effect. Otherwise give the context its own sentence and let it stand there.
+A map might show you where a valley flooded. You’d need other evidence to say what happened to a particular house. To write that a law changed a person’s plans, look for a letter, petition, order or other evidence of that effect. Otherwise give the context its own sentence and let it stand there.
 
 Before using material about persecution, violence, displacement or public accusations, compare the date of the event with the date of the telling. Keep a witness’s account in their own voice. Identify what a contemporary document supports and where the two differ. A person writing about their own actions may leave things out. Be equally alert to what a hostile account leaves out.
 

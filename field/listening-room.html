@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XUQetLX8Xo7+hZc+Q+i242r8tQEC21IlAx3I7b4+8Tg='; style-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Rnpe7sQZ1lj6IOF4eZCOcLaSHBfBMcbkw5/rRl3XGqs='; style-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
 <title>Listening room · Family history</title>
 <style>*{box-sizing:border-box} :root{color-scheme:light;--ink:#123d36;--quiet:#395e56;--orange:#93441d;--rule:#b9c5b6;--paper:#fffdf6;--base:#f7f4ea;--green:#e2ecdd;font:16px/1.5 system-ui,sans-serif;background:var(--base);color:var(--ink)}
 body,h1,h2,p{margin:0}html{scroll-padding-top:85px}[hidden]{display:none!important}
@@ -300,17 +300,17 @@ $("sample").onclick=()=>{
  if(!clean())return;
  resetAll();practice=true;$("code").value="Practice only";
  cues=[
- {a:8,b:10.7,body:"Interviewer: Where did you sit on the bus?"},
- {a:11,b:18.9,body:"June: Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it."},
- {a:19,b:20.9,body:"Interviewer: When did Mara drive?"},
- {a:21,b:29.8,body:"June: Saturdays. She drove out through Bell Orchard on Saturdays. I think it was 1953 when I started going with her."},
- {a:30,b:32,body:"Interviewer: Did you have to pay?"},
- {a:33,b:42,body:"June: Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it."},
- {a:43,b:45.7,body:"Interviewer: Where’d you get all those buttons?"},
- {a:46,b:54.2,body:"June: Oh, it was the same red button every week. She’d give it back to me when I got off."},
- {a:66,b:69.4,body:"Interviewer: And your dad, what should I put down for him?"},
- {a:70,b:75.5,body:"June: Dad went by Len. I called him Len half the time myself."}];
- draw();msg("June remembers riding the Saturday bus. These fictional excerpts have no audio. Choose Use to keep a passage, or New session for a real recording.");
+ {a:4,b:7.3,body:"Son: Mom, is this Grandma Ada’s place down at Fox Bend?"},
+ {a:8,b:12,body:"Ruth: That’s it. See that little window over the kitchen?"},
+ {a:13,b:17.7,body:"Son: When they made the lake, how deep was the water over the house?"},
+ {a:18,b:22,body:"Ruth: Well, the cellar’s down there. You’ve slept in that house."},
+ {a:23,b:25,body:"Son: The one on Mill Hill?"},
+ {a:26,b:33,body:"Ruth: Sure. That little room you slept in, over the kitchen? That was my bedroom down at the Bend."},
+ {a:34,b:36,body:"Son: Did you see them move it?"},
+ {a:37,b:47,body:"Ruth: Dad came and got me out of school. We caught up with them at the feed mill. There was our house, crossways in the road."},
+ {a:48,b:51.9,body:"Son: Is that the house Grandpa Walt said they moved for a dollar?"},
+ {a:52,b:66.5,body:"Ruth: Dad told you that? I think the dollar was what Mother paid to buy it back. She was still mad about it when I got married. Said it was her house to start with."}];
+ draw();msg("Ruth and her son look at a picture of her childhood home. These fictional excerpts have no audio. Choose Use to keep a passage, or New session for a real recording.");
 };
 $("save").onclick=()=>{
  if(drafting)return msg("Keep the current passage or clear it before saving.",true);

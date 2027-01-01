@@ -1,35 +1,43 @@
-# The Saturday route
+# The house under the lake
 
-[Home](../README.md) · [Open the offline family album](reader.html) · [Check the evidence](case.md)
+[Home](../README.md) · [Open the offline album](reader.html) · [Read the evidence](case.md)
 
-A fictional family story. The interview, album and register were made up for this guide.
+Ruth’s story and the four records you can open here are fictional.
 
-## What June paid
+## The bedroom over the kitchen
 
-On Saturdays Mara Alder drove the bus out through Bell Orchard. Her daughter June thought it was 1953 when she first rode along.
+Ruth Larkin and her son were looking at a photograph of her mother Ada’s farmhouse. The writing on the back read “Our last Sunday at Fox Bend. Sept. 1956.”
 
-“Right behind my mother,” June said when the interviewer asked where she sat. “There was a split in that seat. I used to sit there and pick the stuffing out of it.”
+“When they made the lake, how deep was the water over the house?” he asked.
 
-“Did you have to pay?”
+“Well, the cellar’s down there. You’ve slept in that house.”
 
-“Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it.”
+“The one on Mill Hill?”
 
-“Where’d you get all those buttons?”
+“Sure. That little room you slept in, over the kitchen? That was my bedroom down at the Bend.”
 
-“Oh, it was the same red button every week. She’d give it back to me when I got off.”
+“Did you see them move it?”
 
-## A note on the back of a photograph
+“Dad came and got me out of school. We caught up with them at the feed mill. There was our house, crossways in the road.”
 
-One print in the family album has two words and a year on the back. “Saturday route, 1952.” It’s tempting to write “June’s first ride” underneath.
+“Is that the house Grandpa Walt said they moved for a dollar?”
 
-But we haven’t seen the front of the print. We have a [copy of the inscription](print.txt) and [June’s own words](conversation.txt). “I think it was 1953 when I started going with her.”
+“Dad told you that? I think the dollar was what Mother paid to buy it back. She was still mad about it when I got married. Said it was her house to start with.”
 
-I’d like to turn over a few more pictures in that album and see if the same handwriting turns up again.
+## What the movers charged
 
-## Try it yourself
+Dunn & Sons billed Ada Larkin $485 to move a frame house from Fox Bend to Mill Hill and set it on a foundation. The receipt is dated October 11, 1956. It doesn’t say whether Ada had to buy her own house back.
 
-Give somebody just the inscription and the interview. Ask them to write two lines for the album. Then show them the [entry on page four of the family register](register.txt). Would they change the caption? Would they change the tree?
+I’d take the bill back to Ruth and put my finger on two words.
 
-In the [offline album](reader.html), follow a link below the story and choose **Read the fictional source**. Compare the question at 00:43 with June’s answer three seconds later. Follow the link to Mara, then go back to June and try Len. [Here’s why the two links are different](case.md).
+> Porch excluded.
 
-The times are practice cues. There’s no recording or original photograph. The bus illustration is a drawing. You can [rebuild the example](../tools/README.md) in a separate practice folder.
+What happened to the porch? I’d ask her son to dig out a picture of the house on Mill Hill. I wonder if he’d recognize his bedroom window in both pictures.
+
+## Have a look for yourself
+
+Read [the photograph caption](print.txt) and [the interview](conversation.txt) first. What would you have written in the album? Then open [the mover’s receipt](receipt.txt) and [the entry in the family register](register.txt). Which words would you change?
+
+The [offline album](reader.html) lets you check each passage. Choose a reference under the story, then **Read the fictional source**. Try Ada’s page and Walt’s. [Here’s why their links to Ruth are different](case.md).
+
+The times in the transcript are for practice. There’s no audio, and the illustration is a drawing. You can [build your own copy of this exercise](../tools/README.md) outside your family archive.

@@ -20,7 +20,7 @@ With the first two tables in place, try this fictional claim row in a **separate
 
 ```csv
 claim_id,person_id,claim,event_date,place,source_id,page_or_time,exact_words,confidence,sharing,reason
-C0001,P0001,"The note on the back of print 4 reads “Saturday route, 1952.”",1952,,S0001,"Reverse, line 1","Saturday route, 1952.",Confirmed,private,Only the wording is confirmed.
+C0001,P0001,The caption on the back of print 4 names Fox Bend and September 1956.,,Fox Bend,S0001,"Back, line 1",Our last Sunday at Fox Bend. Sept. 1956.,Confirmed,private,Only the inscription is confirmed.
 ```
 
 The source should point to the supplied inscription. The uncertain date of exposure belongs in a question. To see all five tables populated with invented examples and an offline reader, [run the demo](../tools/README.md).

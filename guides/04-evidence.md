@@ -2,16 +2,16 @@
 
 [Home](../README.md) · [Worked case](../examples/case.md) · [Next, find the right book](05-search.md)
 
-Imagine you’re making a copy of the family album for a cousin. On the back of a print you find “Saturday route, 1952.” June thinks she first went along in 1953. Before you reach for the eraser, did anybody say the picture was taken on June’s first ride?
+Imagine you’re making a copy of the family album for a cousin. You penciled in “Grandma’s house, now under the lake.” Then you find a [receipt for moving a house](../examples/receipt.txt) with Grandma’s name on it. What would you put in the album now?
 
 ## A simple working vocabulary
 
 | Label | Use it for | Example from the fictional case |
 |---|---|---|
-| **Confirmed** | A precisely worded statement supported by what you examined, with the right identity and relevant conflicts addressed | The person who copied the inscription wrote down “1952.” |
-| **Probable** | Strong indirect support with the reasoning and an alternative visible | June says she sat behind her mother. The interviewer asks about Mara. June’s answer suggests they mean the same person. Check the register. |
-| **Family story / Unverified** | An attributed account, unresolved identification or untested lead | June said her mother handed the button back when she got off the bus. |
-| **Open** | A question with no supported answer yet. Keep it in a question or decision note. | Who wrote on the print? |
+| **Confirmed** | A precisely worded statement supported by what you examined, with the right identity and relevant conflicts addressed | Dunn & Sons marked a $485 bill paid in full. |
+| **Probable** | Strong indirect support with the reasoning and an alternative visible | The house on the bill is probably the one Ruth remembers. The customer’s name and both places match. A second house could still fit. |
+| **Family story / Unverified** | An attributed account, unresolved identification or untested lead | Ruth thinks her mother paid a dollar to buy back the house. |
+| **Open** | A question with no supported answer yet. Keep it in a question or decision note. | Is there an agreement showing what Ada paid for the house itself? |
 
 Use these labels to explain what you know and why. A person remembering the taste of a birthday cake may be your best source for that experience. You can give it space without demanding a receipt from the bakery. A statement about a parent in another century needs a different kind of test.
 

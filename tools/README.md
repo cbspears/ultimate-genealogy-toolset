@@ -6,7 +6,7 @@ Use these commands if you want verified file copies, repeatable checks and your 
 
 Choose ordinary local folders you control, away from shared or synced folders. In these commands `..` means one folder above the kit. You can use a quoted absolute path instead. Keep each real project outside this kit and any Git checkout. The programs refuse common checkout locations, symlinks and existing output names. If a system shortcut fails, supply the actual physical folder.
 
-## 1. Rehearse with the bus story
+## 1. Rehearse with the house at Fox Bend
 
 ```sh
 python3 tools/selftest.py
@@ -15,7 +15,7 @@ python3 tools/family.py check ../Practice
 python3 tools/family.py audit ../Practice rehearsal-1
 ```
 
-Open `../Practice/reader.html` in a browser. Compare its three visible people to the four rows in `people.csv`. The hidden row and the word `BLUEBELL_TEST` should be absent even if you view the page source. Follow a claim link. Expand **Read the fictional source** and compare its locator with `originals/interview.txt`. Only the original demo embeds teaching passages. The normal reader command leaves out the source texts and private reasons, even if you rebuild the practice family. The rehearsal has invented text in place of actual images and audio. Those text files are placed by hand and will show up in `review/rehearsal-1.csv` as lacking capture manifests. That is intentional.
+Open `../Practice/reader.html` in a browser. Compare its three visible people to the four rows in `people.csv`. The hidden row and the word `BLUEBELL_TEST` should be absent even if you view the page source. Follow C0012. Expand **Read the fictional source** and compare the bill with Ruth’s explanation at C0011. Both the transcript and the receipt are in `originals/`. Only the original demo embeds teaching passages. The normal reader command leaves out the source texts and private reasons, even if you rebuild the practice family. The rehearsal has invented text in place of actual images and audio. Those text files are placed by hand and will show up in `review/rehearsal-1.csv` as lacking capture manifests. That is intentional.
 
 Try a second edition after inspecting the tables and story.
 

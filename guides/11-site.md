@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Design choices](07-design.md) · [How to build the offline reader](../tools/README.md) · [Privacy](../PRIVACY.md)
 
-Imagine a cousin opens a page at breakfast. She recognizes the bus driver. “That was her Sunday coat. I’ve got another picture of her in it.” How many steps does it take to tell you that? What will you have to look up later to understand which coat she meant?
+Imagine a cousin opens a page at breakfast. She recognizes the house. “That’s the kitchen window. I’ve got one taken from the other side.” How many steps does it take to tell you that? What will you have to look up later to understand which coat she meant?
 
 Design for both ends of that exchange.
 

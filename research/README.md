@@ -19,7 +19,7 @@ Choose by the problem on your desk.
 
 **For research**, pick one statement from a family book and trace it to a page. Check who supplied the information and who else is on that page. [Use the search guide](../guides/05-search.md).
 
-**For building**, show someone [June’s story](../examples/reader.html). Ask what they expected to happen when they chose a name. Try the simplest view that answers that question before investing in a large application.
+**For building**, show someone [Ruth’s story](../examples/reader.html). Ask what they expected to happen when they chose a name. Try the simplest view that answers that question before investing in a large application.
 
 ## Scope of the review
 

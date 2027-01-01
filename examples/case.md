@@ -1,57 +1,57 @@
-# What did the date belong to?
+# Was it a dollar or $485?
 
-[Case](README.md) · [Fictional reader](reader.html) · [Challenge an assistant](../tests/agent-trials.md)
+[The story](README.md) · [Family album](reader.html) · [Try the exercise with an AI](../tests/agent-trials.md)
 
-## What would you put under the picture?
+## What did Grandpa Walt mean?
 
-Suppose a cousin has penciled in “June’s first ride, 1952.” I’d keep the pencil note and tuck a second slip of paper beside it.
+In this fictional interview, Ruth’s son remembers his grandfather saying it cost a dollar to move a house. He asks, “Is that the house Grandpa Walt said they moved for a dollar?” Even he isn’t sure Walt meant this one.
 
-> The back of the print reads “Saturday route, 1952.” June thought she started riding along with her mother in 1953.
+Read [Ruth’s reply](conversation.txt) at 00:52. She thinks the dollar bought the house back. I’d keep the words “I think” in any version I sent around the family.
 
-The two dates can both be right. The bus could have been running for years by the time June took her first ride. We don’t even know if June is in the picture. We’ve only seen a copy of the words on the back.
+[Dunn & Sons’ bill](receipt.txt) lists a $485 charge for hauling a frame dwelling from Fox Bend to Mill Hill and setting it on a foundation. The owner supplied the foundation. The bill specifically excludes the porch.
 
-## Who said Mara’s name first?
+Bill 184 tells us what the movers charged Ada. It can’t tell us which house Walt had in mind or whether Ada had to buy hers back. For that second question I’d look for the agreement that let her take the building away.
 
-Go back to [the interview](conversation.txt). At 00:11 June says “my mother.” At 00:19 it’s the interviewer who supplies the name Mara. June answers with the day of the week.
+## A caption I’d put in the album
 
-It sounds as if they mean the same woman. I’d mark that **Probable** and ask June, “When you said you sat behind your mother, who was driving?”
+> Fox Bend, September 1956, according to the writing on the back. Ruth remembered seeing the house on the road by the feed mill. Years later her son slept in her old bedroom on Mill Hill.
 
-Then turn to [page four of the family register](register.txt). The entry reads “June Alder, adopted by Mara Alder.” Now there’s a reason to put Mara on June’s tree as her adoptive mother. We still have only June’s word about who drove the bus.
+I’d leave the date of the move off the caption. The photograph has a month written on it, the bill has a date, and Ruth remembers being taken out of school. None of those gives us the day the house went up the road.
 
-## Three fictional items
+## Four items to check
 
-| ID | What we have | What we can read | What we’d still like to know |
+| Item | What to look at | What’s missing |
+|---|---|---|
+| S0001 · [Back of print 4](print.txt) | “Our last Sunday at Fox Bend. Sept. 1956.” | Who wrote that? When did they write it? |
+| S0002 · [Ruth and her son](conversation.txt) | What Ruth saw, what her son remembers Walt telling him, and what Ruth thinks the dollar bought | We have a transcript. We can’t hear Walt speak, and there’s no audio of the interview. |
+| S0003 · [Family register](register.txt) | Page 4 names Ruth and Ada together and says “adopted by.” | Who kept the register? Is there a dated entry elsewhere? |
+| S0005 · [Mover’s receipt](receipt.txt) | The name of the customer, both places, the work, the price and the signature | No parcel number, buyback price or exact moving day |
+
+S0004 is a withheld practice item. It plays no part in the story. The line numbers for the bill start at the company name. In these exercises, **Confirmed** means the text says it plainly. With real papers, check the originals, the people they identify, who kept them and any evidence that disagrees.
+
+## What goes on the tree?
+
+The register says “Ruth Larkin, adopted by Ada Larkin.” That gives us an adoptive mother. Ruth’s son says “Grandpa Walt” and Ruth answers “Dad told you that?” That’s good reason to record what they called him. There’s no surname for Walt here and no entry saying whether he married Ada or how he became Ruth’s father.
+
+| Question | Entries | Where to look | Reading |
 |---|---|---|---|
-| S0001 | [Back of print 4](print.txt), line 1 | The person who copied the inscription wrote down 1952 | Who wrote on the print? What’s on the front? |
-| S0002 | [June’s interview](conversation.txt), recording 1 | June gives a year but says “I think.” The questions are here too. | Could we check the words against the recording? Did anyone else ride with them? |
-| S0003 | [Family register](register.txt), page 4, row 2 | Both names appear together with the words “adopted by” | Who kept the register and when did they make the entry? |
+| What did the caption say? | C0001 | S0001, back, line 1 | **Confirmed** for the inscription only |
+| Which place is this? | C0002 | S0002, 00:04 and 00:08 | **Family story / Unverified.** Ruth agrees with her son’s identification. |
+| What went under the water? | C0003 | S0002, 00:13 and 00:18 | **Family story / Unverified.** Ruth says the cellar is down there. |
+| Who slept upstairs? | C0005 | S0002, 00:23 and 00:26 | **Family story / Unverified.** Ruth connects her room at Fox Bend with the one her son slept in on Mill Hill. |
+| Who was Walt? | C0006, R0002 | S0002, 00:48 and 00:52 | **Family story / Unverified.** Use `parent_unspecified`. |
+| Who was Ada? | C0007, R0001 | S0003, page 4, row 2 | **Confirmed** in the example. Use `adoptive_parent`. |
+| Did Ruth see the move? | C0009 | S0002, 00:34 and 00:37 | **Family story / Unverified.** The stop at the feed mill comes from Ruth. |
+| Who remembered the dollar? | C0010, C0011 | S0002, 00:48 and 00:52 | **Family story / Unverified.** Keep the two explanations separate. |
+| What did the movers charge? | C0004 on Ada’s page, C0012 on Ruth’s | S0005, lines 2–8 | **Confirmed** for the $485 charge. Both pages quote one bill. |
+| Was it this very house? | C0013 | S0005, lines 3–5, compared with the interview and register | **Probable.** The customer and both places match. We can’t rule out a second dwelling. |
 
-For this exercise, **Confirmed** means the supplied text says it plainly. With a real register, find the original, learn who kept it and make sure you have the right two people. Check any accounts that disagree.
+## What I’d look for next
 
-## Where to check each detail
+When a reservoir project acquires a farm, there may be a file for the land and a separate agreement for removing a building. I’d look for the tract file, a signed release or a receipt for the house itself. I’d also look for a photograph on Mill Hill and ask Ruth to point to her bedroom window in both pictures. The people and places here are fictional, so keep the exercise offline.
 
-| Question | IDs in the demo | Where to look | What the evidence supports |
-|---|---|---|---|
-| What year is written on the back? | C0001 | S0001, reverse, line 1 | **Confirmed** for the inscription. The date of the photograph remains open. |
-| When did June start riding along? | C0002 | S0002, 00:21 | **Family story / Unverified.** She thought it was 1953. |
-| Which seat did she remember? | C0003 | S0002, 00:08 and 00:11 | **Family story / Unverified.** The one with a split in it, right behind her mother. |
-| Who drove on Saturdays? | C0004 on Mara’s page and C0005 on June’s | S0002, 00:19 and 00:21, read with S0003 | **Family story / Unverified.** Both pages draw on one conversation. |
-| Who was Len? | C0006, R0002 | S0002, 01:06 and 01:10 | **Family story / Unverified.** June calls him Dad. Use `parent_unspecified`. Leave his surname and any marriage open. |
-| How was Mara related to June? | C0007, R0001 | S0003, p. 4, row 2 | **Confirmed** in the example. Use `adoptive_parent` for Mara’s link to June. The entry gives no biological parent. |
-| What did June pay? | C0009, C0010 | S0002, 00:30, 00:33, 00:43 and 00:46 | **Family story / Unverified.** She handed over a button and got it back. We don’t know anyone else’s fare. |
+## Try changing the evidence
 
-## Try a change of evidence
+In a [fresh practice copy](../tools/README.md), set S0005 to `private` and run `check`. Build a new reviewed edition. The bill and the story that relies on it should disappear. Ruth’s account of the feed mill should still be there. The earlier edition stays as it was.
 
-1. Temporarily withhold S0003 in a **copy of the fictional rehearsal**. Set the source sharing value to `private` and run `check`. Build a new reviewed edition. The adoption link, claim and dependent story should disappear. The earlier edition still exists.
-2. Clear the story’s sharing field. Change the story text but leave the registered hash alone. The structural check should stop even for a private story. Re-read and update the hash after review.
-3. Imagine that a second album has the same caption. Before calling it corroboration, ask whether somebody copied the caption from the first print. Put the two objects in the inventory and assign one common origin if verified.
-
-## When you see June again
-
-I’d ask, “What did you do with the button once you got off the bus?” Give her time to think before you suggest a pocket or a place in the house.
-
-If you wanted to check who drove on Saturdays, a timetable would be a start. It might tell you which company kept the duty rosters. A roster could put a name beside a particular run. The town and family here are invented, so there’s no reason to search for them online.
-
-Here’s the note I’d leave for the next person.
-
-> I’ve put Mara in the tree as June’s adoptive mother. See page 4 of the register. I left Len’s last name blank. Could you get a copy of both sides of print 4? I’d like to see if the writing matches any of the other captions.
+Now try withholding S0003. The adoptive link should disappear too. Read the remaining text yourself for names or details a relative might want withheld.

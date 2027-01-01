@@ -230,11 +230,12 @@ class Kit(unittest.TestCase):
             self.assertLessEqual(last, int(start))
             self.assertLess(int(start), float(end))
             last = float(end)
-        story = text("examples/README.md").split("## A note on the back", 1)[0]
-        quotations = re.findall("“([^”]+)”", story)
-        self.assertGreaterEqual(len(quotations), 5)
-        for excerpt in quotations:
-            self.assertIn(excerpt.rstrip(","), transcript)
+        story = text("examples/README.md").split("## What the movers charged", 1)[0]
+        inscription, *dialogue = re.findall("“([^”]+)”", story)
+        self.assertEqual(inscription, text("examples/print.txt").splitlines()[1])
+        self.assertEqual(dialogue, [line.split(": ", 1)[1] for _, line in lines[2:]])
+        self.assertIn("> Porch excluded.", text("examples/README.md"))
+        self.assertIn("Porch excluded.", text("examples/receipt.txt").splitlines())
 
     def test_practice_reader_is_reproducible(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -258,6 +259,7 @@ class Kit(unittest.TestCase):
                 ("interview", "conversation"),
                 ("print", "print"),
                 ("register", "register"),
+                ("receipt", "receipt"),
             ):
                 self.assertEqual(
                     (demo / f"originals/{source}.txt").read_text(encoding="utf-8"),

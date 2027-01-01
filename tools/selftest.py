@@ -236,31 +236,32 @@ class Test(unittest.TestCase):
         args = (
             "claim",
             self.work,
-            "bus-1",
+            "bend-1",
             "--owner",
             "ear",
             "--question",
-            "Which year?",
+            "What did the dollar pay for?",
             "--scope",
             "One clip",
         )
         self.f(*args)
-        brief = self.work / "work/bus-1/BRIEF.md"
+        brief = self.work / "work/bend-1/BRIEF.md"
         data = brief.read_bytes()
         self.f(*args, fail=True)
         self.assertEqual(brief.read_bytes(), data)
 
     def test_practice_only_citations_and_parent_directions(self):
         page = (self.work / "reader.html").read_text(encoding="utf-8")
-        self.assertIn("<mark>Oh, it was the same red button every week.", page)
-        self.assertIn("Adoptive parent of June Alder", page)
-        self.assertIn("Adopted by Mara Alder", page)
-        self.assertIn("Parent of June Alder · type unspecified", page)
-        self.assertNotIn("Len Alder", page)
+        self.assertIn("<mark>Dad told you that? I think the dollar", page)
+        self.assertIn("<mark>Moving and setting                 $485.00</mark>", page)
+        self.assertIn("Adoptive parent of Ruth Larkin", page)
+        self.assertIn("Adopted by Ada Larkin", page)
+        self.assertIn("Parent of Ruth Larkin · type unspecified", page)
+        self.assertNotIn("Walt Larkin", page)
         self.assertNotIn("BLUEBELL_TEST", page)
         html = self.edition()
         self.assertNotIn("Read the fictional source", html)
-        self.assertNotIn("I called him Len half the time myself", html)
+        self.assertNotIn("See that little window over the kitchen?", html)
         self.assertNotIn("on the same line as both names", html)
 
     def test_rendered_fields(self):
@@ -273,20 +274,20 @@ class Test(unittest.TestCase):
             "BLUEBELL_TEST",
             "originals/",
             "Practice alias",
-            "Len Alder",
-            "When did Mara drive?",
+            "Walt Larkin",
+            "Mom, is this Grandma Ada’s place down at Fox Bend?",
         ):
             self.assertNotIn(absent, html)
         for present in (
-            "June Alder",
-            "Mara Alder",
-            "Len",
+            "Ruth Larkin",
+            "Ada Larkin",
+            "Walt",
             "Adoptive parent",
             "type unspecified",
-            "1952",
-            "1953",
-            "00:11",
-            "What June paid",
+            "1956",
+            "$485",
+            "00:18",
+            "The bedroom over the kitchen",
             "C0007",
         ):
             self.assertIn(present, html)
@@ -298,23 +299,45 @@ class Test(unittest.TestCase):
         for s in (
             "S0002",
             "C0002",
-            "1953",
-            "What June paid",
+            "feed mill",
+            "The bedroom over the kitchen",
             "type unspecified",
         ):
             self.assertNotIn(s, html)
         self.assertIn("C0001", html)
         self.change("people", lambda a: a[2].__setitem__(3, "private"))
         html = self.edition("copy.html")
-        self.assertNotIn("Mara Alder", html)
+        self.assertNotIn("Ada Larkin", html)
         self.assertNotIn("Adoptive parent", html)
-        # A reviewed free-text claim may still name Mara. Human review is indispensable.
+        # A reviewed free-text claim may still name Ada. Human review is indispensable.
+
+    def test_restrict_movers_receipt(self):
+        self.change("sources", lambda a: a[5].__setitem__(10, "private"))
+        html = self.edition()
+        for hidden in (
+            "S0005",
+            "C0004",
+            "C0012",
+            "C0013",
+            "$485",
+            "Dunn &amp; Sons",
+            "The bedroom over the kitchen",
+        ):
+            self.assertNotIn(hidden, html)
+        for visible in (
+            "C0010",
+            "C0011",
+            "feed mill",
+            "a dollar",
+            "Adopted by Ada Larkin",
+        ):
+            self.assertIn(visible, html)
 
     def test_cross_person_words_remain_for_human_review(self):
         self.change("people", lambda a: a[2].__setitem__(3, "private"))
         html = self.edition()
         self.assertNotIn('id="P0002"', html)
-        self.assertIn("Mara", html)
+        self.assertIn("Ada", html)
 
     def test_html_escaping_and_tamper(self):
         self.change(
