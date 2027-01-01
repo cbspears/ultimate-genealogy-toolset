@@ -22,13 +22,13 @@ Sometimes you spend half the visit trying to identify the man in a uniform, only
 |---|---|---|
 | A school photograph | “How did you get to school on a wet day?” | A route, a sibling, a job before school |
 | A house | “Which door did you use?” | Who lived upstairs, who came in without knocking |
-| A gathering | “Who would I have heard first?” | A voice, a nickname, a language people changed into |
-| A person in work clothes | “What went into their pockets in the morning?” | Tools, money, food, a trade |
+| A gathering | “Who did you hear coming before you saw them?” | A voice, a nickname, a language people changed into |
+| A person in work clothes | “What did he keep in those pockets?” | Tools, money, food, a trade |
 | A recipe | “Can you show me what ‘enough’ looks like?” | Gestures, who taught whom, how the recipe changed |
 | An empty chair | “Would you like to tell me about that day?” | Whether to listen or simply turn the page |
 | A letter | “How did you know who wrote it before you opened it?” | Handwriting, envelope, usual return route |
-| An autobiography | “Which part do you remember hearing them tell?” | An omission, a second version, a particular audience |
-| A move | “What did you take that you didn’t have to?” | An object that traveled, a place name, who stayed behind |
+| An autobiography | “Which of these stories did you hear them tell?” | An omission, a second version, a particular audience |
+| A move | “Was there anything you went back for?” | An object that traveled, a place name, who stayed behind |
 | A familiar saying | “How would they have said that?” | Exact words and pronunciation. Ask for the meaning too. |
 
 Start with an open question. Save your theory until they’ve had a chance to give their own account. If a story matters to two people, consider hearing them separately first. Later, with permission, let them compare versions. Note whether each person was there, heard it from the same storyteller or learned it from the album. Two tellers can carry one memory.

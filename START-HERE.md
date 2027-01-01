@@ -88,10 +88,20 @@ Can a new reader locate the original sentence in a minute? Can they distinguish 
 
 Use this only when I ask for a rehearsal. Keep it out of my family’s records.
 
-> Print 4, back, unknown hand. “Saturday route, 1952.”
->
-> Transcript of June, recording 1, 00:11. “The seat behind my mother always felt like mine.”
->
-> Same transcript, 00:21. “Mara drove the Saturday bus through Bell Orchard. I think I first rode along in 1953.”
+I’m trying to put a caption under an old family photograph. All I have is a copy of the writing on the back of print 4 and part of an interview with June Alder. I don’t know who wrote it.
 
-Write the caption. What exactly does 1952 date? Which words would you check against the audio before publishing? What would you ask June? You have three pieces of text, no actual photograph or audio, and no evidence of what kind of parent Mara was. Leave room for the next person to answer.
+> Saturday route, 1952.
+
+**Recording 1, from the transcript**
+
+> 00:08 Interviewer: Where did you sit on the bus?
+>
+> 00:11 June: Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it.
+>
+> 00:19 Interviewer: When did Mara drive?
+>
+> 00:21 June: Saturdays. She drove out through Bell Orchard on Saturdays. I think it was 1953 when I started going with her.
+
+I’d penciled in “June’s first ride, 1952.” Would you leave it? Write me two lines for the album, tell me what’s still uncertain and give me one question to ask June.
+
+Work only from these words. You haven’t seen the photograph or heard the recording. Tell me who first mentions Mara and how much we can say about her relationship to June.

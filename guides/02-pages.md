@@ -17,7 +17,7 @@ You can leave a visit with a hundred pages of someone’s life on your phone. A 
 
 ## Choose the frames
 
-After unzipping this guide, open **field/page-catcher.html**. Try the fictional notebook first. Choose **Show practice moments**, inspect each of the four times and use **Keep this page**. Label the blank reverse. **Save pages** creates a ZIP on your own device. Open it before closing the tool.
+After unzipping this guide, open **field/page-catcher.html**. Try the fictional recipe book first. Choose **Show practice moments**, inspect all four views and use **Keep this page** for each. Label the blank reverse. Check that you’ve kept both Edie’s baking time and the cook’s note about how long the cake takes in this particular oven. **Save pages** creates a ZIP on your own device. Open it before closing the tool.
 
 For your own video choose **Open a video**. Give the clip a unique short code, for example `book-02b`. Scan for still moments or scrub the film yourself. Use the small time steps to move past a blurred turn. The scanner compares samples half a second apart. It proposes pauses, never a certified list of pages. Turn off the small-change option if the camera moved. Two identical blank leaves may produce one suggestion.
 

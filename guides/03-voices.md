@@ -43,9 +43,9 @@ For each chapter, record the source ID, start and end on that file, speakers, wh
 
 | Weak label | A label somebody might open |
 |---|---|
-| Recording 1, part 2 | The seat behind the driver |
-| Childhood | Which Saturday was June’s first ride? |
-| Relationships | Why everyone called him Len |
+| Recording 1, part 2 | The split in June’s seat |
+| Childhood | “Where’d you get all those buttons?” |
+| Relationships | What June called her dad |
 
 These are exercises from [June’s fictional case](../examples/README.md). No audio of those people exists.
 

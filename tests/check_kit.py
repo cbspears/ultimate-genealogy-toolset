@@ -210,6 +210,32 @@ class Kit(unittest.TestCase):
                 elif dst.fragment:
                     self.assertIn(dst.fragment, info.ids, name)
 
+    def test_practice_voices(self):
+        # Preserve who said what, including the questions and their original times.
+        transcript = text("examples/conversation.txt")
+        lines = re.findall(r"^(\d+:\d{2}) (.+)$", transcript, re.M)
+        self.assertTrue(lines)
+        brief = text("START-HERE.md").split("## Practice case", 1)[1]
+        self.assertEqual(re.findall(r"^> (\d+:\d{2}) (.+)$", brief, re.M), lines[:4])
+        cues = re.findall(
+            r'\{a:(\d+),b:([\d.]+),body:"([^"]+)"\}',
+            text("field/listening-room.html"),
+        )
+        self.assertEqual(
+            [(f"{int(a) // 60:02d}:{int(a) % 60:02d}", line) for a, _, line in cues],
+            lines,
+        )
+        last = 0.0
+        for start, end, _ in cues:
+            self.assertLessEqual(last, int(start))
+            self.assertLess(int(start), float(end))
+            last = float(end)
+        story = text("examples/README.md").split("## A note on the back", 1)[0]
+        quotations = re.findall("“([^”]+)”", story)
+        self.assertGreaterEqual(len(quotations), 5)
+        for excerpt in quotations:
+            self.assertIn(excerpt.rstrip(","), transcript)
+
     def test_practice_reader_is_reproducible(self):
         with tempfile.TemporaryDirectory() as folder:
             demo = Path(folder).resolve() / "demo"

@@ -252,7 +252,7 @@ class Test(unittest.TestCase):
 
     def test_practice_only_citations_and_parent_directions(self):
         page = (self.work / "reader.html").read_text(encoding="utf-8")
-        self.assertIn("<mark>It was the same red button every week.", page)
+        self.assertIn("<mark>Oh, it was the same red button every week.", page)
         self.assertIn("Adoptive parent of June Alder", page)
         self.assertIn("Adopted by Mara Alder", page)
         self.assertIn("Parent of June Alder · type unspecified", page)
@@ -260,8 +260,8 @@ class Test(unittest.TestCase):
         self.assertNotIn("BLUEBELL_TEST", page)
         html = self.edition()
         self.assertNotIn("Read the fictional source", html)
-        self.assertNotIn("We all called him that", html)
-        self.assertNotIn("Explicitly stated in the example register", html)
+        self.assertNotIn("I called him Len half the time myself", html)
+        self.assertNotIn("on the same line as both names", html)
 
     def test_rendered_fields(self):
         html = self.edition()
@@ -274,7 +274,7 @@ class Test(unittest.TestCase):
             "originals/",
             "Practice alias",
             "Len Alder",
-            "The seat behind my mother always felt",
+            "When did Mara drive?",
         ):
             self.assertNotIn(absent, html)
         for present in (
@@ -286,7 +286,7 @@ class Test(unittest.TestCase):
             "1952",
             "1953",
             "00:11",
-            "The fare was a button",
+            "What June paid",
             "C0007",
         ):
             self.assertIn(present, html)
@@ -299,7 +299,7 @@ class Test(unittest.TestCase):
             "S0002",
             "C0002",
             "1953",
-            "The fare was a button",
+            "What June paid",
             "type unspecified",
         ):
             self.assertNotIn(s, html)

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Quz/BlfPo9MF05cbSPHh8txT6S++0BBfExNaoM/wlOo='; style-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XUQetLX8Xo7+hZc+Q+i242r8tQEC21IlAx3I7b4+8Tg='; style-src 'unsafe-inline'; media-src blob:; base-uri 'none'; form-action 'none'">
 <title>Listening room · Family history</title>
 <style>*{box-sizing:border-box} :root{color-scheme:light;--ink:#123d36;--quiet:#395e56;--orange:#93441d;--rule:#b9c5b6;--paper:#fffdf6;--base:#f7f4ea;--green:#e2ecdd;font:16px/1.5 system-ui,sans-serif;background:var(--base);color:var(--ink)}
 body,h1,h2,p{margin:0}html{scroll-padding-top:85px}[hidden]{display:none!important}
@@ -220,7 +220,7 @@ function draw(){
  visible=[];
  const word=$("search").value.toLowerCase().trim();
  const found=cues.filter(c=>c.body.toLowerCase().includes(word));
- const display=()=>{if(cues.length)$("status").textContent=visible.length+" of "+found.length+" matching cues shown. "+(omitted?omitted+" unreadable blocks skipped. ":"")+"Select a sentence to listen. Use copies it into the form.";};
+ const display=()=>{if(cues.length)$("status").textContent=visible.length+" of "+found.length+" matching cues shown. "+(omitted?omitted+" unreadable blocks skipped. ":"")+(practice?"Choose Use to copy a line into your notes. This example has no audio.":"Select a sentence to listen. Use copies it into the form.");};
  let more;
  function batch(){
    if(more)more.remove();
@@ -300,12 +300,17 @@ $("sample").onclick=()=>{
  if(!clean())return;
  resetAll();practice=true;$("code").value="Practice only";
  cues=[
- {a:11,b:16,body:"I held the photograph. The seat behind my mother always felt like mine."},
- {a:21,b:29,body:"Mara drove the Saturday bus through Bell Orchard. I think I first rode along in 1953."},
- {a:33,b:39,body:"She used to put out her hand for the fare. I’d give her a button."},
- {a:46,b:51,body:"It was the same red button every week. She always gave it back."},
- {a:70,b:74,body:"Dad went by Len. We all called him that."}];
- draw();msg("Fictional transcript only. Use a cue to start a note. Choose New session before working with real audio.");
+ {a:8,b:10.7,body:"Interviewer: Where did you sit on the bus?"},
+ {a:11,b:18.9,body:"June: Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it."},
+ {a:19,b:20.9,body:"Interviewer: When did Mara drive?"},
+ {a:21,b:29.8,body:"June: Saturdays. She drove out through Bell Orchard on Saturdays. I think it was 1953 when I started going with her."},
+ {a:30,b:32,body:"Interviewer: Did you have to pay?"},
+ {a:33,b:42,body:"June: Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it."},
+ {a:43,b:45.7,body:"Interviewer: Where’d you get all those buttons?"},
+ {a:46,b:54.2,body:"June: Oh, it was the same red button every week. She’d give it back to me when I got off."},
+ {a:66,b:69.4,body:"Interviewer: And your dad, what should I put down for him?"},
+ {a:70,b:75.5,body:"June: Dad went by Len. I called him Len half the time myself."}];
+ draw();msg("June remembers riding the Saturday bus. These fictional excerpts have no audio. Choose Use to keep a passage, or New session for a real recording.");
 };
 $("save").onclick=()=>{
  if(drafting)return msg("Keep the current passage or clear it before saving.",true);

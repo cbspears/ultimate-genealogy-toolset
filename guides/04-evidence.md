@@ -2,15 +2,15 @@
 
 [Home](../README.md) · [Worked case](../examples/case.md) · [Next, find the right book](05-search.md)
 
-On the reverse of a print, someone has written “Saturday route, 1952.” You can faithfully copy the year and still be wrong about when the shutter clicked. Who wrote it? When? What were they dating? Keep all three questions.
+Imagine you’re making a copy of the family album for a cousin. On the back of a print you find “Saturday route, 1952.” June thinks she first went along in 1953. Before you reach for the eraser, did anybody say the picture was taken on June’s first ride?
 
 ## A simple working vocabulary
 
 | Label | Use it for | Example from the fictional case |
 |---|---|---|
-| **Confirmed** | A precisely worded statement supported by what you examined, with the right identity and relevant conflicts addressed | The supplied reading of the reverse includes “1952.” |
-| **Probable** | Strong indirect support with the reasoning and an alternative visible | Two statements by the same speaker suggest the driver was her mother. A direct record would help. |
-| **Family story / Unverified** | An attributed account, unresolved identification or untested lead | June remembers using a red button for the fare. |
+| **Confirmed** | A precisely worded statement supported by what you examined, with the right identity and relevant conflicts addressed | The person who copied the inscription wrote down “1952.” |
+| **Probable** | Strong indirect support with the reasoning and an alternative visible | June says she sat behind her mother. The interviewer asks about Mara. June’s answer suggests they mean the same person. Check the register. |
+| **Family story / Unverified** | An attributed account, unresolved identification or untested lead | June said her mother handed the button back when she got off the bus. |
 | **Open** | A question with no supported answer yet. Keep it in a question or decision note. | Who wrote on the print? |
 
 Use these labels to explain what you know and why. A person remembering the taste of a birthday cake may be your best source for that experience. You can give it space without demanding a receipt from the bakery. A statement about a parent in another century needs a different kind of test.

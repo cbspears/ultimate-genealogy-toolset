@@ -16,9 +16,17 @@ These tools have no microphone access, upload step, account or AI connection. Th
 
 **Album log.** Enter an album label and the limits on use. Keep the terms the speaker used. Label a summary as a summary. Use **Add a correction** for a second version. A recording cue needs its file label. Save the log and reopen it. Use session ID plus note ID when citing a note. Later exports of the same sitting can contain earlier entries.
 
-**Page Catcher.** Choose the practice notebook for four imaginary sides or open a trusted local video. You can pick by hand even when the scanner misses a page. The scan samples at half-second intervals and looks for about a second or more of stability. A hand in the frame or a shot of the same page twice can add extra suggestions. The scan is available up to 15 minutes per clip. Save before closing. The ZIP preserves the selected views. Page Catcher cannot reopen it as a project. Every new save contains all currently selected frames, sorted by time. Record the export timestamp as well as the batch and frame codes. Frame numbers can change when you add an earlier view. [Full walkthrough](../guides/02-pages.md)
+Try these two lines from a fictional visit. Save the first one as a note, then choose **Add a correction** for the second.
 
-**Listening room.** Choose the invented transcript for practice. It has no actual recording. For a real session choose **New session**, open audio, give it a code and optionally load a matching SRT or WebVTT file. Check skipped blocks and overlaps against the original. Use one code per recording. Click **Keep passage**, then **Save notes**. Reopen notes first, then their audio. A duration match alone cannot identify a file. A JSON contains your typed text and any words copied into your notes. It does not include all cues or media. Cite session, version, entry and original clock. [Recording guide](../guides/03-voices.md)
+> “I think that’s Dot on the end. Let me see the back.”
+>
+> “No, that’s Vi. Dot took it. Look, she’s cut our feet off again.”
+
+I’d ask, “Do you remember Dot taking this one, or is that how you can tell it was hers?” Keep both versions, even if the family agrees it’s Vi.
+
+**Page Catcher.** Try the fictional recipe book or open a trusted local video. In the practice book, see if you can find the cook’s correction to Edie’s baking time. You can pick by hand even when the scanner misses a page. The scan samples at half-second intervals and looks for about a second or more of stability. A hand in the frame or a shot of the same page twice can add extra suggestions. The scan is available up to 15 minutes per clip. Save before closing. The ZIP preserves the selected views. Page Catcher cannot reopen it as a project. Every new save contains all currently selected frames, sorted by time. Record the export timestamp as well as the batch and frame codes. Frame numbers can change when you add an earlier view. [Full walkthrough](../guides/02-pages.md)
+
+**Listening room.** Choose **Try a transcript** and type **button** in the search box. Read the interviewer’s question and June’s answer. The practice conversation is fictional and has no audio. For a real session choose **New session**, open audio, give it a code and optionally load a matching SRT or WebVTT file. Check skipped blocks and overlaps against the original. Use one code per recording. Click **Keep passage**, then **Save notes**. Reopen notes first, then their audio. A duration match alone cannot identify a file. A JSON contains your typed text and any words copied into your notes. It does not include all cues or media. Cite session, version, entry and original clock. [Recording guide](../guides/03-voices.md)
 
 ## If something goes wrong
 

@@ -4,19 +4,31 @@
 
 Imagine your reader opens a link in the middle of the book. They have never heard of the person in the first sentence. They don’t know which grandmother you mean, which country you’re in, or whether this happened yesterday or a hundred years ago. Give them a way in.
 
-## Start with the detail you would repeat at supper
+## Leave in the question about the buttons
 
-Suppose you wrote down only “Mara Alder, bus driver.” Now read a little further into the [invented interview](../examples/conversation.txt). A child paid her fare with a button. It was the same one every week.
+Suppose your notes say “Mara Alder, bus driver.” You could spend the afternoon looking up the bus company. First, take another minute with [her daughter June’s fictional interview](../examples/conversation.txt).
 
-Try three lengths.
+Here are three ways I’d use it.
 
-**Caption.** June remembered paying her mother a red button to ride the Saturday bus through Bell Orchard. Every week her mother gave it back.
+**Under the photograph in an album**
 
-**Opening paragraph.** When June Alder rode the Saturday bus through Bell Orchard, her mother, Mara, was at the wheel. June remembered the seat just behind her as her own. She remembered the fare, too. “She used to put out her hand for the fare. I’d give her a button.”
+> The back of the print reads “Saturday route, 1952.” June thought she started riding along with her mother in 1953.
 
-**A full page.** Start with that scene. Let June finish her sentence about the button. Give the reader the photograph’s caption, the year she remembered for her first ride, and a chance to notice that the two dates could both be right. Offer the full authorized transcript and ask who wrote on the reverse. [See the finished version](../examples/reader.html).
+**In a note to a cousin**
 
-It would be easy to add “June could always afford the trip.” That line would be the narrator’s joke. The family didn’t say it. An editor should catch the difference. The words inside quotation marks belong to the teaching transcript. In real work, listen to the recording or cite the transcript as the text you actually read.
+> Do you remember hearing about the bus Mara drove on Saturdays? I just read June’s interview. She used to sit right behind Mara and pick the stuffing out of a split in the seat.
+
+**On June’s page**
+
+> “Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it.”
+>
+> “Where’d you get all those buttons?”
+>
+> “Oh, it was the same red button every week. She’d give it back to me when I got off.”
+
+I’d keep the interviewer’s question. For a few seconds I was picturing June going through a whole jar of buttons, too.
+
+[Read the full story](../examples/README.md) and try cutting that question. Read the exchange aloud both ways. If you quote somebody, check the exact words and who said them. The note to the cousin is a sample of how you might retell the story in your own words.
 
 ## A good paragraph has somewhere to stand
 
@@ -24,7 +36,7 @@ It would be easy to add “June could always afford the trip.” That line would
 - **Set the time and place.** Use as much precision as the material supports. “Around the time the mill closed” can be a dated family recollection. Don’t turn a child’s guess into a calendar day.
 - **Give one action some room.** Quote a distinctive line, describe a tool somebody made or follow the sequence of the work. A list of life dates can sit below it.
 - **Let the reader inspect the evidence.** Link to the sentence, handwritten entry or original time. Let them zoom out to the whole letter. State whether they are seeing an original, copy, transcription, translation or edited excerpt.
-- **End with a real question.** “Did she keep the button in her coat?” invites an answer if the person knows. “What happened to the button at the end of the ride?” leaves more room for a surprise.
+- **End with a real question.** Try “What did you do with the button after you got off?” Give June a chance to answer before asking if she kept it in a coat pocket.
 
 ## How to add context fairly
 

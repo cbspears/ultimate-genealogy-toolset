@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-bMo5PZly6OUD72mNjd3ZQ2VcRl7iwTuAAiQIFLRQqiA='; style-src 'unsafe-inline'; img-src blob: data:; media-src blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-FhP5vUXQEn7jPrjYDHbasJdTYYH24rksaHYHOE4/j6E='; style-src 'unsafe-inline'; img-src blob: data:; media-src blob:; base-uri 'none'; form-action 'none'">
 <title>Page Catcher · Family history</title>
 <style>*{box-sizing:border-box} :root{color-scheme:light;--ink:#123d36;--quiet:#395e56;--orange:#93441d;--rule:#b9c5b6;--paper:#fffdf6;--base:#f7f4ea;--green:#e2ecdd;font:16px/1.5 system-ui,sans-serif;background:var(--base);color:var(--ink)}
 body,h1,h2,p{margin:0}html{scroll-padding-top:85px}[hidden]{display:none!important}
@@ -119,7 +119,12 @@ function stamp() {
 }
 function practiceFrame() {
   const c = demo.getContext("2d"), i = Math.min(3, Math.floor(shownTime() / 3));
-  const pages = [["Cover", "My Saturday notebook", "An invented exercise"],["Leaf 1 · front","The first thing you noticed","was the sound of the door."],["Leaf 1 · reverse","",""],["Leaf 2 · front","Two steps up, and there","was the driver’s seat."]];
+  const pages = [
+    ["Cover","Cakes & pies",""],
+    ["Leaf 1 · front","Edie’s apple cake","2 big apples or 3 small"],
+    ["Leaf 1 · reverse","",""],
+    ["Leaf 2 · front","Edie says an hour.","In my oven, 45 min."]
+  ];
   c.fillStyle="#274c43"; c.fillRect(0,0,1080,840);
   c.save(); c.translate(540,420); c.rotate([-.025,.02,-.035,.018][i]); c.translate(-540,-420);
   c.fillStyle="#0b2f29"; c.fillRect(84,76,930,723);

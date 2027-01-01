@@ -28,13 +28,12 @@ from archive_audit import audit  # noqa: E402
 def demo(name):
     """Entirely fictional. A private household and withheld detail exercise the filters."""
     story = (
-        "When June Alder rode the Saturday bus through Bell Orchard, her mother, Mara, "
-        "was at the wheel. June remembered the seat just behind her as her own. She remembered the fare, too.\n\n"
-        "“She used to put out her hand for the fare. I’d give her a button.”\n\n"
-        "“It was the same red button every week. She always gave it back.”\n\n"
-        "On the back of a photograph someone wrote “Saturday route, 1952.” June thought her first "
-        "ride was in 1953. The picture could be a year older than her first trip. Whose handwriting "
-        "is on the back?\n"
+        "On Saturdays Mara Alder drove the bus out through Bell Orchard. Her daughter June thought it was 1953 when she first rode along.\n\n"
+        "“Right behind my mother,” June said when the interviewer asked where she sat. “There was a split in that seat. I used to sit there and pick the stuffing out of it.”\n\n"
+        "“Did you have to pay?”\n\n"
+        "“Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it.”\n\n"
+        "“Where’d you get all those buttons?”\n\n"
+        "“Oh, it was the same red button every week. She’d give it back to me when I got off.”\n"
     )
     body_hash = hashlib.sha256(story.encode("utf-8")).hexdigest()
     people = [
@@ -50,16 +49,25 @@ def demo(name):
         ("P0004", "Iris Elm", "", "private", "Fictional withheld person."),
     ]
     contents = {
-        "print.txt": "Demonstration only. Transcription of the invented print.\nReverse, line 1: Saturday route, 1952.\n",
+        "print.txt": "Album, print 4 | Fictional transcription of the back. Hand unknown.\nReverse, line 1: Saturday route, 1952.\n",
         "interview.txt": (
-            "Fictional transcript of June Alder. No real audio exists.\n"
-            "00:11 I held the photograph. The seat behind my mother always felt like mine.\n"
-            "00:21 Mara drove the Saturday bus through Bell Orchard. I think I first rode along in 1953.\n"
-            "00:33 She used to put out her hand for the fare. I’d give her a button.\n"
-            "00:46 It was the same red button every week. She always gave it back.\n"
-            "01:10 Dad went by Len. We all called him that.\n"
+            "The Saturday route | Excerpts from an interview with June Alder\n"
+            "Fictional practice transcript. The times are invented. There is no audio.\n\n"
+            "00:08 Interviewer: Where did you sit on the bus?\n"
+            "00:11 June: Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it.\n\n"
+            "00:19 Interviewer: When did Mara drive?\n"
+            "00:21 June: Saturdays. She drove out through Bell Orchard on Saturdays. I think it was 1953 when I started going with her.\n\n"
+            "00:30 Interviewer: Did you have to pay?\n"
+            "00:33 June: Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it.\n\n"
+            "00:43 Interviewer: Where’d you get all those buttons?\n"
+            "00:46 June: Oh, it was the same red button every week. She’d give it back to me when I got off.\n\n"
+            "01:06 Interviewer: And your dad, what should I put down for him?\n"
+            "01:10 June: Dad went by Len. I called him Len half the time myself.\n"
         ),
-        "register.txt": "Fictional family register. Page 4, row 2. June Alder was adopted by Mara Alder.\n",
+        "register.txt": (
+            "Family register, page 4, row 2 | Fictional transcription. Hand unknown.\n"
+            "June Alder, adopted by Mara Alder.\n"
+        ),
         "private.txt": "Withheld practice text. BLUEBELL_TEST_ORIGINAL.\n",
     }
     sources = [
@@ -124,7 +132,7 @@ def demo(name):
         (
             "C0001",
             "P0001",
-            "The family print carries the year 1952.",
+            "The note on the back of print 4 reads “Saturday route, 1952.”",
             "1952",
             "",
             "S0001",
@@ -132,111 +140,111 @@ def demo(name):
             "Saturday route, 1952.",
             "Confirmed",
             "family",
-            "Year in the caption. Date the picture was taken remains open.",
+            "We have the words from the back. We haven’t seen the front or learned who wrote on it.",
         ),
         (
             "C0002",
             "P0001",
-            "June thought she first rode the route in 1953.",
+            "June put her first ride in 1953, as best she could remember.",
             "1953",
             "Bell Orchard",
             "S0002",
             "00:21",
-            "I think I first rode along in 1953.",
+            "I think it was 1953 when I started going with her.",
             "Family story / Unverified",
             "family",
-            "A recollection. Could refer to a later trip.",
+            "“I think” leaves the year open. June was trying to date her first ride. Nobody asked her to date the photograph.",
         ),
         (
             "C0003",
             "P0001",
-            "June remembered the seat just behind her mother as her own.",
+            "June sat behind her mother and picked at the stuffing through a split in the seat.",
             "",
             "Bell Orchard",
             "S0002",
-            "00:11–00:21",
-            "The seat behind my mother always felt like mine.",
+            "00:11",
+            "Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it.",
             "Family story / Unverified",
             "family",
-            "A first-person account, tied to the photograph.",
+            "June describes where she sat. Nobody says she was in the photograph.",
         ),
         (
             "C0004",
             "P0002",
-            "June recalled Mara driving the Saturday bus.",
+            "June remembered Mara driving out through Bell Orchard on Saturdays.",
             "",
             "Bell Orchard",
             "S0002",
-            "00:21",
-            "Mara drove the Saturday bus through Bell Orchard.",
+            "00:19 and 00:21",
+            "Saturdays. She drove out through Bell Orchard on Saturdays.",
             "Family story / Unverified",
             "family",
-            "Locate a duty roster for the year.",
+            "The interviewer supplies Mara’s name. A driver’s roster might tell us which dates she worked.",
         ),
         (
             "C0005",
             "P0001",
-            "June recalled her mother Mara driving the Saturday bus.",
+            "When the interviewer asked about Mara, June described the Saturday run through Bell Orchard.",
             "",
             "Bell Orchard",
             "S0002",
-            "00:11–00:21",
-            "Mara drove the Saturday bus through Bell Orchard.",
+            "00:19 and 00:21",
+            "Saturdays. She drove out through Bell Orchard on Saturdays.",
             "Family story / Unverified",
             "family",
-            "This shares its source with the account on Mara’s page.",
+            "This is the same conversation quoted on Mara’s page. The family register names Mara as June’s adoptive mother.",
         ),
         (
             "C0006",
             "P0003",
-            "June said she called her father Len.",
+            "June called her dad Len about half the time.",
             "",
             "",
             "S0002",
             "01:10",
-            "Dad went by Len.",
+            "Dad went by Len. I called him Len half the time myself.",
             "Family story / Unverified",
             "family",
-            "Name used in the household.",
+            "We know what June called him. We don’t know whether Len was short for anything.",
         ),
         (
             "C0007",
             "P0001",
-            "June’s adoption by Mara appears in the family register.",
+            "The family register names Mara as June’s adoptive mother.",
             "",
             "",
             "S0003",
             "Page 4, row 2",
-            "June Alder was adopted by Mara Alder.",
+            "June Alder, adopted by Mara Alder.",
             "Confirmed",
             "family",
-            "Explicitly stated in the example register.",
+            "The words “adopted by” are on the same line as both names.",
         ),
         (
             "C0009",
             "P0001",
-            "June said she paid her mother with a button.",
+            "When her mother held out her hand for the fare, June put a button in it.",
             "",
             "Bell Orchard",
             "S0002",
-            "00:33",
-            "She used to put out her hand for the fare. I’d give her a button.",
+            "00:30 and 00:33",
+            "Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it.",
             "Family story / Unverified",
             "family",
-            "June describes their exchange. The actual ticket price is unknown.",
+            "June was talking about what she handed her mother. We don’t know what other riders paid.",
         ),
         (
             "C0010",
             "P0001",
-            "June recalled getting the same red button back each week.",
+            "June got the button back when she stepped off the bus. She used the same red one every week.",
             "",
             "Bell Orchard",
             "S0002",
-            "00:46",
-            "It was the same red button every week. She always gave it back.",
+            "00:43 and 00:46",
+            "Oh, it was the same red button every week. She’d give it back to me when I got off.",
             "Family story / Unverified",
             "family",
-            "One account. Check whether anyone else remembers the button.",
+            "At 00:43 the interviewer assumed June needed a supply of buttons. June had just the one.",
         ),
         (
             "C0008",
@@ -295,8 +303,8 @@ def demo(name):
         "stories": [
             (
                 "P0001",
-                "The fare was a button",
-                "C0001 C0002 C0003 C0005 C0007 C0009 C0010",
+                "What June paid",
+                "C0002 C0003 C0005 C0007 C0009 C0010",
                 "family",
                 body_hash,
             )

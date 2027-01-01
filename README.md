@@ -47,15 +47,17 @@ Save the 12-page PDF on your phone or print it. Turn to page 2 for interview que
 
 [The three tools](field/README.md) work on your device. Save your notes before closing the tab and keep family files in a separate private folder.
 
-## Try the whole method on one photograph
+## June’s seat on the Saturday bus
 
 ![An illustration of a bus in an orchard, a handwritten caption, a pencil, a red button and a cassette](assets/album.svg)
 
-In the [fictional example](examples/README.md), June paid her mother a bus fare with a red button. She got to use the same one every Saturday because her mother gave it back.
+In this fictional interview, June Alder remembers riding along with her mother, Mara, who drove the Saturday bus through Bell Orchard. The interviewer asks where she sat.
 
-Now for the puzzle. Someone wrote **1952** on the back of a print. June thinks she first rode along in **1953**. Before you decide somebody got it wrong, ask what each date refers to.
+> Right behind my mother. There was a split in that seat. I used to sit there and pick the stuffing out of it.
 
-[Read June’s page](examples/reader.html) · [See how it was checked](examples/case.md) · [Try the same evidence on an agent](tests/agent-trials.md)
+A few seconds later the interviewer asks, “Did you have to pay?”
+
+[Read June’s answer](examples/README.md) · [Open the family album offline](examples/reader.html) · [Check the two dates](examples/case.md) · [Try the case with an AI](tests/agent-trials.md)
 
 ## When the box becomes an archive
 

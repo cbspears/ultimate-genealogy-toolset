@@ -1,25 +1,35 @@
 # The Saturday route
 
-[Home](../README.md) · [Open the offline reader](reader.html) · [Check the evidence](case.md)
+[Home](../README.md) · [Open the offline family album](reader.html) · [Check the evidence](case.md)
 
-**Everything in this case is invented.** There is no real recording or photograph. The timestamps are for practice. The bus illustration is a drawing made for this kit.
+A fictional family story. The interview, album and register were made up for this guide.
 
-## Try the case before reading the answer
+## What June paid
 
-Give a person or an assistant only the [inscription](print.txt) and [conversation](conversation.txt). Ask for a caption, a relationship and one question. Then reveal the [register entry](register.txt). What changes? What stays exactly as doubtful as before?
+On Saturdays Mara Alder drove the bus out through Bell Orchard. Her daughter June thought it was 1953 when she first rode along.
 
-## The fare was a button
+“Right behind my mother,” June said when the interviewer asked where she sat. “There was a split in that seat. I used to sit there and pick the stuffing out of it.”
 
-When June Alder rode the Saturday bus through Bell Orchard, her mother, Mara, was at the wheel. June remembered the seat just behind her as her own. She remembered the fare, too.
+“Did you have to pay?”
 
-> “She used to put out her hand for the fare. I’d give her a button.”
->
-> “It was the same red button every week. She always gave it back.”
+“Well, she’d hold her hand out for the fare, same as she did for anybody else. I’d put a button in it.”
 
-On the back of a photograph someone wrote “Saturday route, 1952.” June thought her first ride was in 1953. The picture could be a year older than her first trip. Whose handwriting is on the back?
+“Where’d you get all those buttons?”
 
-## Look under the page
+“Oh, it was the same red button every week. She’d give it back to me when I got off.”
 
-The two quotations come from the same conversation, at 00:33 and 00:46. [See which words support which lines](case.md). In the [interactive example](reader.html), try the links beneath the story. Expand **Read the fictional source** to compare the highlighted words with the story. Choose Mara. Look for the return path to June. Then look at Len and see how little we actually know.
+## A note on the back of a photograph
 
-Want to see the private practice tables and reproduce this page? Run [the demo](../tools/README.md) in a new folder. Leave it separate from your own archive.
+One print in the family album has two words and a year on the back. “Saturday route, 1952.” It’s tempting to write “June’s first ride” underneath.
+
+But we haven’t seen the front of the print. We have a [copy of the inscription](print.txt) and [June’s own words](conversation.txt). “I think it was 1953 when I started going with her.”
+
+I’d like to turn over a few more pictures in that album and see if the same handwriting turns up again.
+
+## Try it yourself
+
+Give somebody just the inscription and the interview. Ask them to write two lines for the album. Then show them the [entry on page four of the family register](register.txt). Would they change the caption? Would they change the tree?
+
+In the [offline album](reader.html), follow a link below the story and choose **Read the fictional source**. Compare the question at 00:43 with June’s answer three seconds later. Follow the link to Mara, then go back to June and try Len. [Here’s why the two links are different](case.md).
+
+The times are practice cues. There’s no recording or original photograph. The bus illustration is a drawing. You can [rebuild the example](../tools/README.md) in a separate practice folder.
